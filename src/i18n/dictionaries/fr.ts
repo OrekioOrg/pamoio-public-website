@@ -624,7 +624,7 @@ export const fr = {
     heading: "Une question, ou envie d'une démonstration ?",
     description: [
       "Écrivez-nous en une ligne : votre métier, et ce que vous attendez de Pamoio. Nous répondons personnellement. Pour commencer tout de suite, le compte se crée sur ",
-      { href: "https://orekio.app", text: "orekio.app", external: true },
+      { href: "https://pamoio.app", text: "pamoio.app", external: true },
       ". Beaucoup de réponses sont déjà dans la ",
       { href: "/fr/faq", text: "FAQ" },
       ".",

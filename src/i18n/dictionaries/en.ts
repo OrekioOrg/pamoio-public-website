@@ -614,7 +614,7 @@ export const en: Dictionary = {
     heading: "A question, or would you like a demo?",
     description: [
       "Write to us in one line: your profession, and what you expect from Pamoio. We answer personally. To start right away, sign up on ",
-      { href: "https://orekio.app", text: "orekio.app", external: true },
+      { href: "https://pamoio.app", text: "pamoio.app", external: true },
       ". Many answers are already in the ",
       { href: "/en/faq", text: "FAQ" },
       ".",
