@@ -70,10 +70,10 @@ export const faqFr: FaqCopy = {
         },
         {
           id: "team",
-          question: "Qui conçoit Pamoio ?",
+          question: "Qui est derrière Pamoio ?",
           answer: [
             [
-              "Deux personnes : un infirmier en pratique avancée en psychiatrie, qui porte les choix cliniques, et un développeur, qui porte le produit. ",
+              "Deux personnes : un infirmier en pratique avancée en psychiatrie, qui en écrit les contenus cliniques, et un développeur, qui a construit l'application. ",
               { href: "/fr/a-propos", text: "En savoir plus" },
               ".",
             ],
