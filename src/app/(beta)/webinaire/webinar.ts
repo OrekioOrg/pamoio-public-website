@@ -4,14 +4,14 @@ export const WEBINAR = {
   title: "Découvrez Pamoio en direct",
   subtitle: "Outiller le suivi de vos patients entre les consultations.",
   /** Date et heure de Paris, en toutes lettres. */
-  date: "Lundi 11 janvier 2027",
+  date: "Lundi 18 janvier 2027",
   time: "19h00 à 19h45",
-  shortDate: "11 janvier 2027",
-  label: "lundi 11 janvier 2027 à 19h (heure de Paris)",
+  shortDate: "18 janvier 2027",
+  label: "lundi 18 janvier 2027 à 19h (heure de Paris)",
   /** Début, en heure de Paris (UTC+1 en janvier). */
-  startDate: "2027-01-11T19:00:00+01:00",
-  endDate: "2027-01-11T19:45:00+01:00",
-  ics: "/webinaire/pamoio-webinaire-11-janvier-2027.ics",
+  startDate: "2027-01-18T19:00:00+01:00",
+  endDate: "2027-01-18T19:45:00+01:00",
+  ics: "/webinaire/pamoio-webinaire-18-janvier-2027.ics",
 } as const;
 
 /** Lien « ajouter à Google Agenda » (horaires en UTC). */
@@ -20,7 +20,7 @@ export const GOOGLE_CALENDAR_URL =
   new URLSearchParams({
     action: "TEMPLATE",
     text: "Webinaire Pamoio",
-    dates: "20270111T180000Z/20270111T184500Z",
+    dates: "20270118T180000Z/20270118T184500Z",
     ctz: "Europe/Paris",
     details:
       "Webinaire gratuit de 45 minutes pour les soignants. Le lien de connexion vous est envoyé par e-mail. Informations : https://pamoio.com/webinaire",
