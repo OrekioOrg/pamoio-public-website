@@ -4,6 +4,12 @@ import { OFFERS, eurFr as eur } from "../../offers";
 import { assistantFr } from "./assistant/fr";
 import { faqFr } from "./faq/fr";
 
+/** Un module de la page Fonctionnalités. `soon` : annoncé, pas encore ouvert. */
+export interface FeatureModule {
+  name: string;
+  soon?: boolean;
+}
+
 /** Une carte de la page Tarifs. `note` : l'encart propre à l'offre. */
 export interface PricingPlan {
   name: string;
@@ -60,7 +66,7 @@ export const fr = {
     reassurance: [
       `${OFFERS.founders.freeMonths} mois gratuits pour les ${OFFERS.founders.seats} premiers`,
       "Application gratuite pour le patient",
-      "Hébergement certifié HDS en préparation",
+      "Sans engagement",
     ],
     screens: {
       practitioner:
@@ -98,17 +104,17 @@ export const fr = {
       {
         title: "S'exercer",
         description:
-          "Colonnes de Beck, exposition graduée, activation comportementale, imagerie mentale, balance décisionnelle. Le travail de fond, entre deux rendez-vous.",
+          "Colonnes de Beck, exposition graduée, activation comportementale, et bientôt la balance décisionnelle. Le travail de fond, entre deux rendez-vous.",
       },
       {
         title: "Observer",
         description:
-          "Agenda du sommeil, suivi quotidien, rythmes, prise du traitement, effets indésirables, journal de craving. Ce qui s'est passé, jour après jour, tel qu'il l'a noté.",
+          "Agenda du sommeil, suivi quotidien, prise du traitement, effets indésirables, « Quand l'envie monte », et bientôt les rythmes. Ce qui s'est passé, jour après jour, tel qu'il l'a noté.",
       },
       {
         title: "Comprendre",
         description:
-          "Fiches de psychoéducation, nommer ce que je ressens. Ce que vous lui expliquez en consultation, à relire chez lui.",
+          "Bientôt, nommer ce que je ressens. Ce que vous lui expliquez en consultation, à relire chez lui.",
       },
       {
         title: "Répondre",
@@ -118,11 +124,11 @@ export const fr = {
       {
         title: "Tenir",
         description:
-          "Plan de sécurité, tolérance à la détresse, ancrage, respiration. Les outils des moments difficiles, préparés ensemble, à portée de main.",
+          "Plan de sécurité, ancrage, respiration. Les outils des moments difficiles, préparés ensemble, à portée de main.",
       },
     ],
     manifesto: {
-      eyebrow: "Ce qu'Pamoio ne fera jamais",
+      eyebrow: "Ce que Pamoio ne fera jamais",
       text: "Les données sont affichées telles quelles. Leur interprétation, comme toute décision clinique, relève du praticien.",
     },
     trust: {
@@ -132,8 +138,8 @@ export const fr = {
           text: "Il peut arrêter le partage de ses saisies, les exporter ou les effacer.",
         },
         {
-          title: "Hébergement HDS en préparation",
-          text: "Pamoio passe sur un hébergeur certifié Hébergeur de Données de Santé. L'hébergement actuel n'est pas encore certifié.",
+          title: "Ni publicité, ni revente",
+          text: "Pamoio ne vend aucune donnée et n'affiche aucune publicité.",
         },
       ],
       link: "Données et sécurité en détail",
@@ -163,7 +169,7 @@ export const fr = {
   features: {
     pageTitle: "Fonctionnalités",
     metaDescription:
-      "Une bibliothèque d'outils à choisir selon le diagnostic : agenda du sommeil, PHQ-9, plan de sécurité, nommer ce que je ressens, colonnes de Beck, et plus.",
+      "Une bibliothèque d'outils à choisir selon le diagnostic : agenda du sommeil, PHQ-9, plan de sécurité, activation comportementale, colonnes de Beck, et plus.",
     eyebrow: "Fonctionnalités",
     heading: "Ce que vous pouvez confier à votre patient.",
     description:
@@ -176,9 +182,8 @@ export const fr = {
           { name: "Colonnes de Beck" },
           { name: "Exposition graduée" },
           { name: "Activation comportementale" },
-          { name: "Retraitement par imagerie mentale" },
-          { name: "Balance décisionnelle" },
-        ],
+          { name: "Balance décisionnelle", soon: true },
+        ] as FeatureModule[],
       },
       {
         title: "Observer",
@@ -186,38 +191,37 @@ export const fr = {
         modules: [
           { name: "Agenda du sommeil" },
           { name: "Suivi quotidien" },
-          { name: "Rythmes et régularité" },
           { name: "Prise du traitement" },
           { name: "Effets indésirables" },
-          { name: "Journal de craving" },
-        ],
+          { name: "Quand l'envie monte" },
+          { name: "Rythmes et régularité", soon: true },
+        ] as FeatureModule[],
       },
       {
         title: "Comprendre",
         tagline: "Ce que vous lui expliquez en consultation, à relire chez lui.",
         modules: [
-          { name: "Fiches de psychoéducation" },
-          { name: "Nommer ce que je ressens" },
-        ],
+          { name: "Nommer ce que je ressens", soon: true },
+        ] as FeatureModule[],
       },
       {
         title: "Répondre",
         tagline: "Un score, jamais une interprétation.",
         modules: [
           { name: "PHQ-9" },
-        ],
+        ] as FeatureModule[],
       },
       {
         title: "Tenir",
         tagline: "Les outils des moments difficiles, préparés ensemble, à portée de main.",
         modules: [
           { name: "Plan de sécurité" },
-          { name: "Tolérance à la détresse" },
           { name: "Ancrage" },
           { name: "Respiration" },
-        ],
+        ] as FeatureModule[],
       },
     ],
+    soon: "Bientôt disponible",
     gallery: {
       eyebrow: "Aperçu",
       title: "Ce que votre patient voit sur son téléphone.",
@@ -239,40 +243,64 @@ export const fr = {
           alt: "Suivi quotidien : la saisie du jour, un curseur par indicateur.",
         },
         {
-          src: "galerie-beck.png",
+          src: "galerie-beck-accueil.png",
           name: "Colonnes de Beck",
           family: "S'exercer",
-          alt: "Colonnes de Beck : les faits qui vont dans le sens de la pensée, et ceux qui la contredisent.",
+          alt: "Colonnes de Beck : l'accueil, les six étapes d'une pensée à noter, puis les pensées déjà travaillées.",
         },
         {
-          src: "galerie-activites.png",
+          src: "galerie-activites-accueil.png",
           name: "Activation comportementale",
           family: "S'exercer",
-          alt: "Activation comportementale : les activités préparées avec le praticien, de la plus facile à la plus difficile, chacune reliée à un domaine de vie.",
+          alt: "Activation comportementale : prévoir une activité, ce qui est fait aujourd'hui, et la semaine en cours.",
         },
         {
-          src: "galerie-emotions.png",
-          name: "Nommer ce que je ressens",
-          family: "Comprendre",
-          alt: "Nommer ce que je ressens : les huit familles d'émotions.",
+          src: "galerie-exposition.png",
+          name: "Exposition graduée",
+          family: "S'exercer",
+          alt: "Exposition graduée : les situations choisies avec le soignant, de la plus facile à la plus difficile, avec le nombre d'exercices.",
         },
         {
-          src: "galerie-phq9.png",
+          src: "galerie-traitement.png",
+          name: "Prise du traitement",
+          family: "Observer",
+          alt: "Prise du traitement : la journée par moment de prise, pris ou pas pris, et « Tout pris comme prévu ».",
+        },
+        {
+          src: "galerie-effets-indesirables.png",
+          name: "Effets indésirables",
+          family: "Observer",
+          alt: "Effets indésirables : un curseur par effet, de 0 (pas du tout) à 10 (énormément).",
+        },
+        {
+          src: "galerie-envie.png",
+          name: "Quand l'envie monte",
+          family: "Observer",
+          alt: "Quand l'envie monte : noter une envie d'un chiffre, de 0 à 10, le reste peut attendre.",
+        },
+        {
+          src: "galerie-phq9-accueil.png",
           name: "PHQ-9",
           family: "Répondre",
-          alt: "PHQ-9 : une question et ses quatre réponses possibles.",
+          alt: "PHQ-9 : remplir le questionnaire, et les questionnaires déjà remplis, sans score affiché.",
         },
         {
-          src: "galerie-plan-securite.png",
+          src: "galerie-plan-securite-proches.png",
           name: "Plan de sécurité",
           family: "Tenir",
-          alt: "Plan de sécurité : les proches à contacter, avec un bouton pour appeler.",
+          alt: "Plan de sécurité : les proches à contacter, avec un bouton pour appeler ou écrire.",
         },
         {
-          src: "respiration-coherence.png",
+          src: "galerie-respiration.png",
           name: "Respiration",
           family: "Tenir",
-          alt: "Respiration en cohérence cardiaque : la boule qui guide l'inspiration.",
+          alt: "Respiration : les exercices choisis avec le soignant, cohérence cardiaque, respiration carrée et 4-7-8.",
+        },
+        {
+          src: "galerie-ancrage.png",
+          name: "Ancrage",
+          family: "Tenir",
+          alt: "Ancrage 5-4-3-2-1 : repérer cinq choses que l'on voit, un toucher du rond à chaque chose vue.",
         },
       ],
     },
@@ -414,7 +442,7 @@ export const fr = {
         period: "/ mois",
         features: [
           `Jusqu'à ${OFFERS.zelai.maxPatients} patients suivis`,
-          "Tous les modules et échelles",
+          "Tous les modules",
         ],
         note: {
           label: "Fondateurs :",
@@ -428,7 +456,7 @@ export const fr = {
         period: "/ mois",
         features: [
           "Patients suivis illimités",
-          "Tous les modules et échelles",
+          "Tous les modules",
         ],
         note: {
           label: "Fondateurs :",
@@ -459,7 +487,7 @@ export const fr = {
       items: [
         "Espace web praticien",
         "Application patient gratuite",
-        "Tous les modules et toutes les échelles",
+        "Tous les modules",
         "Historique complet et export",
         "Support par email",
       ],
@@ -490,7 +518,7 @@ export const fr = {
     boxText:
       "Pamoio est conçu comme un carnet de bord numérique, et non comme un dispositif médical. L'application se limite à afficher : un chiffre brut, un historique neutre, un score sans interprétation. Aucun seuil, aucun signal, aucune comparaison à une norme. La lecture clinique vous appartient.",
     paragraph4:
-      "Les saisies de vos patients sont des données de santé au sens de l'article 9 du RGPD. Le patient peut arrêter leur partage, et demander l'export ou l'effacement de ses données à tout moment. Pamoio passe sur un hébergement certifié données de santé (HDS) : le passage est en préparation, et l'hébergement actuel n'est pas encore certifié.",
+      "Les saisies de vos patients sont des données de santé au sens de l'article 9 du RGPD. Le patient peut arrêter leur partage, et demander l'export ou l'effacement de ses données à tout moment.",
   },
 
   demo: {
@@ -623,8 +651,8 @@ export const fr = {
     eyebrow: "Contact",
     heading: "Une question, ou envie d'une démonstration ?",
     description: [
-      "Écrivez-nous en une ligne : votre métier, et ce que vous attendez d'Pamoio. Nous répondons personnellement. Pour commencer tout de suite, le compte se crée sur ",
-      { href: "https://orekio.app", text: "orekio.app", external: true },
+      "Écrivez-nous en une ligne : votre métier, et ce que vous attendez de Pamoio. Nous répondons personnellement. Pour commencer tout de suite, le compte se crée sur ",
+      { href: "https://pamoio.app", text: "pamoio.app", external: true },
       ". Beaucoup de réponses sont déjà dans la ",
       { href: "/fr/faq", text: "FAQ" },
       ".",
@@ -642,11 +670,11 @@ export const fr = {
   blog: {
     pageTitle: "Blog",
     metaDescription:
-      "Le blog d'Pamoio : des outils expliqués aux praticiens, ce qu'en dit la littérature et ce qu'Pamoio en fait.",
+      "Le blog de Pamoio : des outils expliqués aux praticiens, ce qu'en dit la littérature et ce que Pamoio en fait.",
     eyebrow: "Blog",
     heading: "Des outils, expliqués aux praticiens qui les confient.",
     intro:
-      "Chaque article décrit un outil, ce qu'en dit la littérature, et ce qu'Pamoio en fait. Avec les sources.",
+      "Chaque article décrit un outil, ce qu'en dit la littérature, et ce que Pamoio en fait. Avec les sources.",
     empty: "Les premiers articles arrivent bientôt.",
     readMore: "Lire l’article →",
     by: "Par",
@@ -817,10 +845,10 @@ export const fr = {
         heading: "Assistant IA du praticien",
         lines: [
           [
-            "Dans l'application web, le praticien peut poser des questions à un assistant IA sur l'utilisation d'Pamoio. L'assistant s'appuie sur un modèle d'Anthropic, qui agit comme sous-traitant. Il est réservé aux praticiens : l'application du patient n'en comporte pas.",
+            "Dans l'application web, le praticien peut poser des questions à un assistant IA sur l'utilisation de Pamoio. L'assistant s'appuie sur un modèle d'Anthropic, qui agit comme sous-traitant. Il est réservé aux praticiens : l'application du patient n'en comporte pas.",
           ],
           [
-            "Pamoio n'envoie de lui-même à l'IA aucune donnée des patients : ni nom, ni saisies, ni scores, ni notes. Quand le praticien demande une information sur un patient, c'est Pamoio qui la lit et l'affiche ; elle ne part jamais vers le modèle. Le modèle reçoit le guide d'utilisation, le catalogue des modules et des champs, le nom de l'écran ouvert, le module affiché, le fait qu'une fiche est ouverte (sans dire laquelle), la date du jour, et les questions de la conversation. Un second modèle d'Anthropic contrôle la question et toute réponse libre avant l'affichage. Les noms des patients et des invités qu'Pamoio reconnaît, et toute adresse e-mail, sont retirés des questions avant l'envoi. Le reste part tel qu'il est écrit : une situation clinique décrite en toutes lettres, ou un nom seul écrit en minuscules, mal orthographié ou absent de la liste, n'est pas reconnu. Il est demandé au praticien de ne pas écrire de données de patient dans ses questions, hormis le nom complet ou l'alias pour préparer un geste.",
+            "Pamoio n'envoie de lui-même à l'IA aucune donnée des patients : ni nom, ni saisies, ni scores, ni notes. Quand le praticien demande une information sur un patient, c'est Pamoio qui la lit et l'affiche ; elle ne part jamais vers le modèle. Le modèle reçoit le guide d'utilisation, le catalogue des modules et des champs, le nom de l'écran ouvert, le module affiché, le fait qu'une fiche est ouverte (sans dire laquelle), la date du jour, et les questions de la conversation. Un second modèle d'Anthropic contrôle la question et toute réponse libre avant l'affichage. Les noms des patients et des invités que Pamoio reconnaît, et toute adresse e-mail, sont retirés des questions avant l'envoi. Le reste part tel qu'il est écrit : une situation clinique décrite en toutes lettres, ou un nom seul écrit en minuscules, mal orthographié ou absent de la liste, n'est pas reconnu. Il est demandé au praticien de ne pas écrire de données de patient dans ses questions, hormis le nom complet ou l'alias pour préparer un geste.",
           ],
           [
             "Anthropic est situé aux États-Unis. Le transfert est encadré par les clauses contractuelles types de la Commission européenne, intégrées à son contrat de sous-traitance. Anthropic a confirmé appliquer à Pamoio la conservation zéro : les requêtes et les réponses ne sont pas conservées une fois la réponse rendue, et ne servent pas à entraîner ses modèles. Anthropic prévoit deux exceptions : une obligation légale, et la lutte contre les abus, pour laquelle un contenu signalé peut être gardé jusqu'à deux ans et le résultat de ses contrôles de sécurité est conservé.",
@@ -943,7 +971,7 @@ export const fr = {
             "Pamoio met en œuvre des moyens raisonnables pour que le service reste disponible et sûr, sans garantir une disponibilité continue : une maintenance ou une panne peut l'interrompre. Sur le téléphone, le patient peut continuer à saisir hors connexion.",
           ],
           [
-            "Pamoio répond de ses manquements dans les conditions du droit commun. Envers le praticien, sa responsabilité se limite aux dommages directs et prévisibles. Rien dans ces CGU n'exclut la responsabilité d'Pamoio en cas de faute lourde ou intentionnelle, ni dans les cas où la loi interdit de la limiter. Aucune partie ne répond d'un manquement dû à un cas de force majeure (article 1218 du Code civil).",
+            "Pamoio répond de ses manquements dans les conditions du droit commun. Envers le praticien, sa responsabilité se limite aux dommages directs et prévisibles. Rien dans ces CGU n'exclut la responsabilité de Pamoio en cas de faute lourde ou intentionnelle, ni dans les cas où la loi interdit de la limiter. Aucune partie ne répond d'un manquement dû à un cas de force majeure (article 1218 du Code civil).",
           ],
         ] as Segment[][],
       },
@@ -960,7 +988,7 @@ export const fr = {
             "Aucune action préparée par l'assistant n'est enregistrée sans que le praticien clique sur « Confirmer ». Le praticien reste responsable des actions qu'il confirme.",
           ],
           [
-            "Le praticien s'engage à ne décrire dans l'assistant aucune situation clinique ni aucune donnée de santé. Pour préparer un geste, il peut désigner un patient par son nom complet ou son alias, qu'Pamoio retire de la question.",
+            "Le praticien s'engage à ne décrire dans l'assistant aucune situation clinique ni aucune donnée de santé. Pour préparer un geste, il peut désigner un patient par son nom complet ou son alias, que Pamoio retire de la question.",
           ],
           [
             "Le nombre de questions est limité. L'assistant peut être suspendu à tout moment.",

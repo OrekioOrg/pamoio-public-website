@@ -4,10 +4,10 @@ PRODID:-//Pamoio//Webinaire//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:webinaire-2027-01-11@pamoio.com
-DTSTAMP:20261211T120000Z
-DTSTART:20270111T180000Z
-DTEND:20270111T184500Z
+UID:webinaire-2027-01-18@pamoio.com
+DTSTAMP:20261213T120000Z
+DTSTART:20270118T180000Z
+DTEND:20270118T184500Z
 SUMMARY:Webinaire Pamoio
 DESCRIPTION:Webinaire gratuit de 45 minutes pour les soignants. Le lien de connexion vous est envoyé par e-mail. Informations : ht
  tps://pamoio.com/webinaire

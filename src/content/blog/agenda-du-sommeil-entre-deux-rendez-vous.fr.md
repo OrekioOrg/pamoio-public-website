@@ -1,9 +1,9 @@
 ---
 title: "L'agenda du sommeil : à quoi il sert entre deux rendez-vous"
-description: "Ce qu'un agenda du sommeil tenu chaque matin apporte à la consultation, comment l'introduire avec un patient, et ce qu'Pamoio en fait : afficher, sans conclure."
+description: "Ce qu'un agenda du sommeil tenu chaque matin apporte à la consultation, et comment l'introduire avec un patient."
 date: "2026-09-08"
-updated: "2026-09-16"
-author: "L’équipe Pamoio"
+updated: "2026-12-13"
+author: "Olivier Teil"
 tags: ["agenda du sommeil", "TCC de l'insomnie", "consultation"]
 draft: false
 cover: "/blog/agenda-du-sommeil-entre-deux-rendez-vous.png"
@@ -29,13 +29,13 @@ Rempli après coup, en salle d'attente, l'agenda perd l'essentiel de sa valeur :
 
 Tenir l'agenda déplace souvent l'attention du ressenti diffus (« j'ai mal dormi ») vers une observation plus fine (« je me suis réveillé une fois, vers 4 h, et je me suis rendormi »).
 
-## Ce qu'Pamoio en fait, et ce qui vous appartient
+## Dans Pamoio
 
-Dans Pamoio, l'agenda du sommeil est un module que vous ouvrez quand vous le jugez utile. Le patient le remplit chaque matin depuis son téléphone, même sans réseau, avec un rappel à heure fixe si vous l'avez posé, qu'il peut décaler. Au rendez-vous suivant, vous retrouvez l'historique complet.
+Dans Pamoio, l'agenda du sommeil est un outil que vous ouvrez à votre patient quand vous le jugez utile. Il le remplit chaque matin depuis son téléphone, en une à deux minutes, même sans réseau, avec un rappel à l'heure que vous avez choisie ensemble.
 
-Pamoio affiche ces données, et s'arrête là. Ce qui apparaît à l'écran est un historique neutre : des heures, des durées, les mots du patient. Pamoio ne calcule aucun score de sommeil, n'émet aucun signal sur une nuit courte et ne compare à aucune norme. La lecture clinique vous appartient : décalage de phase, hygiène de sommeil, indication d'une prise en charge spécifique.
+Au rendez-vous suivant, vous retrouvez ses nuits jour après jour : heures de coucher et de lever, temps d'endormissement, réveils, qualité ressentie, avec les courbes et la grille des semaines écoulées. De quoi poser la fenêtre de sommeil sur des relevés réels, et regarder avec lui l'effet des ajustements décidés ensemble.
 
-C'est un choix : Pamoio est conçu comme un carnet de bord numérique, et non comme un dispositif médical. Son rôle est de rendre disponible ; conclure vous appartient.
+La lecture clinique reste la vôtre : l'agenda vous donne la matière, vous en faites l'usage.
 
 ## En pratique
 
@@ -45,3 +45,7 @@ Pour introduire l'agenda avec un patient, il suffit souvent d'expliquer qu'il s'
 
 - Carney CE, Buysse DJ, Ancoli-Israel S, Edinger JD, Krystal AD, Lichstein KL, Morin CM. The consensus sleep diary: standardizing prospective sleep self-monitoring. Sleep. 2012;35(2):287-302. [https://doi.org/10.5665/sleep.1642](https://doi.org/10.5665/sleep.1642)
 - Edinger JD, Arnedt JT, Bertisch SM, et coll. Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. J Clin Sleep Med. 2021;17(2):255-262. [https://doi.org/10.5664/jcsm.8986](https://doi.org/10.5664/jcsm.8986)
+
+## Lien d'intérêts
+
+L'auteur est infirmier en pratique avancée en psychiatrie. Il est associé de Pamoio et auteur de ses contenus cliniques. Il n'en est ni salarié ni dirigeant.

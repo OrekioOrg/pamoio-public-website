@@ -32,7 +32,7 @@ export const faqFr: FaqCopy = {
       questions: [
         {
           id: "what-is-pamoio",
-          question: "Qu'est-ce qu'Pamoio ?",
+          question: "Qu'est-ce que Pamoio ?",
           answer: [
             ["Pamoio est un carnet de bord numérique pour le suivi en santé mentale, entre les consultations. Il réunit un espace web pour vous et une application mobile pour votre patient."],
             ["Vous lui ouvrez des outils, il s'en sert chez lui, et vous en reparlez ensemble au rendez-vous suivant."],
@@ -89,7 +89,7 @@ export const faqFr: FaqCopy = {
           id: "tools",
           question: "Quels outils puis-je confier à mon patient ?",
           answer: [
-            ["Vous disposez d'une bibliothèque d'outils qui couvre un large éventail de situations. Selon le diagnostic et le moment du suivi, vous choisissez par exemple l'agenda du sommeil pour une insomnie, les colonnes de Beck ou l'activation comportementale pour une dépression, l'exposition graduée pour un trouble anxieux, le journal de craving pour une addiction, ou le plan de sécurité pour les moments de crise."],
+            ["Vous disposez d'une bibliothèque d'outils qui couvre un large éventail de situations. Selon le diagnostic et le moment du suivi, vous choisissez par exemple l'agenda du sommeil pour une insomnie, les colonnes de Beck ou l'activation comportementale pour une dépression, l'exposition graduée pour un trouble anxieux, « Quand l'envie monte » (journal de craving) pour une addiction, ou le plan de sécurité pour les moments de crise."],
             [
               { href: "/fr/fonctionnalites", text: "Voir la liste des outils" },
               ".",
@@ -338,7 +338,7 @@ export const faqFr: FaqCopy = {
           id: "price",
           question: "Combien coûte Pamoio ?",
           answer: [
-            [`Zelai : ${eur(zelai.month)} par mois, jusqu'à ${zelai.maxPatients} patients suivis. Mendi : ${eur(mendi.month)} par mois, patients illimités. Les deux offres donnent accès à tous les modules et échelles.`],
+            [`Zelai : ${eur(zelai.month)} par mois, jusqu'à ${zelai.maxPatients} patients suivis. Mendi : ${eur(mendi.month)} par mois, patients illimités. Les deux offres donnent accès à tous les modules.`],
             [`À l'année, un mois est offert : ${eur(zelai.year)} pour Zelai, ${eur(mendi.year)} pour Mendi. TVA non applicable, art. 293 B du CGI.`],
           ],
         },
