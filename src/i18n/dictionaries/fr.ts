@@ -522,9 +522,9 @@ export const fr = {
   },
 
   demo: {
-    title: "Réservez votre démo",
+    title: "Demandez une démonstration",
     subtitle:
-      "Le temps d'un appel, découvrez comment ouvrir un outil, ce que votre patient voit sur son téléphone et ce que vous retrouvez avant de le revoir. Venez avec vos questions.",
+      "Le temps d'une visio, découvrez comment ouvrir un outil, ce que votre patient voit sur son téléphone et ce que vous retrouvez avant de le revoir. Venez avec vos questions.",
     name: "Nom",
     email: "E-mail professionnel",
     profession: "Métier",
@@ -541,7 +541,7 @@ export const fr = {
     submit: "Demander une démo",
     sending: "Envoi en cours, jusqu'à une minute…",
     sentTitle: "Demande envoyée.",
-    sentText: "Nous vous écrivons à {email} pour organiser un appel.",
+    sentText: "Nous vous écrivons à {email} pour organiser la visio.",
     error: "L'envoi n'a pas abouti. Écrivez-nous à",
     tooMany: "Trop de demandes depuis votre connexion. Réessayez plus tard ou écrivez-nous à",
     noScript: "Le formulaire demande JavaScript. Écrivez-nous à",

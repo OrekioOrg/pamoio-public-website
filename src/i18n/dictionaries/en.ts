@@ -507,9 +507,9 @@ export const en: Dictionary = {
   },
 
   demo: {
-    title: "Book your demo",
+    title: "Request a demo",
     subtitle:
-      "In one call, see how you open a tool, what your patient sees on their phone and what you find before you meet again. Bring your questions.",
+      "In one video call, see how you open a tool, what your patient sees on their phone and what you find before you meet again. Bring your questions.",
     name: "Name",
     email: "Work email",
     profession: "Profession",
@@ -526,7 +526,7 @@ export const en: Dictionary = {
     submit: "Book a demo",
     sending: "Sending, up to a minute…",
     sentTitle: "Request sent.",
-    sentText: "We will write to {email} to set up a call.",
+    sentText: "We will write to {email} to set up the video call.",
     error: "The request did not go through. Write to us at",
     tooMany: "Too many requests from your connection. Try again later or write to us at",
     noScript: "This form needs JavaScript. Write to us at",
