@@ -55,7 +55,7 @@ export const en: Dictionary = {
     ],
     screens: {
       practitioner:
-        "The practitioner space: a fictional patient's daily log over a year, one curve per indicator, as raw values.",
+        "The practitioner space: a fictional patient's daily log over six months, one curve per indicator, as raw values.",
       patientHome:
         "The patient app's home screen: what is planned today, then the tools the practitioner has opened, grouped by theme.",
     },
@@ -343,7 +343,7 @@ export const en: Dictionary = {
           eyebrow: "Daily log",
           title: "View each indicator over the period of your choice.",
           text: "One curve per indicator, the range of values over the period and the number of days entered.",
-          alt: "The daily log over a year: one curve per indicator.",
+          alt: "The daily log over six months: one curve per indicator.",
         },
         {
           src: "praticien-plan-securite.png",

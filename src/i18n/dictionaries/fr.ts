@@ -70,7 +70,7 @@ export const fr = {
     ],
     screens: {
       practitioner:
-        "L'espace praticien : le suivi quotidien d'une patiente fictive sur un an, une courbe par indicateur, en valeurs brutes.",
+        "L'espace praticien : le suivi quotidien d'un patient fictif sur six mois, une courbe par indicateur, en valeurs brutes.",
       patientHome:
         "L'accueil de l'application patient : ce qui est prévu aujourd'hui, puis les outils ouverts par le praticien, rangés par thème.",
     },
@@ -358,7 +358,7 @@ export const fr = {
           eyebrow: "Suivi quotidien",
           title: "Consultez chaque indicateur sur la période de votre choix.",
           text: "Une courbe par indicateur, la plage des valeurs de la période et le nombre de jours notés.",
-          alt: "Le suivi quotidien sur un an : une courbe par indicateur.",
+          alt: "Le suivi quotidien sur six mois : une courbe par indicateur.",
         },
         {
           src: "praticien-plan-securite.png",
@@ -366,7 +366,7 @@ export const fr = {
           eyebrow: "Plan de sécurité",
           title: "Le plan de sécurité, avec les mots du patient.",
           text: "Six étapes, rédigées avec lui et revues ensemble en consultation.",
-          alt: "Le plan de sécurité d'une patiente fictive, étape des signes avant-coureurs.",
+          alt: "Le plan de sécurité d'un patient fictif, étape des signes avant-coureurs.",
         },
       ],
     },
