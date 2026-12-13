@@ -29,7 +29,7 @@ Le relevé se remplit au plus près du moment où l'émotion a eu lieu ; rempli 
 
 ## Ce que Pamoio en fait, et ce qui vous appartient
 
-Dans Pamoio, les colonnes de Beck sont un module que vous ouvrez, en général après un premier travail sur les émotions (par exemple avec [Nommer ce que je ressens](/fr/blog/nommer-ce-que-je-ressens)). Le patient remplit ses relevés depuis son téléphone, entre deux rendez-vous, en cinq étapes : situation, émotion, pensée automatique, arguments, pensée alternative. Vous les retrouvez ensuite intégralement, fiche par fiche, avec la date, et vous pouvez en relire deux côte à côte.
+Dans Pamoio, les colonnes de Beck sont un module que vous ouvrez, en général après un premier travail sur les émotions (par exemple avec [Nommer ce que je ressens](/fr/blog/nommer-ce-que-je-ressens), bientôt disponible). Le patient remplit ses relevés depuis son téléphone, entre deux rendez-vous, en cinq étapes : situation, émotion, pensée automatique, arguments, pensée alternative. Vous les retrouvez ensuite intégralement, fiche par fiche, avec la date, et vous pouvez en relire deux côte à côte.
 
 Pamoio n'analyse pas le contenu, ne compte rien et ne repère aucune distorsion à votre place. Le repérage des distorsions et la relecture se font en consultation. C'est cohérent avec son statut de carnet de bord numérique, et non de dispositif médical (voir [À propos](/fr/a-propos)).
 
