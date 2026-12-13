@@ -70,7 +70,7 @@ export const faqFr: FaqCopy = {
         },
         {
           id: "team",
-          question: "Qui est derrière Pamoio ?",
+          question: "Qui sommes-nous ?",
           answer: [
             [
               "Deux personnes : un infirmier en pratique avancée en psychiatrie, qui en écrit les contenus cliniques, et un développeur, qui a construit l'application. ",

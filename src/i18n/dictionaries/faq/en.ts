@@ -70,7 +70,7 @@ export const faqEn: FaqCopy = {
         },
         {
           id: "team",
-          question: "Who is behind Pamoio?",
+          question: "Who are we?",
           answer: [
             [
               "Two people: an advanced practice nurse in psychiatry, who writes its clinical content, and a developer, who built the app. ",
