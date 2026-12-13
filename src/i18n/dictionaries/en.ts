@@ -472,11 +472,11 @@ export const en: Dictionary = {
     eyebrow: "About",
     heading: "Pamoio was born in consultation.",
     paragraph1:
-      "Every practitioner knows the scene. An exercise sheet handed over at the end of an appointment, a photocopied sleep diary, a questionnaire to bring back. At the next appointment, the sheet stayed in a drawer, or comes back half filled in, and what happened is rebuilt from memory. Pamoio started there: putting the everyday tools of psychiatry and psychology on the patient's phone. They use them between two appointments, and you go over them together at the next appointment, in private practice as in hospital.",
+      "Weeks go by between two appointments. When the time comes to talk about them, the last few days take up all the room and the details fade: that is true for all of us. And the exercises suggested in consultation have to find their place in lives that are already full. Remembering them at the right moment is far from obvious. Pamoio started there: putting the everyday tools of psychiatry and psychology on the patient's phone, so they are close at hand. They use them between two appointments, and you go over them together at the next appointment, in private practice as in hospital.",
     paragraph2:
-      "You invite your patient by email, then open access to the tools one by one, as the consultation requires: sleep diary, Beck's thought records, PHQ-9, safety plan, and many more. They use them from their phone, even offline. What they write waits for you at the next appointment, as it is. Pamoio shows it, the clinical reading remains yours.",
+      "You invite your patient by email, then open access to the tools one by one, as the consultation requires: sleep diary, Beck's thought records, behavioural activation, safety plan, and many more. They use them from their phone, even offline. What they write waits for you at the next appointment, as it is. Pamoio shows it, the clinical reading remains yours.",
     paragraph3:
-      "Pamoio is built by two people: an advanced practice nurse in psychiatry, who makes the clinical choices, and a developer, who builds the product. Pamoio sells no data and shows no advertising.",
+      "Pamoio grew out of two perspectives: that of an advanced practice nurse in psychiatry, who writes its clinical content, and that of a developer, who built the app. Colleagues tried it for several months, and their feedback shaped it. Pamoio sells no data and shows no advertising.",
     boxTitle: "A logbook, not a medical device",
     boxText:
       "Pamoio is designed as a digital logbook, not as a medical device. The app only displays: a raw figure, a neutral history, a score without interpretation. No threshold, no signal, no comparison to a norm. The clinical reading belongs to you.",
