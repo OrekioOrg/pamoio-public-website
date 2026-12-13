@@ -1,9 +1,9 @@
 ---
 title: "The sleep diary: what it is for between two appointments"
-description: "What a sleep diary kept every morning brings to the consultation, how to introduce it with a patient, and what Pamoio does with it: display, without concluding."
+description: "What a sleep diary kept every morning brings to the consultation, and how to introduce it with a patient."
 date: "2026-09-08"
-updated: "2026-09-16"
-author: "The Pamoio team"
+updated: "2026-12-13"
+author: "Olivier Teil"
 tags: ["sleep diary", "CBT for insomnia", "consultation"]
 draft: false
 cover: "/blog/agenda-du-sommeil-entre-deux-rendez-vous.png"
@@ -29,13 +29,13 @@ Filled in afterwards, in the waiting room, the diary loses most of its value: it
 
 Keeping the diary often shifts attention from a diffuse feeling ("I slept badly") to a finer observation ("I woke up once, around 4 a.m., and fell back asleep").
 
-## What Pamoio does with it, and what belongs to you
+## In Pamoio
 
-In Pamoio, the sleep diary is a module you open when you judge it useful. The patient fills it in every morning from their phone, even without a network, with a fixed-time reminder if you have set one, which they can shift. At the next appointment, you find the full history.
+In Pamoio, the sleep diary is a tool you open for your patient when you judge it useful. They fill it in every morning from their phone, in a minute or two, even offline, with a reminder at the time you have chosen together.
 
-Pamoio displays this data, and stops there. What appears on screen is a neutral history: times, durations, the patient's words. Pamoio calculates no sleep score, gives no signal about a short night and compares to no norm. The clinical reading belongs to you: phase shift, sleep hygiene, whether a specific treatment is indicated.
+At the next appointment, you find their nights day after day: bedtime and rising time, time to fall asleep, awakenings, perceived quality, with the curves and the grid of the past weeks. Enough to set the sleep window on real records, and to look with them at the effect of the adjustments decided together.
 
-This is a choice: Pamoio is designed as a digital logbook, not as a medical device. Its role is to make available; concluding belongs to you.
+The clinical reading remains yours: the diary gives you the material, you decide what to make of it.
 
 ## In practice
 
@@ -45,3 +45,7 @@ To introduce the diary with a patient, it is often enough to explain that it is 
 
 - Carney CE, Buysse DJ, Ancoli-Israel S, Edinger JD, Krystal AD, Lichstein KL, Morin CM. The consensus sleep diary: standardizing prospective sleep self-monitoring. Sleep. 2012;35(2):287-302. [https://doi.org/10.5665/sleep.1642](https://doi.org/10.5665/sleep.1642)
 - Edinger JD, Arnedt JT, Bertisch SM, et al. Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. J Clin Sleep Med. 2021;17(2):255-262. [https://doi.org/10.5664/jcsm.8986](https://doi.org/10.5664/jcsm.8986)
+
+## Declaration of interests
+
+The author is an advanced practice nurse in psychiatry. He is a partner in Pamoio and the author of its clinical content. He is neither an employee nor an executive of the company.
