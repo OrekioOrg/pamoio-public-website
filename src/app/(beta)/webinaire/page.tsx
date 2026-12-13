@@ -30,7 +30,7 @@ export const metadata: Metadata = {
 const PROGRAM = [
   {
     title: "Genèse",
-    text: "Exercices non faits, ressenti oublié, moments difficiles non signalés : ce qui échappe au suivi, à partir d’un cas concret.",
+    text: "Un exercice qui ne trouve pas sa place dans la semaine, un ressenti qui s’estompe, un moment difficile dont on ne parle pas : ce qui échappe au suivi, à partir d’un cas concret.",
   },
   {
     title: "Démonstration de Pamoio en direct",
