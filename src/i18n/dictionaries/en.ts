@@ -51,7 +51,7 @@ export const en: Dictionary = {
     reassurance: [
       `${OFFERS.founders.freeMonths} months free for the first ${OFFERS.founders.seats}`,
       "Free app for patients",
-      "HDS-certified hosting in preparation",
+      "No commitment",
     ],
     screens: {
       practitioner:
@@ -89,17 +89,17 @@ export const en: Dictionary = {
       {
         title: "Practise",
         description:
-          "Beck's thought records, graded exposure, behavioural activation, mental imagery, decisional balance. The in-depth work, between appointments.",
+          "Beck's thought records, graded exposure, behavioural activation, and soon decisional balance. The in-depth work, between appointments.",
       },
       {
         title: "Observe",
         description:
-          "Sleep diary, daily log, rhythms, medication intake, side effects, craving journal. What happened, day after day, as they noted it.",
+          "Sleep diary, daily log, medication intake, side effects, “When the urge rises”, and soon rhythms. What happened, day after day, as they noted it.",
       },
       {
         title: "Understand",
         description:
-          "Psychoeducation sheets, naming what I feel. What you explain in consultation, to reread at home.",
+          "Soon, naming what I feel. What you explain in consultation, to reread at home.",
       },
       {
         title: "Answer",
@@ -109,7 +109,7 @@ export const en: Dictionary = {
       {
         title: "Hold on",
         description:
-          "Safety plan, distress tolerance, grounding, breathing. Tools for hard moments, prepared together, within reach.",
+          "Safety plan, grounding, breathing. Tools for hard moments, prepared together, within reach.",
       },
     ],
     manifesto: {
@@ -123,8 +123,8 @@ export const en: Dictionary = {
           text: "They can stop sharing their entries, export them or erase them.",
         },
         {
-          title: "HDS hosting in preparation",
-          text: "Pamoio is moving to a certified Health Data Host. The current hosting is not certified yet.",
+          title: "No advertising, no data sold",
+          text: "Pamoio sells no data and shows no advertising. Your subscription is its only income.",
         },
       ],
       link: "Data and security in detail",
@@ -154,7 +154,7 @@ export const en: Dictionary = {
   features: {
     pageTitle: "Features",
     metaDescription:
-      "A library of tools to choose from according to the diagnosis: sleep diary, PHQ-9, safety plan, naming what I feel, Beck's thought records, and more.",
+      "A library of tools to choose from according to the diagnosis: sleep diary, PHQ-9, safety plan, behavioural activation, Beck's thought records, and more.",
     eyebrow: "Features",
     heading: "What you can hand over to your patient.",
     description:
@@ -167,8 +167,7 @@ export const en: Dictionary = {
           { name: "Beck's thought records" },
           { name: "Graded exposure" },
           { name: "Behavioural activation" },
-          { name: "Mental imagery reprocessing" },
-          { name: "Decisional balance" },
+          { name: "Decisional balance", soon: true },
         ],
       },
       {
@@ -177,18 +176,17 @@ export const en: Dictionary = {
         modules: [
           { name: "Sleep diary" },
           { name: "Daily log" },
-          { name: "Rhythms and regularity" },
           { name: "Medication intake" },
           { name: "Side effects" },
-          { name: "Craving journal" },
+          { name: "When the urge rises" },
+          { name: "Rhythms and regularity", soon: true },
         ],
       },
       {
         title: "Understand",
         tagline: "What you explain in consultation, to reread at home.",
         modules: [
-          { name: "Psychoeducation sheets" },
-          { name: "Naming what I feel" },
+          { name: "Naming what I feel", soon: true },
         ],
       },
       {
@@ -203,12 +201,12 @@ export const en: Dictionary = {
         tagline: "Tools for hard moments, prepared together, within reach.",
         modules: [
           { name: "Safety plan" },
-          { name: "Distress tolerance" },
           { name: "Grounding" },
           { name: "Breathing" },
         ],
       },
     ],
+    soon: "Coming soon",
     gallery: {
       eyebrow: "A preview",
       title: "What your patient sees on their phone.",
@@ -405,7 +403,7 @@ export const en: Dictionary = {
         period: "/ month",
         features: [
           `Up to ${OFFERS.zelai.maxPatients} followed patients`,
-          "Every module and scale",
+          "Every module",
         ],
         note: {
           label: "Founders:",
@@ -419,7 +417,7 @@ export const en: Dictionary = {
         period: "/ month",
         features: [
           "Unlimited followed patients",
-          "Every module and scale",
+          "Every module",
         ],
         note: {
           label: "Founders:",
@@ -450,7 +448,7 @@ export const en: Dictionary = {
       items: [
         "Practitioner web space",
         "Free patient app",
-        "Every module and every scale",
+        "Every module",
         "Full history and export",
         "Email support",
       ],
@@ -481,7 +479,7 @@ export const en: Dictionary = {
     boxText:
       "Pamoio is designed as a digital logbook, not as a medical device. The app only displays: a raw figure, a neutral history, a score without interpretation. No threshold, no signal, no comparison to a norm. The clinical reading belongs to you.",
     paragraph4:
-      "Your patients' entries are health data within the meaning of Article 9 of the GDPR. The patient can stop sharing them, and can request the export or erasure of their data at any time. Pamoio is moving to hosting certified for health data (HDS): the move is being prepared, and the current hosting is not certified yet.",
+      "Your patients' entries are health data within the meaning of Article 9 of the GDPR. The patient can stop sharing them, and can request the export or erasure of their data at any time.",
   },
 
   demo: {
