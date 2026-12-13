@@ -124,7 +124,7 @@ export const en: Dictionary = {
         },
         {
           title: "No advertising, no data sold",
-          text: "Pamoio sells no data and shows no advertising. Your subscription is its only income.",
+          text: "Pamoio sells no data and shows no advertising.",
         },
       ],
       link: "Data and security in detail",

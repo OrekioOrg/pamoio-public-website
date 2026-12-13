@@ -139,7 +139,7 @@ export const fr = {
         },
         {
           title: "Ni publicité, ni revente",
-          text: "Pamoio ne vend aucune donnée et n'affiche aucune publicité. Votre abonnement est son seul revenu.",
+          text: "Pamoio ne vend aucune donnée et n'affiche aucune publicité.",
         },
       ],
       link: "Données et sécurité en détail",
