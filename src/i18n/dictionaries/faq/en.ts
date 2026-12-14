@@ -70,10 +70,10 @@ export const faqEn: FaqCopy = {
         },
         {
           id: "team",
-          question: "Who builds Pamoio?",
+          question: "Who are we?",
           answer: [
             [
-              "Two people: an advanced practice nurse in psychiatry, who makes the clinical choices, and a developer, who builds the product. ",
+              "Two people: an advanced practice nurse in psychiatry, who writes its clinical content, and a developer, who built the app. ",
               { href: "/en/about", text: "Read more" },
               ".",
             ],
@@ -89,7 +89,7 @@ export const faqEn: FaqCopy = {
           id: "tools",
           question: "Which tools can I give my patient?",
           answer: [
-            ["You have a library of tools covering a wide range of situations. According to the diagnosis and the stage of care, you choose for instance the sleep diary for insomnia, Beck's thought records or behavioural activation for depression, graded exposure for an anxiety disorder, the craving journal for an addiction, or the safety plan for moments of crisis."],
+            ["You have a library of tools covering a wide range of situations. According to the diagnosis and the stage of care, you choose for instance the sleep diary for insomnia, Beck's thought records or behavioural activation for depression, graded exposure for an anxiety disorder, “When the urge rises” (craving journal) for an addiction, or the safety plan for moments of crisis."],
             [
               { href: "/en/features", text: "See the list of tools" },
               ".",
@@ -338,7 +338,7 @@ export const faqEn: FaqCopy = {
           id: "price",
           question: "How much does Pamoio cost?",
           answer: [
-            [`Zelai: ${eur(zelai.month)} per month, up to ${zelai.maxPatients} followed patients. Mendi: ${eur(mendi.month)} per month, unlimited patients. Both plans give access to every module and scale.`],
+            [`Zelai: ${eur(zelai.month)} per month, up to ${zelai.maxPatients} followed patients. Mendi: ${eur(mendi.month)} per month, unlimited patients. Both plans give access to every module.`],
             [`Paid yearly, one month is free: ${eur(zelai.year)} for Zelai, ${eur(mendi.year)} for Mendi. VAT not applicable, article 293 B of the French General Tax Code.`],
           ],
         },

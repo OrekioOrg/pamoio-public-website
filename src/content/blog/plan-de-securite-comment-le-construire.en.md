@@ -40,13 +40,13 @@ When the patient opens their plan, nothing is recorded: neither the moment, nor 
 
 Alongside the six steps, the patient has two spaces that are never passed on to you: their reasons to hold on, photos each accompanied by a sentence, and an anchor sentence shown at the end of the pathway. You know they exist, never what they contain. It is the only Pamoio module where part of what the patient writes is, by design, invisible to you.
 
-Another particularity deserves to be said: the plan is the only module that is not subject to the patient's sharing consent, because it is built by two and hiding it would take away from you what you wrote yourself. The patient is told so where they write.
+Another particularity deserves to be said: like the consultation notebook, the plan is not subject to the patient's sharing consent, because it is built by two and hiding it would take away from you what you wrote yourself. The patient is told so where they write.
 
 Pamoio makes the plan available, and nothing more. Consistent with its status as a digital logbook, not a medical device (see [About](/en/about)): risk assessment and care remain yours.
 
 ## In practice
 
-The plan benefits from being reviewed: after a crisis, after a change in circumstances, or simply at regular intervals, and Pamoio lets you date that review. A version using the informal "tu", with more concrete titles, exists for adolescents; it is you who switch it on. The [Grounding, Breathing and Distress tolerance](/en/features) modules are often opened alongside, as a toolkit for step 2. A safety plan supports care, without replacing it.
+The plan benefits from being reviewed: after a crisis, after a change in circumstances, or simply at regular intervals, and Pamoio lets you date that review. The [Grounding and Breathing](/en/features) modules are often opened alongside, as a toolkit for step 2. A safety plan supports care, without replacing it.
 
 ## Sources
 

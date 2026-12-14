@@ -1,8 +1,8 @@
 ---
 title: "Nommer ce que je ressens : pourquoi le mot juste compte en consultation"
-description: "Passer de « je me sens mal » à un mot précis. Les modèles, l'intérêt clinique, et ce que Pamoio en fait : afficher, sans conclure."
+description: "Passer de « je me sens mal » à un mot précis. Les modèles, l'intérêt clinique, et ce que Pamoio prépare."
 date: "2026-09-08"
-updated: "2026-09-16"
+updated: "2026-12-13"
 author: "L’équipe Pamoio"
 tags: ["nommer ce que je ressens", "régulation émotionnelle", "TCC"]
 draft: false
@@ -24,15 +24,13 @@ Nommer une émotion avec justesse, ce qu'on appelle la granularité émotionnell
 
 Plusieurs modèles coexistent : la roue de Plutchik (huit émotions primaires, avec intensités et combinaisons), la *Geneva Emotion Wheel*, un instrument de recherche, ou la roue des sentiments de Gloria Willcox (1982), organisée en cercles concentriques et issue de l'analyse transactionnelle. Ils n'ont ni la même origine ni le même usage, mais aucun n'est un instrument de mesure : ce sont des cartes. Pamoio s'appuie sur la roue de Willcox, la plus simple à lire pour un patient, en huit familles.
 
-## Ce que Pamoio en fait, et ce qui vous appartient
+## Bientôt dans Pamoio
 
-Dans Pamoio, Nommer ce que je ressens est un module que vous ouvrez quand vous le jugez utile. Entre deux rendez-vous, le patient choisit une famille, puis une nuance aussi fine qu'il le souhaite, note une intensité de 1 à 5, le contexte et, s'il le veut, quelques mots. S'il ne trouve pas de mot, il peut enregistrer une entrée sans mot. Au rendez-vous suivant, vous retrouvez ces entrées telles quelles, dans l'ordre où il les a écrites.
-
-Pamoio ne résume pas l'humeur, ne trace aucune courbe interprétée et n'émet aucun signal. Vous lisez les mots du patient. Comme pour les autres modules, c'est cohérent avec son statut de carnet de bord numérique, et non de dispositif médical (voir [À propos](/fr/a-propos)).
+Nommer ce que je ressens arrive dans Pamoio dans les prochaines semaines. Vous l'ouvrirez à votre patient quand vous le jugerez utile. Entre deux rendez-vous, il pourra mettre un mot sur ce qu'il ressent, aussi précis qu'il le souhaite, et vous retrouverez ses entrées telles qu'il les a écrites au rendez-vous suivant. La lecture clinique restera la vôtre.
 
 ## En pratique
 
-Le module se prête à un usage court et répété : quelques entrées par semaine, plutôt qu'un journal détaillé. Il est souvent ouvert avec [Mon suivi quotidien](/fr/fonctionnalites) et, pour les moments de forte intensité, avec le [plan de sécurité](/fr/blog/plan-de-securite-comment-le-construire) et le module [Ancrage](/fr/fonctionnalites).
+Un tel outil se prête à un usage court et répété : quelques entrées par semaine, plutôt qu'un journal détaillé. Il gagne à être ouvert avec [Mon suivi quotidien](/fr/fonctionnalites) et, pour les moments de forte intensité, avec le [plan de sécurité](/fr/blog/plan-de-securite-comment-le-construire) et le module [Ancrage](/fr/fonctionnalites).
 
 ## Sources
 

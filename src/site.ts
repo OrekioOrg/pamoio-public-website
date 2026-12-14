@@ -25,7 +25,7 @@ export const COMPANY = {
 // Official profiles of the brand elsewhere (LinkedIn, Instagram, app
 // stores…). Emitted as the Organization's `sameAs`, which is how Google
 // links them to the Pamoio knowledge panel. Add each URL as it goes live.
-export const APP_URL = "https://orekio.app";
+export const APP_URL = "https://pamoio.app";
 
 // Every sign-up call to action on the site leads to the app's sign-up funnel.
 // The funnel's first step reads the chosen offer from `?offre=<key>`, which

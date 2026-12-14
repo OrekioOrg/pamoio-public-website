@@ -52,9 +52,9 @@ Quelques repères simples aident à faire vivre ce travail entre les séances :
 
 ## Ce qu'un outil numérique peut apporter
 
-[Pamoio](/fr/fonctionnalites) a été conçu pour ce temps entre deux rendez-vous. Depuis votre espace web, vous ouvrez à chaque patient les outils qui correspondent à sa situation et au moment du suivi : agenda du sommeil, suivi quotidien, PHQ-9, colonnes de Beck, plan de sécurité, et d'autres. Il les retrouve sur son téléphone, s'en sert chez lui, même sans connexion, avec des rappels que vous posez et qu'il peut décaler. À la fin d'une séance, vous pouvez lui laisser un récapitulatif dans son carnet de consultation ; il y note ses questions pour la fois suivante.
+[Pamoio](/fr/fonctionnalites) a été conçu pour ce temps entre deux rendez-vous (nous racontons pourquoi dans [Entre deux rendez-vous, la consultation continue](/fr/blog/entre-deux-rendez-vous-la-consultation-continue)). Depuis votre espace web, vous ouvrez à chaque patient les outils qui correspondent à sa situation et au moment du suivi : agenda du sommeil, suivi quotidien, PHQ-9, colonnes de Beck, activation comportementale, plan de sécurité. Il les retrouve sur son téléphone et s'en sert chez lui, même sans connexion, avec un rappel à l'heure choisie ensemble. À la fin d'une séance, vous pouvez lui laisser un récapitulatif dans son [carnet de consultation](/fr/blog/carnet-de-consultation) ; il y note ses questions pour la fois suivante.
 
-Au rendez-vous suivant, ses saisies vous attendent, datées et telles qu'il les a faites. Pamoio les affiche, calcule les scores des échelles, et s'arrête là : aucune interprétation, aucune alerte, aucune comparaison à une norme. Pamoio est conçu comme un carnet de bord numérique, et non comme un dispositif médical ; la lecture clinique vous appartient. Le patient, lui, garde la main : il peut arrêter le partage de ses saisies, les exporter ou les effacer.
+Au rendez-vous suivant, ses saisies vous attendent, datées et telles qu'il les a faites. La lecture clinique reste la vôtre. Le patient, lui, garde la main : il peut arrêter le partage de ses saisies, les exporter ou les effacer.
 
 ## Sources
 

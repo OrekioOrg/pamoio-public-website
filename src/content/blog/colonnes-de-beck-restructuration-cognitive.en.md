@@ -29,7 +29,7 @@ The record is filled in as close as possible to the moment the emotion occurred;
 
 ## What Pamoio does with it, and what belongs to you
 
-In Pamoio, Beck's thought records are a module you open, usually after some initial work on emotions (for example with [Naming what I feel](/en/blog/nommer-ce-que-je-ressens)). The patient fills in their records from their phone, between two appointments, in five steps: situation, emotion, automatic thought, arguments, alternative thought. You then find them in full, record by record, with the date, and you can reread two of them side by side.
+In Pamoio, Beck's thought records are a module you open, usually after some initial work on emotions (for example with [Naming what I feel](/en/blog/nommer-ce-que-je-ressens), coming soon). The patient fills in their records from their phone, between two appointments, in five steps: situation, emotion, automatic thought, arguments, alternative thought. You then find them in full, record by record, with the date, and you can reread two of them side by side.
 
 Pamoio does not analyse the content, counts nothing and spots no distortion in your place. Spotting distortions and rereading happen in consultation. This is consistent with its status as a digital logbook, not a medical device (see [About](/en/about)).
 

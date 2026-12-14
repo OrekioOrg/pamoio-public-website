@@ -4,6 +4,12 @@ import { OFFERS, eurFr as eur } from "../../offers";
 import { assistantFr } from "./assistant/fr";
 import { faqFr } from "./faq/fr";
 
+/** Un module de la page Fonctionnalités. `soon` : annoncé, pas encore ouvert. */
+export interface FeatureModule {
+  name: string;
+  soon?: boolean;
+}
+
 /** Une carte de la page Tarifs. `note` : l'encart propre à l'offre. */
 export interface PricingPlan {
   name: string;
@@ -60,11 +66,11 @@ export const fr = {
     reassurance: [
       `${OFFERS.founders.freeMonths} mois gratuits pour les ${OFFERS.founders.seats} premiers`,
       "Application gratuite pour le patient",
-      "Hébergement certifié HDS en préparation",
+      "Sans engagement",
     ],
     screens: {
       practitioner:
-        "L'espace praticien : le suivi quotidien d'une patiente fictive sur un an, une courbe par indicateur, en valeurs brutes.",
+        "L'espace praticien : le suivi quotidien d'un patient fictif sur six mois, une courbe par indicateur, en valeurs brutes.",
       patientHome:
         "L'accueil de l'application patient : ce qui est prévu aujourd'hui, puis les outils ouverts par le praticien, rangés par thème.",
     },
@@ -98,17 +104,17 @@ export const fr = {
       {
         title: "S'exercer",
         description:
-          "Colonnes de Beck, exposition graduée, activation comportementale, imagerie mentale, balance décisionnelle. Le travail de fond, entre deux rendez-vous.",
+          "Colonnes de Beck, exposition graduée, activation comportementale, et bientôt la balance décisionnelle. Le travail de fond, entre deux rendez-vous.",
       },
       {
         title: "Observer",
         description:
-          "Agenda du sommeil, suivi quotidien, rythmes, prise du traitement, effets indésirables, journal de craving. Ce qui s'est passé, jour après jour, tel qu'il l'a noté.",
+          "Agenda du sommeil, suivi quotidien, prise du traitement, effets indésirables, « Quand l'envie monte », et bientôt les rythmes. Ce qui s'est passé, jour après jour, tel qu'il l'a noté.",
       },
       {
         title: "Comprendre",
         description:
-          "Fiches de psychoéducation, nommer ce que je ressens. Ce que vous lui expliquez en consultation, à relire chez lui.",
+          "Bientôt, nommer ce que je ressens. Ce que vous lui expliquez en consultation, à relire chez lui.",
       },
       {
         title: "Répondre",
@@ -118,7 +124,7 @@ export const fr = {
       {
         title: "Tenir",
         description:
-          "Plan de sécurité, tolérance à la détresse, ancrage, respiration. Les outils des moments difficiles, préparés ensemble, à portée de main.",
+          "Plan de sécurité, ancrage, respiration. Les outils des moments difficiles, préparés ensemble, à portée de main.",
       },
     ],
     manifesto: {
@@ -132,8 +138,8 @@ export const fr = {
           text: "Il peut arrêter le partage de ses saisies, les exporter ou les effacer.",
         },
         {
-          title: "Hébergement HDS en préparation",
-          text: "Pamoio passe sur un hébergeur certifié Hébergeur de Données de Santé. L'hébergement actuel n'est pas encore certifié.",
+          title: "Ni publicité, ni revente",
+          text: "Pamoio ne vend aucune donnée et n'affiche aucune publicité.",
         },
       ],
       link: "Données et sécurité en détail",
@@ -163,7 +169,7 @@ export const fr = {
   features: {
     pageTitle: "Fonctionnalités : les outils de suivi thérapeutique",
     metaDescription:
-      "Les outils de suivi thérapeutique à confier à votre patient selon le diagnostic : agenda du sommeil, suivi quotidien, PHQ-9, plan de sécurité, colonnes de Beck, activation comportementale.",
+      "Les outils de suivi thérapeutique à confier à votre patient selon le diagnostic : agenda du sommeil, PHQ-9, plan de sécurité, activation comportementale, colonnes de Beck, et plus.",
     eyebrow: "Fonctionnalités",
     heading: "Ce que vous pouvez confier à votre patient.",
     description:
@@ -176,9 +182,8 @@ export const fr = {
           { name: "Colonnes de Beck" },
           { name: "Exposition graduée" },
           { name: "Activation comportementale" },
-          { name: "Retraitement par imagerie mentale" },
-          { name: "Balance décisionnelle" },
-        ],
+          { name: "Balance décisionnelle", soon: true },
+        ] as FeatureModule[],
       },
       {
         title: "Observer",
@@ -186,38 +191,37 @@ export const fr = {
         modules: [
           { name: "Agenda du sommeil" },
           { name: "Suivi quotidien" },
-          { name: "Rythmes et régularité" },
           { name: "Prise du traitement" },
           { name: "Effets indésirables" },
-          { name: "Journal de craving" },
-        ],
+          { name: "Quand l'envie monte" },
+          { name: "Rythmes et régularité", soon: true },
+        ] as FeatureModule[],
       },
       {
         title: "Comprendre",
         tagline: "Ce que vous lui expliquez en consultation, à relire chez lui.",
         modules: [
-          { name: "Fiches de psychoéducation" },
-          { name: "Nommer ce que je ressens" },
-        ],
+          { name: "Nommer ce que je ressens", soon: true },
+        ] as FeatureModule[],
       },
       {
         title: "Répondre",
         tagline: "Un score, jamais une interprétation.",
         modules: [
           { name: "PHQ-9" },
-        ],
+        ] as FeatureModule[],
       },
       {
         title: "Tenir",
         tagline: "Les outils des moments difficiles, préparés ensemble, à portée de main.",
         modules: [
           { name: "Plan de sécurité" },
-          { name: "Tolérance à la détresse" },
           { name: "Ancrage" },
           { name: "Respiration" },
-        ],
+        ] as FeatureModule[],
       },
     ],
+    soon: "Bientôt disponible",
     gallery: {
       eyebrow: "Aperçu",
       title: "Ce que votre patient voit sur son téléphone.",
@@ -239,40 +243,64 @@ export const fr = {
           alt: "Suivi quotidien : la saisie du jour, un curseur par indicateur.",
         },
         {
-          src: "galerie-beck.png",
+          src: "galerie-beck-accueil.png",
           name: "Colonnes de Beck",
           family: "S'exercer",
-          alt: "Colonnes de Beck : les faits qui vont dans le sens de la pensée, et ceux qui la contredisent.",
+          alt: "Colonnes de Beck : l'accueil, les six étapes d'une pensée à noter, puis les pensées déjà travaillées.",
         },
         {
-          src: "galerie-activites.png",
+          src: "galerie-activites-accueil.png",
           name: "Activation comportementale",
           family: "S'exercer",
-          alt: "Activation comportementale : les activités préparées avec le praticien, de la plus facile à la plus difficile, chacune reliée à un domaine de vie.",
+          alt: "Activation comportementale : prévoir une activité, ce qui est fait aujourd'hui, et la semaine en cours.",
         },
         {
-          src: "galerie-emotions.png",
-          name: "Nommer ce que je ressens",
-          family: "Comprendre",
-          alt: "Nommer ce que je ressens : les huit familles d'émotions.",
+          src: "galerie-exposition.png",
+          name: "Exposition graduée",
+          family: "S'exercer",
+          alt: "Exposition graduée : les situations choisies avec le soignant, de la plus facile à la plus difficile, avec le nombre d'exercices.",
         },
         {
-          src: "galerie-phq9.png",
+          src: "galerie-traitement.png",
+          name: "Prise du traitement",
+          family: "Observer",
+          alt: "Prise du traitement : la journée par moment de prise, pris ou pas pris, et « Tout pris comme prévu ».",
+        },
+        {
+          src: "galerie-effets-indesirables.png",
+          name: "Effets indésirables",
+          family: "Observer",
+          alt: "Effets indésirables : un curseur par effet, de 0 (pas du tout) à 10 (énormément).",
+        },
+        {
+          src: "galerie-envie.png",
+          name: "Quand l'envie monte",
+          family: "Observer",
+          alt: "Quand l'envie monte : noter une envie d'un chiffre, de 0 à 10, le reste peut attendre.",
+        },
+        {
+          src: "galerie-phq9-accueil.png",
           name: "PHQ-9",
           family: "Répondre",
-          alt: "PHQ-9 : une question et ses quatre réponses possibles.",
+          alt: "PHQ-9 : remplir le questionnaire, et les questionnaires déjà remplis, sans score affiché.",
         },
         {
-          src: "galerie-plan-securite.png",
+          src: "galerie-plan-securite-proches.png",
           name: "Plan de sécurité",
           family: "Tenir",
-          alt: "Plan de sécurité : les proches à contacter, avec un bouton pour appeler.",
+          alt: "Plan de sécurité : les proches à contacter, avec un bouton pour appeler ou écrire.",
         },
         {
-          src: "respiration-coherence.png",
+          src: "galerie-respiration.png",
           name: "Respiration",
           family: "Tenir",
-          alt: "Respiration en cohérence cardiaque : la boule qui guide l'inspiration.",
+          alt: "Respiration : les exercices choisis avec le soignant, cohérence cardiaque, respiration carrée et 4-7-8.",
+        },
+        {
+          src: "galerie-ancrage.png",
+          name: "Ancrage",
+          family: "Tenir",
+          alt: "Ancrage 5-4-3-2-1 : repérer cinq choses que l'on voit, un toucher du rond à chaque chose vue.",
         },
       ],
     },
@@ -330,7 +358,7 @@ export const fr = {
           eyebrow: "Suivi quotidien",
           title: "Consultez chaque indicateur sur la période de votre choix.",
           text: "Une courbe par indicateur, la plage des valeurs de la période et le nombre de jours notés.",
-          alt: "Le suivi quotidien sur un an : une courbe par indicateur.",
+          alt: "Le suivi quotidien sur six mois : une courbe par indicateur.",
         },
         {
           src: "praticien-plan-securite.png",
@@ -338,7 +366,7 @@ export const fr = {
           eyebrow: "Plan de sécurité",
           title: "Le plan de sécurité, avec les mots du patient.",
           text: "Six étapes, rédigées avec lui et revues ensemble en consultation.",
-          alt: "Le plan de sécurité d'une patiente fictive, étape des signes avant-coureurs.",
+          alt: "Le plan de sécurité d'un patient fictif, étape des signes avant-coureurs.",
         },
       ],
     },
@@ -414,7 +442,7 @@ export const fr = {
         period: "/ mois",
         features: [
           `Jusqu'à ${OFFERS.zelai.maxPatients} patients suivis`,
-          "Tous les modules et échelles",
+          "Tous les modules",
         ],
         note: {
           label: "Fondateurs :",
@@ -428,7 +456,7 @@ export const fr = {
         period: "/ mois",
         features: [
           "Patients suivis illimités",
-          "Tous les modules et échelles",
+          "Tous les modules",
         ],
         note: {
           label: "Fondateurs :",
@@ -459,7 +487,7 @@ export const fr = {
       items: [
         "Espace web praticien",
         "Application patient gratuite",
-        "Tous les modules et toutes les échelles",
+        "Tous les modules",
         "Historique complet et export",
         "Support par email",
       ],
@@ -481,22 +509,22 @@ export const fr = {
     eyebrow: "À propos",
     heading: "Pamoio est né en consultation.",
     paragraph1:
-      "Tout praticien connaît la scène. Une feuille d'exercice remise en fin de rendez-vous, un agenda du sommeil photocopié, un questionnaire à rapporter. Au rendez-vous suivant, la feuille est restée dans un tiroir, ou revient à moitié remplie, et l'on reconstruit de mémoire ce qui s'est passé. Pamoio est parti de là : mettre sur le téléphone du patient les outils courants de la psychiatrie et de la psychologie. Il les utilise entre deux rendez-vous, et vous les relisez avec lui au rendez-vous suivant, en libéral comme à l'hôpital.",
+      "Entre deux rendez-vous, il se passe des semaines. Au moment d'en parler, les derniers jours prennent toute la place et les détails s'estompent : c'est vrai pour chacun d'entre nous. Et les exercices proposés en consultation doivent trouver leur place dans une vie déjà bien remplie. Y penser au bon moment n'a rien d'évident. Pamoio est parti de là : mettre sur le téléphone du patient les outils courants de la psychiatrie et de la psychologie, pour qu'il les ait sous la main. Il les utilise entre deux rendez-vous, et vous les relisez avec lui au rendez-vous suivant, en libéral comme à l'hôpital.",
     paragraph2:
-      "Vous invitez votre patient par email, puis vous ouvrez l'accès aux outils un à un, selon les besoins de la consultation : agenda du sommeil, colonnes de Beck, PHQ-9, plan de sécurité, et bien d'autres. Il les utilise depuis son téléphone, même sans connexion. Ce qu'il saisit vous attend pour le prochain rendez-vous, tel quel. Pamoio restitue, la lecture clinique reste vôtre.",
+      "Vous invitez votre patient par email, puis vous ouvrez l'accès aux outils un à un, selon les besoins de la consultation : agenda du sommeil, colonnes de Beck, activation comportementale, plan de sécurité, et bien d'autres. Il les utilise depuis son téléphone, même sans connexion. Ce qu'il saisit vous attend pour le prochain rendez-vous, tel quel. Pamoio restitue, la lecture clinique reste vôtre.",
     paragraph3:
-      "Pamoio est conçu par deux personnes : un infirmier en pratique avancée en psychiatrie, qui porte les choix cliniques, et un développeur, qui porte le produit. Pamoio ne vend aucune donnée et n'affiche aucune publicité.",
+      "Pamoio est né de deux regards : celui d'un infirmier en pratique avancée en psychiatrie, qui en écrit les contenus cliniques, et celui d'un développeur, qui a construit l'application. Des collègues l'ont essayé pendant plusieurs mois, et leurs retours l'ont façonné. Pamoio ne vend aucune donnée et n'affiche aucune publicité.",
     boxTitle: "Un carnet de bord, pas un dispositif médical",
     boxText:
       "Pamoio est conçu comme un carnet de bord numérique, et non comme un dispositif médical. L'application se limite à afficher : un chiffre brut, un historique neutre, un score sans interprétation. Aucun seuil, aucun signal, aucune comparaison à une norme. La lecture clinique vous appartient.",
     paragraph4:
-      "Les saisies de vos patients sont des données de santé au sens de l'article 9 du RGPD. Le patient peut arrêter leur partage, et demander l'export ou l'effacement de ses données à tout moment. Pamoio passe sur un hébergement certifié données de santé (HDS) : le passage est en préparation, et l'hébergement actuel n'est pas encore certifié.",
+      "Les saisies de vos patients sont des données de santé au sens de l'article 9 du RGPD. Le patient peut arrêter leur partage, et demander l'export ou l'effacement de ses données à tout moment.",
   },
 
   demo: {
-    title: "Réservez votre démo",
+    title: "Demandez une démonstration",
     subtitle:
-      "Le temps d'un appel, découvrez comment ouvrir un outil, ce que votre patient voit sur son téléphone et ce que vous retrouvez avant de le revoir. Venez avec vos questions.",
+      "Le temps d'une visio, découvrez comment ouvrir un outil, ce que votre patient voit sur son téléphone et ce que vous retrouvez avant de le revoir. Venez avec vos questions.",
     name: "Nom",
     email: "E-mail professionnel",
     profession: "Métier",
@@ -513,7 +541,7 @@ export const fr = {
     submit: "Demander une démo",
     sending: "Envoi en cours, jusqu'à une minute…",
     sentTitle: "Demande envoyée.",
-    sentText: "Nous vous écrivons à {email} pour organiser un appel.",
+    sentText: "Nous vous écrivons à {email} pour organiser la visio.",
     error: "L'envoi n'a pas abouti. Écrivez-nous à",
     tooMany: "Trop de demandes depuis votre connexion. Réessayez plus tard ou écrivez-nous à",
     noScript: "Le formulaire demande JavaScript. Écrivez-nous à",
@@ -624,7 +652,7 @@ export const fr = {
     heading: "Une question, ou envie d'une démonstration ?",
     description: [
       "Écrivez-nous en une ligne : votre métier, et ce que vous attendez de Pamoio. Nous répondons personnellement. Pour commencer tout de suite, le compte se crée sur ",
-      { href: "https://orekio.app", text: "orekio.app", external: true },
+      { href: "https://pamoio.app", text: "pamoio.app", external: true },
       ". Beaucoup de réponses sont déjà dans la ",
       { href: "/fr/faq", text: "FAQ" },
       ".",

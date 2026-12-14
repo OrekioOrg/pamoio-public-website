@@ -114,7 +114,14 @@ export default async function FonctionnalitesPage({
                       className="flex items-start gap-2 text-[15px] text-on-surface"
                     >
                       <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-secondary" />
-                      <span>{module.name}</span>
+                      <span>
+                        {module.name}
+                        {module.soon && (
+                          <span className="ml-2 whitespace-nowrap rounded-full bg-surface-container px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.08em] text-on-surface-variant">
+                            {dict.soon}
+                          </span>
+                        )}
+                      </span>
                     </li>
                   ))}
                 </ul>

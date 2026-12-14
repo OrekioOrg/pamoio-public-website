@@ -51,11 +51,11 @@ export const en: Dictionary = {
     reassurance: [
       `${OFFERS.founders.freeMonths} months free for the first ${OFFERS.founders.seats}`,
       "Free app for patients",
-      "HDS-certified hosting in preparation",
+      "No commitment",
     ],
     screens: {
       practitioner:
-        "The practitioner space: a fictional patient's daily log over a year, one curve per indicator, as raw values.",
+        "The practitioner space: a fictional patient's daily log over six months, one curve per indicator, as raw values.",
       patientHome:
         "The patient app's home screen: what is planned today, then the tools the practitioner has opened, grouped by theme.",
     },
@@ -89,17 +89,17 @@ export const en: Dictionary = {
       {
         title: "Practise",
         description:
-          "Beck's thought records, graded exposure, behavioural activation, mental imagery, decisional balance. The in-depth work, between appointments.",
+          "Beck's thought records, graded exposure, behavioural activation, and soon decisional balance. The in-depth work, between appointments.",
       },
       {
         title: "Observe",
         description:
-          "Sleep diary, daily log, rhythms, medication intake, side effects, craving journal. What happened, day after day, as they noted it.",
+          "Sleep diary, daily log, medication intake, side effects, “When the urge rises”, and soon rhythms. What happened, day after day, as they noted it.",
       },
       {
         title: "Understand",
         description:
-          "Psychoeducation sheets, naming what I feel. What you explain in consultation, to reread at home.",
+          "Soon, naming what I feel. What you explain in consultation, to reread at home.",
       },
       {
         title: "Answer",
@@ -109,7 +109,7 @@ export const en: Dictionary = {
       {
         title: "Hold on",
         description:
-          "Safety plan, distress tolerance, grounding, breathing. Tools for hard moments, prepared together, within reach.",
+          "Safety plan, grounding, breathing. Tools for hard moments, prepared together, within reach.",
       },
     ],
     manifesto: {
@@ -123,8 +123,8 @@ export const en: Dictionary = {
           text: "They can stop sharing their entries, export them or erase them.",
         },
         {
-          title: "HDS hosting in preparation",
-          text: "Pamoio is moving to a certified Health Data Host. The current hosting is not certified yet.",
+          title: "No advertising, no data sold",
+          text: "Pamoio sells no data and shows no advertising.",
         },
       ],
       link: "Data and security in detail",
@@ -154,7 +154,7 @@ export const en: Dictionary = {
   features: {
     pageTitle: "Features",
     metaDescription:
-      "A library of tools to choose from according to the diagnosis: sleep diary, PHQ-9, safety plan, naming what I feel, Beck's thought records, and more.",
+      "A library of tools to choose from according to the diagnosis: sleep diary, PHQ-9, safety plan, behavioural activation, Beck's thought records, and more.",
     eyebrow: "Features",
     heading: "What you can hand over to your patient.",
     description:
@@ -167,8 +167,7 @@ export const en: Dictionary = {
           { name: "Beck's thought records" },
           { name: "Graded exposure" },
           { name: "Behavioural activation" },
-          { name: "Mental imagery reprocessing" },
-          { name: "Decisional balance" },
+          { name: "Decisional balance", soon: true },
         ],
       },
       {
@@ -177,18 +176,17 @@ export const en: Dictionary = {
         modules: [
           { name: "Sleep diary" },
           { name: "Daily log" },
-          { name: "Rhythms and regularity" },
           { name: "Medication intake" },
           { name: "Side effects" },
-          { name: "Craving journal" },
+          { name: "When the urge rises" },
+          { name: "Rhythms and regularity", soon: true },
         ],
       },
       {
         title: "Understand",
         tagline: "What you explain in consultation, to reread at home.",
         modules: [
-          { name: "Psychoeducation sheets" },
-          { name: "Naming what I feel" },
+          { name: "Naming what I feel", soon: true },
         ],
       },
       {
@@ -203,12 +201,12 @@ export const en: Dictionary = {
         tagline: "Tools for hard moments, prepared together, within reach.",
         modules: [
           { name: "Safety plan" },
-          { name: "Distress tolerance" },
           { name: "Grounding" },
           { name: "Breathing" },
         ],
       },
     ],
+    soon: "Coming soon",
     gallery: {
       eyebrow: "A preview",
       title: "What your patient sees on their phone.",
@@ -230,40 +228,64 @@ export const en: Dictionary = {
           alt: "Daily log: today's entry, one slider per indicator.",
         },
         {
-          src: "galerie-beck.png",
+          src: "galerie-beck-accueil.png",
           name: "Beck's thought records",
           family: "Practise",
-          alt: "Beck's thought records: the facts that support the thought, and those that contradict it.",
+          alt: "Beck's thought records: the home screen, the six steps of a thought to note, then the thoughts already worked on.",
         },
         {
-          src: "galerie-activites.png",
+          src: "galerie-activites-accueil.png",
           name: "Behavioural activation",
           family: "Practise",
-          alt: "Behavioural activation: the activities prepared with the practitioner, from easiest to hardest, each linked to a life area.",
+          alt: "Behavioural activation: planning an activity, what has been done today, and the current week.",
         },
         {
-          src: "galerie-emotions.png",
-          name: "Naming what I feel",
-          family: "Understand",
-          alt: "Naming what I feel: the eight families of emotions.",
+          src: "galerie-exposition.png",
+          name: "Graded exposure",
+          family: "Practise",
+          alt: "Graded exposure: the situations chosen with the clinician, from easiest to hardest, with the number of exercises.",
         },
         {
-          src: "galerie-phq9.png",
+          src: "galerie-traitement.png",
+          name: "Medication intake",
+          family: "Observe",
+          alt: "Medication intake: the day by time of intake, taken or not taken, and one tap when everything was taken as planned.",
+        },
+        {
+          src: "galerie-effets-indesirables.png",
+          name: "Side effects",
+          family: "Observe",
+          alt: "Side effects: one slider per effect, from 0 (not at all) to 10 (a lot).",
+        },
+        {
+          src: "galerie-envie.png",
+          name: "When the urge rises",
+          family: "Observe",
+          alt: "When the urge rises: noting an urge with a number from 0 to 10, the rest can wait.",
+        },
+        {
+          src: "galerie-phq9-accueil.png",
           name: "PHQ-9",
           family: "Answer",
-          alt: "PHQ-9: one question and its four possible answers.",
+          alt: "PHQ-9: filling in the questionnaire, and the questionnaires already completed, with no score shown.",
         },
         {
-          src: "galerie-plan-securite.png",
+          src: "galerie-plan-securite-proches.png",
           name: "Safety plan",
           family: "Hold on",
-          alt: "Safety plan: the people to contact, with a button to call.",
+          alt: "Safety plan: the people to contact, with a button to call or write.",
         },
         {
-          src: "respiration-coherence.png",
+          src: "galerie-respiration.png",
           name: "Breathing",
           family: "Hold on",
-          alt: "Cardiac coherence breathing: the circle that guides each breath in.",
+          alt: "Breathing: the exercises chosen with the clinician, cardiac coherence, box breathing and 4-7-8.",
+        },
+        {
+          src: "galerie-ancrage.png",
+          name: "Grounding",
+          family: "Hold on",
+          alt: "5-4-3-2-1 grounding: spotting five things you can see, a tap on the circle for each one.",
         },
       ],
     },
@@ -321,7 +343,7 @@ export const en: Dictionary = {
           eyebrow: "Daily log",
           title: "View each indicator over the period of your choice.",
           text: "One curve per indicator, the range of values over the period and the number of days entered.",
-          alt: "The daily log over a year: one curve per indicator.",
+          alt: "The daily log over six months: one curve per indicator.",
         },
         {
           src: "praticien-plan-securite.png",
@@ -405,7 +427,7 @@ export const en: Dictionary = {
         period: "/ month",
         features: [
           `Up to ${OFFERS.zelai.maxPatients} followed patients`,
-          "Every module and scale",
+          "Every module",
         ],
         note: {
           label: "Founders:",
@@ -419,7 +441,7 @@ export const en: Dictionary = {
         period: "/ month",
         features: [
           "Unlimited followed patients",
-          "Every module and scale",
+          "Every module",
         ],
         note: {
           label: "Founders:",
@@ -450,7 +472,7 @@ export const en: Dictionary = {
       items: [
         "Practitioner web space",
         "Free patient app",
-        "Every module and every scale",
+        "Every module",
         "Full history and export",
         "Email support",
       ],
@@ -472,22 +494,22 @@ export const en: Dictionary = {
     eyebrow: "About",
     heading: "Pamoio was born in consultation.",
     paragraph1:
-      "Every practitioner knows the scene. An exercise sheet handed over at the end of an appointment, a photocopied sleep diary, a questionnaire to bring back. At the next appointment, the sheet stayed in a drawer, or comes back half filled in, and what happened is rebuilt from memory. Pamoio started there: putting the everyday tools of psychiatry and psychology on the patient's phone. They use them between two appointments, and you go over them together at the next appointment, in private practice as in hospital.",
+      "Weeks go by between two appointments. When the time comes to talk about them, the last few days take up all the room and the details fade: that is true for all of us. And the exercises suggested in consultation have to find their place in lives that are already full. Remembering them at the right moment is far from obvious. Pamoio started there: putting the everyday tools of psychiatry and psychology on the patient's phone, so they are close at hand. They use them between two appointments, and you go over them together at the next appointment, in private practice as in hospital.",
     paragraph2:
-      "You invite your patient by email, then open access to the tools one by one, as the consultation requires: sleep diary, Beck's thought records, PHQ-9, safety plan, and many more. They use them from their phone, even offline. What they write waits for you at the next appointment, as it is. Pamoio shows it, the clinical reading remains yours.",
+      "You invite your patient by email, then open access to the tools one by one, as the consultation requires: sleep diary, Beck's thought records, behavioural activation, safety plan, and many more. They use them from their phone, even offline. What they write waits for you at the next appointment, as it is. Pamoio shows it, the clinical reading remains yours.",
     paragraph3:
-      "Pamoio is built by two people: an advanced practice nurse in psychiatry, who makes the clinical choices, and a developer, who builds the product. Pamoio sells no data and shows no advertising.",
+      "Pamoio grew out of two perspectives: that of an advanced practice nurse in psychiatry, who writes its clinical content, and that of a developer, who built the app. Colleagues tried it for several months, and their feedback shaped it. Pamoio sells no data and shows no advertising.",
     boxTitle: "A logbook, not a medical device",
     boxText:
       "Pamoio is designed as a digital logbook, not as a medical device. The app only displays: a raw figure, a neutral history, a score without interpretation. No threshold, no signal, no comparison to a norm. The clinical reading belongs to you.",
     paragraph4:
-      "Your patients' entries are health data within the meaning of Article 9 of the GDPR. The patient can stop sharing them, and can request the export or erasure of their data at any time. Pamoio is moving to hosting certified for health data (HDS): the move is being prepared, and the current hosting is not certified yet.",
+      "Your patients' entries are health data within the meaning of Article 9 of the GDPR. The patient can stop sharing them, and can request the export or erasure of their data at any time.",
   },
 
   demo: {
-    title: "Book your demo",
+    title: "Request a demo",
     subtitle:
-      "In one call, see how you open a tool, what your patient sees on their phone and what you find before you meet again. Bring your questions.",
+      "In one video call, see how you open a tool, what your patient sees on their phone and what you find before you meet again. Bring your questions.",
     name: "Name",
     email: "Work email",
     profession: "Profession",
@@ -504,7 +526,7 @@ export const en: Dictionary = {
     submit: "Book a demo",
     sending: "Sending, up to a minute…",
     sentTitle: "Request sent.",
-    sentText: "We will write to {email} to set up a call.",
+    sentText: "We will write to {email} to set up the video call.",
     error: "The request did not go through. Write to us at",
     tooMany: "Too many requests from your connection. Try again later or write to us at",
     noScript: "This form needs JavaScript. Write to us at",
@@ -614,7 +636,7 @@ export const en: Dictionary = {
     heading: "A question, or would you like a demo?",
     description: [
       "Write to us in one line: your profession, and what you expect from Pamoio. We answer personally. To start right away, sign up on ",
-      { href: "https://orekio.app", text: "orekio.app", external: true },
+      { href: "https://pamoio.app", text: "pamoio.app", external: true },
       ". Many answers are already in the ",
       { href: "/en/faq", text: "FAQ" },
       ".",

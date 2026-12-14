@@ -40,13 +40,13 @@ Quand le patient ouvre son plan, rien n'est enregistré : ni le moment, ni la du
 
 À côté des six étapes, le patient dispose de deux espaces qui ne vous sont jamais transmis : ses raisons de tenir, des photos accompagnées chacune d'une phrase, et une phrase d'ancrage affichée à la fin du parcours. Vous savez qu'ils existent, jamais ce qu'ils contiennent. C'est le seul module de Pamoio où une partie de ce que le patient écrit vous est, par construction, invisible.
 
-Une autre particularité mérite d'être dite : le plan est le seul module qui n'est pas soumis au consentement de partage du patient, parce qu'il est construit à deux et que le masquer vous retirerait ce que vous avez écrit vous-même. Le patient en est informé à l'endroit où il écrit.
+Une autre particularité mérite d'être dite : comme le carnet de consultation, le plan n'est pas soumis au consentement de partage du patient, parce qu'il est construit à deux et que le masquer vous retirerait ce que vous avez écrit vous-même. Le patient en est informé à l'endroit où il écrit.
 
 Pamoio rend le plan disponible, et rien de plus. Cohérent avec son statut de carnet de bord numérique, et non de dispositif médical (voir [À propos](/fr/a-propos)) : l'évaluation du risque et la prise en charge restent les vôtres.
 
 ## En pratique
 
-Le plan gagne à être revu : après une crise, après un changement de situation, ou simplement à intervalle régulier, et Pamoio vous permet de dater cette revue. Une version tutoyée, aux titres plus concrets, existe pour les adolescents ; c'est vous qui l'activez. Les modules [Ancrage, Respiration et Tolérance à la détresse](/fr/fonctionnalites) sont souvent ouverts en parallèle, comme boîte à outils pour l'étape 2. Un plan de sécurité accompagne la prise en charge, sans la remplacer.
+Le plan gagne à être revu : après une crise, après un changement de situation, ou simplement à intervalle régulier, et Pamoio vous permet de dater cette revue. Les modules [Ancrage et Respiration](/fr/fonctionnalites) sont souvent ouverts en parallèle, comme boîte à outils pour l'étape 2. Un plan de sécurité accompagne la prise en charge, sans la remplacer.
 
 ## Sources
 
