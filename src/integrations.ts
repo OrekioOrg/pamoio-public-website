@@ -58,7 +58,8 @@ export const HOME_VIDEO: Partial<
   fr: {
     src: "/video/pamoio-presentation.mp4",
     poster: "/video/pamoio-presentation.jpg",
-    uploadDate: "2026-12-12",
+    // Date et heure ISO 8601 avec fuseau : Google refuse une date seule.
+    uploadDate: "2026-12-12T00:00:00+01:00",
     duration: "PT1M2S",
   },
 };
