@@ -111,14 +111,15 @@ Fichiers dans `public/brand/`.
 ### Exception : cartes d'offres (page Tarifs)
 
 Seul endroit du site où la marque s'autorise un registre expressif. Ces règles
-ne valent que pour ces deux cartes (`src/components/plan-card.tsx`).
+ne valent que pour cette carte (`src/components/plan-card.tsx`), seule depuis
+l'offre unique (OrekioOrg/Orekio#2960).
 
-- Titres `zelai` / `mendi` en **Bagel Fat One**, 72 px (60 px sur mobile), en
-  relief et à cheval sur la bordure. `#6BC9BF` peut y porter le titre zelai,
-  cerné de `#123F3A`, et le libellé de l'encart sur la carte sombre.
+- Titre `pamoio` en **Bagel Fat One**, 72 px (60 px sur mobile), en relief et à
+  cheval sur la bordure. `#6BC9BF` peut y porter le libellé de l'encart sur la
+  carte sombre.
 - Outfit **600** pour les prix, les libellés d'encart et les boutons.
 - Rayons : carte 24 px, encart 16 px, bouton en pilule avec ombre pleine.
-- Bande de fond `#EAF6F5` derrière les cartes ; la carte mendi est sur `#123F3A`.
+- Bande de fond `#EAF6F5` derrière la carte ; la carte est sur `#123F3A`.
 
 ---
 

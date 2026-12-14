@@ -1,33 +1,33 @@
 // L'offre commerciale, seule source du site : les textes fr et en s'en déduisent.
-// La décision vit dans l'épic du tunnel (OrekioOrg/Pamoio#2378) et la spécification
-// (§ 3.4) ; dans l'app, les plafonds dans `billing/domain/offers.ts` et les prix chez Stripe.
+// La décision vit dans le ticket de l'offre unique (OrekioOrg/Orekio#2960) et la spécification
+// (§ 3.4) ; dans l'app, l'offre en vente dans `SOLD_OFFERS` et les prix chez Stripe.
 // Une offre qui change se change ici, et se confronte à ces deux endroits.
 
 /**
- * Les prix sont en centimes, sans TVA : la vente est en franchise en base (TVA non applicable,
- * art. 293 B du CGI, OrekioOrg/Pamoio#2897). Ni TTC ni HT ne se disent.
+ * Une seule offre, patients illimités (OrekioOrg/Orekio#2960, 2026-12-12). Les prix sont en
+ * centimes, sans TVA : la vente est en franchise en base (TVA non applicable, art. 293 B du CGI,
+ * OrekioOrg/Pamoio#2897). Ni TTC ni HT ne se disent. À l'année, 11 fois le prix mensuel.
  */
 export const OFFERS = {
-  zelai: { maxPatients: 30, month: 2999, year: 32989 },
-  mendi: { month: 3999, year: 43989 },
+  pamoio: { month: 2900, year: 31900 },
   founders: {
     seats: 100,
-    freeMonths: 2,
+    freeMonths: 3,
     /** Le tarif reste réservé ce nombre de jours après les mois gratuits (`FOUNDERS_TARIFF_GRACE_DAYS` dans l'app). */
     graceDays: 30,
-    zelai: { month: 1999, year: 21989 },
-    mendi: { month: 2999, year: 32989 },
+    month: 1900,
+    year: 20900,
   },
   /** Le mois gratuit après les places Fondateurs. */
   freeMonths: 1,
 } as const;
 
-/** « 29,99 € » */
+/** « 29 € », ou « 26,58 € » quand il y a des centimes. */
 export function eurFr(cents: number): string {
-  return `${(cents / 100).toFixed(2).replace(".", ",")} €`;
+  return cents % 100 === 0 ? `${cents / 100} €` : `${(cents / 100).toFixed(2).replace(".", ",")} €`;
 }
 
-/** « €29.99 » */
+/** « €29 », ou « €26.58 » quand il y a des centimes. */
 export function eurEn(cents: number): string {
-  return `€${(cents / 100).toFixed(2)}`;
+  return cents % 100 === 0 ? `€${cents / 100}` : `€${(cents / 100).toFixed(2)}`;
 }

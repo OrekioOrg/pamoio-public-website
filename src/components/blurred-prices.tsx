@@ -1,7 +1,7 @@
 import { Fragment } from "react";
 import { PRICES_FINAL } from "@/site";
 
-// Montants en euros : « 29,99 € », « €29.99 », « 500 € ».
+// Montants en euros : « 29 € », « 26,58 € », « €29 », « €26.58 », « 500 € ».
 const AMOUNT = /(€\s?\d+(?:[.,]\d+)?|\d+(?:[.,]\d+)?\s?€)/g;
 
 // Tant que les prix ne sont pas definitifs, chaque montant est floute. Les

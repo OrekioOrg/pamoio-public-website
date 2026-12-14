@@ -13,7 +13,7 @@ export interface FeatureModule {
 /** Une carte de la page Tarifs. `note` : l'encart propre à l'offre. */
 export interface PricingPlan {
   name: string;
-  theme: "zelai" | "mendi";
+  theme: "pamoio";
   price: string;
   period: string;
   features: string[];
@@ -64,7 +64,7 @@ export const fr = {
     ctaDemo: "Demander une démo",
     ctaFeatures: "Voir les outils",
     reassurance: [
-      `${OFFERS.founders.freeMonths} mois gratuits pour les ${OFFERS.founders.seats} premiers`,
+      `${OFFERS.founders.freeMonths} mois offerts pour les ${OFFERS.founders.seats} premiers`,
       "Application gratuite pour le patient",
       "Sans engagement",
     ],
@@ -152,7 +152,7 @@ export const fr = {
     },
     ctaSectionTitle: "Prêt à essayer Pamoio avec vos patients ?",
     ctaSectionDescription:
-      `${OFFERS.founders.freeMonths} mois gratuits et un tarif fondateurs, réservés aux ${OFFERS.founders.seats} premiers inscrits.`,
+      `${OFFERS.founders.freeMonths} mois offerts et un tarif fondateurs, réservés aux ${OFFERS.founders.seats} premiers inscrits.`,
     ctaSectionButton: "Essayer gratuitement",
     notebook: {
       eyebrow: "Carnet de consultation",
@@ -430,29 +430,15 @@ export const fr = {
   pricing: {
     pageTitle: "Tarifs",
     metaDescription:
-      `Zelai : ${eur(OFFERS.zelai.month)} par mois, jusqu'à ${OFFERS.zelai.maxPatients} patients. Mendi : ${eur(OFFERS.mendi.month)} par mois, patients illimités. Fondateurs, les ${OFFERS.founders.seats} premiers inscrits : ${eur(OFFERS.founders.zelai.month)} et ${eur(OFFERS.founders.mendi.month)} par mois à vie, ${OFFERS.founders.freeMonths} mois gratuits.`,
+      `Une seule offre, patients illimités : ${eur(OFFERS.pamoio.month)} par mois ou ${eur(OFFERS.pamoio.year)} par an. Fondateurs, les ${OFFERS.founders.seats} premiers inscrits : ${eur(OFFERS.founders.month)} par mois à vie, ${OFFERS.founders.freeMonths} mois offerts.`,
     metaDescriptionProvisional:
-      `Deux offres au contenu identique, Zelai jusqu'à ${OFFERS.zelai.maxPatients} patients et Mendi illimité, et une offre Fondateurs pour les ${OFFERS.founders.seats} premiers inscrits, ${OFFERS.founders.freeMonths} mois gratuits.`,
+      `Une seule offre, patients illimités, et une offre Fondateurs pour les ${OFFERS.founders.seats} premiers inscrits, ${OFFERS.founders.freeMonths} mois offerts.`,
     eyebrow: "Tarifs",
     plans: [
       {
-        name: "Zelai",
-        theme: "zelai",
-        price: eur(OFFERS.zelai.month),
-        period: "/ mois",
-        features: [
-          `Jusqu'à ${OFFERS.zelai.maxPatients} patients suivis`,
-          "Tous les modules",
-        ],
-        note: {
-          label: "Fondateurs :",
-          text: `${eur(OFFERS.founders.zelai.month)} / mois à vie, ${OFFERS.founders.seats} places`,
-        },
-      },
-      {
-        name: "Mendi",
-        theme: "mendi",
-        price: eur(OFFERS.mendi.month),
+        name: "Pamoio",
+        theme: "pamoio",
+        price: eur(OFFERS.pamoio.month),
         period: "/ mois",
         features: [
           "Patients suivis illimités",
@@ -460,22 +446,22 @@ export const fr = {
         ],
         note: {
           label: "Fondateurs :",
-          text: `${eur(OFFERS.founders.mendi.month)} / mois à vie, ${OFFERS.founders.seats} places`,
+          text: `${eur(OFFERS.founders.month)} / mois à vie, ${OFFERS.founders.freeMonths} mois offerts, ${OFFERS.founders.seats} places`,
         },
       },
     ] as PricingPlan[],
     details: [
       {
         label: "Essai",
-        text: `Pour les ${OFFERS.founders.seats} premiers inscrits, ${OFFERS.founders.freeMonths} mois gratuits. Ensuite, ${OFFERS.freeMonths} mois gratuit, carte enregistrée à l'inscription, sans débit pendant l'essai. Si vous ne poursuivez pas, votre compte passe en lecture seule pendant 90 jours, le temps d'exporter, puis vos données patients sont supprimées. Nous vous prévenons 15 jours avant.`,
+        text: `Pour les ${OFFERS.founders.seats} premiers inscrits, ${OFFERS.founders.freeMonths} mois offerts, sans carte. Ensuite, ${OFFERS.freeMonths} mois gratuit, carte enregistrée à l'inscription, sans débit pendant l'essai. Si vous ne poursuivez pas, votre compte passe en lecture seule pendant 90 jours, le temps d'exporter, puis vos données patients sont supprimées. Nous vous prévenons 15 jours avant.`,
       },
       {
-        label: "Zelai et Mendi",
-        text: `Le même produit : seul le nombre de patients suivis change, et un suivi mis en pause libère sa place. Sans engagement, résiliables à tout moment. Ou à l'année, un mois offert : ${eur(OFFERS.zelai.year)} pour Zelai, ${eur(OFFERS.mendi.year)} pour Mendi. Zelai signifie « prairie » en basque, Mendi « montagne ».`,
+        label: "Une seule offre",
+        text: `Patients illimités et tous les modules, sans palier à choisir. Sans engagement, résiliable à tout moment. Ou à l'année, un mois offert : ${eur(OFFERS.pamoio.year)}.`,
       },
       {
         label: "Fondateurs",
-        text: `Pour les ${OFFERS.founders.seats} premiers inscrits, sur Zelai comme sur Mendi. Tarif acquis à vie dès le premier paiement, au mois ou à l'année (${eur(OFFERS.founders.zelai.year)} pour Zelai, ${eur(OFFERS.founders.mendi.year)} pour Mendi), avec un canal direct avec l'équipe. Sans abonnement à la fin des ${OFFERS.founders.freeMonths} mois, le tarif reste réservé ${OFFERS.founders.graceDays} jours, puis il est perdu définitivement. Il vaut pour un seul praticien : ajouter un siège fait passer au tarif public.`,
+        text: `Pour les ${OFFERS.founders.seats} premiers inscrits. Tarif acquis à vie dès le premier paiement, au mois ou à l'année (${eur(OFFERS.founders.year)}), avec un canal direct avec l'équipe. Sans abonnement à la fin des ${OFFERS.founders.freeMonths} mois offerts, le tarif reste réservé ${OFFERS.founders.graceDays} jours, puis il est perdu définitivement. Il vaut pour un seul praticien : ajouter un siège fait passer au tarif public.`,
       },
       {
         label: "Parrainage",
@@ -483,7 +469,7 @@ export const fr = {
       },
     ],
     included: {
-      title: "Inclus dans toutes les offres",
+      title: "Tout est inclus",
       items: [
         "Espace web praticien",
         "Application patient gratuite",
@@ -496,7 +482,7 @@ export const fr = {
     footerNote: [
       "TVA non applicable, art. 293 B du CGI. Vous représentez une structure ? ",
       { href: "/fr/contact", text: "Écrivez-nous" },
-      " : nous vous rappelons sous 7 jours ouvrés. Les autres questions sur les offres sont dans la ",
+      " : nous vous rappelons sous 7 jours ouvrés. Les autres questions sur l'abonnement sont dans la ",
       { href: "/fr/faq#section-pricing", text: "FAQ" },
       ".",
     ] as Segment[],
@@ -935,7 +921,24 @@ export const fr = {
         ] as Segment[][],
       },
       {
-        heading: "3. Obligations des utilisateurs",
+        heading: "3. Abonnement, prix et essai",
+        lines: [
+          [
+            "Pamoio propose une seule offre aux praticiens : patients suivis illimités et tous les modules, pour 29 € par mois, ou 319 € à l'année payés en une fois. Les prix s'entendent sans TVA : TVA non applicable, art. 293 B du CGI.",
+          ],
+          [
+            "Offre Fondateurs : les 100 premiers praticiens inscrits paient 19 € par mois, ou 209 € à l'année, et disposent de 3 mois offerts, sans carte bancaire. Une place est prise à la première confirmation de l'adresse e-mail, dans la limite des places restantes. À la fin de ces 3 mois, sans abonnement, le compte passe en lecture seule. Le tarif Fondateurs reste réservé 30 jours de plus ; passé cette date sans abonnement, il est perdu définitivement, sans effet sur les données. Une place perdue n'est pas réattribuée. Dès le premier paiement, le tarif reste acquis à vie, y compris après une résiliation. Ce tarif vaut pour un abonnement à un seul siège : ajouter un siège fait passer au tarif public, définitivement.",
+          ],
+          [
+            "Après les 100 places, l'essai dure 1 mois : la carte bancaire est enregistrée à l'inscription, et rien n'est débité avant la fin de l'essai.",
+          ],
+          [
+            "Parrainage : un praticien en essai ou abonné dispose d'un code de parrainage à partager. Lorsqu'un praticien s'inscrit avec ce code, le parrain et le filleul reçoivent chacun un crédit équivalent à un mois de leur abonnement, à leur tarif (19 € pour un Fondateur, 29 € sinon), au premier paiement du filleul. Ce crédit se déduit des paiements suivants. Il n'expire pas, reste sur le compte en cas de résiliation et sert au retour du praticien ; il n'est jamais versé en argent. Le code se saisit jusqu'au premier paiement. Un filleul ne crédite qu'une fois, et deux praticiens ne peuvent pas se parrainer mutuellement. Le parrain voit le nombre de personnes parrainées et de crédits, jamais leur identité.",
+          ],
+        ] as Segment[][],
+      },
+      {
+        heading: "4. Obligations des utilisateurs",
         lines: [
           [
             "Le praticien s'engage à utiliser Pamoio dans le seul cadre d'un suivi thérapeutique réel, et avec le consentement de son patient. Pamoio ne remplace pas le dossier du patient, que le praticien tient selon ses obligations professionnelles. Le patient s'engage à fournir des informations sincères.",
@@ -951,7 +954,7 @@ export const fr = {
         ] as Segment[][],
       },
       {
-        heading: "4. Propriété intellectuelle",
+        heading: "5. Propriété intellectuelle",
         lines: [
           [
             "Le service, sa marque et ses contenus restent la propriété exclusive de Pamoio. Les données saisies par les utilisateurs (agenda du sommeil, réponses aux échelles, etc.) restent leur propriété.",
@@ -959,7 +962,7 @@ export const fr = {
         ] as Segment[][],
       },
       {
-        heading: "5. Responsabilité",
+        heading: "6. Responsabilité",
         lines: [
           [
             "Pamoio restitue les données saisies telles quelles et ne se substitue à aucun avis médical. Le praticien reste seul juge de leur lecture et des décisions de soin.",
@@ -976,7 +979,7 @@ export const fr = {
         ] as Segment[][],
       },
       {
-        heading: "6. Assistant IA",
+        heading: "7. Assistant IA",
         lines: [
           [
             "Le service comprend, pour les praticiens et dans l'application web, un assistant IA qui aide à utiliser Pamoio : il explique l'application et le calcul d'un score, guide pas à pas, propose d'ouvrir un écran et prépare certaines actions.",
@@ -1001,7 +1004,7 @@ export const fr = {
         ] as Segment[][],
       },
       {
-        heading: "7. Durée et résiliation",
+        heading: "8. Durée et résiliation",
         lines: [
           [
             "Les présentes CGU s'appliquent tant que le compte existe.",
@@ -1020,10 +1023,7 @@ export const fr = {
             "À la fin de l'essai, après une résiliation ou un impayé définitif, le compte du praticien passe en lecture seule : les données sont conservées intactes, il peut les lire et les exporter, et il peut réactiver son abonnement. Ce gel dure 90 jours pour un compte qui n'a jamais payé, 3 ans pour un ancien abonné. Le praticien est prévenu avant son terme.",
           ],
           [
-            "Offre Fondateurs : les 100 premiers praticiens inscrits, sur Zelai ou Mendi, disposent de 2 mois gratuits. Une place est prise à la première confirmation de l'adresse e-mail, dans la limite des places restantes. À la fin de ces 2 mois, sans abonnement, le compte passe en lecture seule. Le tarif Fondateurs reste réservé 30 jours de plus ; passé cette date sans abonnement, il est perdu définitivement, sans effet sur les données. Une place perdue n'est pas réattribuée. Dès le premier paiement, le tarif reste acquis à vie, y compris après une résiliation. Ce tarif vaut pour un abonnement à un seul siège : ajouter un siège fait passer au tarif public, définitivement.",
-          ],
-          [
-            "Parrainage : un praticien en essai ou abonné dispose d'un code de parrainage à partager. Lorsqu'un praticien s'inscrit avec ce code, le parrain et le filleul reçoivent chacun un crédit équivalent à un mois de leur offre, au premier paiement du filleul. Ce crédit se déduit des paiements suivants. Il n'expire pas, reste sur le compte en cas de résiliation et sert au retour du praticien ; il n'est jamais versé en argent. Le code se saisit jusqu'au premier paiement. Un filleul ne crédite qu'une fois, et deux praticiens ne peuvent pas se parrainer mutuellement. Le parrain voit le nombre de personnes parrainées et de crédits, jamais leur identité.",
+            "Un abonnement résilié n'est pas remboursé : il court jusqu'à la fin de la période payée, mensuelle ou annuelle. Seule exception : un praticien qui rejoint un cabinet est remboursé au prorata de son abonnement individuel.",
           ],
           [
             "Au terme du gel, les suivis du praticien sont effacés ; son compte reste, et un nouvel abonnement lui rend l'accès. Un patient suivi par un autre praticien perd sa relation avec celui-ci et les modules que lui seul suivait, avec leurs saisies ; un patient qui n'a plus aucun praticien est effacé. Un patient dont tous les praticiens sont gelés en est prévenu dans l'application dans les 30 jours qui précèdent, et peut exporter ses données.",
@@ -1034,7 +1034,7 @@ export const fr = {
         ] as Segment[][],
       },
       {
-        heading: "8. Données personnelles",
+        heading: "9. Données personnelles",
         lines: [
           [
             "Le traitement des données personnelles est décrit dans notre ",
@@ -1045,7 +1045,7 @@ export const fr = {
         ] as Segment[][],
       },
       {
-        heading: "9. Droit applicable",
+        heading: "10. Droit applicable",
         lines: [
           [
             "Les présentes CGU sont soumises au droit français. En cas de litige, les parties cherchent d'abord une solution amiable, en écrivant à ",

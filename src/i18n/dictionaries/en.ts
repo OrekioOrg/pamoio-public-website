@@ -415,29 +415,15 @@ export const en: Dictionary = {
   pricing: {
     pageTitle: "Pricing",
     metaDescription:
-      `Zelai: ${eur(OFFERS.zelai.month)} per month, up to ${OFFERS.zelai.maxPatients} patients. Mendi: ${eur(OFFERS.mendi.month)} per month, unlimited patients. Founders, the first ${OFFERS.founders.seats} sign-ups: ${eur(OFFERS.founders.zelai.month)} and ${eur(OFFERS.founders.mendi.month)} per month for life, ${OFFERS.founders.freeMonths} months free.`,
+      `One plan, unlimited patients: ${eur(OFFERS.pamoio.month)} per month or ${eur(OFFERS.pamoio.year)} per year. Founders, the first ${OFFERS.founders.seats} sign-ups: ${eur(OFFERS.founders.month)} per month for life, ${OFFERS.founders.freeMonths} months free.`,
     metaDescriptionProvisional:
-      `Two plans with identical content, Zelai up to ${OFFERS.zelai.maxPatients} patients and Mendi unlimited, plus a Founders offer for the first ${OFFERS.founders.seats} sign-ups, ${OFFERS.founders.freeMonths} months free.`,
+      `One plan, unlimited patients, plus a Founders offer for the first ${OFFERS.founders.seats} sign-ups, ${OFFERS.founders.freeMonths} months free.`,
     eyebrow: "Pricing",
     plans: [
       {
-        name: "Zelai",
-        theme: "zelai",
-        price: eur(OFFERS.zelai.month),
-        period: "/ month",
-        features: [
-          `Up to ${OFFERS.zelai.maxPatients} followed patients`,
-          "Every module",
-        ],
-        note: {
-          label: "Founders:",
-          text: `${eur(OFFERS.founders.zelai.month)} / month for life, ${OFFERS.founders.seats} seats`,
-        },
-      },
-      {
-        name: "Mendi",
-        theme: "mendi",
-        price: eur(OFFERS.mendi.month),
+        name: "Pamoio",
+        theme: "pamoio",
+        price: eur(OFFERS.pamoio.month),
         period: "/ month",
         features: [
           "Unlimited followed patients",
@@ -445,22 +431,22 @@ export const en: Dictionary = {
         ],
         note: {
           label: "Founders:",
-          text: `${eur(OFFERS.founders.mendi.month)} / month for life, ${OFFERS.founders.seats} seats`,
+          text: `${eur(OFFERS.founders.month)} / month for life, ${OFFERS.founders.freeMonths} months free, ${OFFERS.founders.seats} seats`,
         },
       },
     ],
     details: [
       {
         label: "Trial",
-        text: `For the first ${OFFERS.founders.seats} sign-ups, ${OFFERS.founders.freeMonths} months free. After that, ${OFFERS.freeMonths} month free, with a card saved at sign-up and no charge during the trial. If you do not continue, your account goes read-only for 90 days, time to export, then your patient data is deleted. We let you know 15 days ahead.`,
+        text: `For the first ${OFFERS.founders.seats} sign-ups, ${OFFERS.founders.freeMonths} months free, no card needed. After that, ${OFFERS.freeMonths} month free, with a card saved at sign-up and no charge during the trial. If you do not continue, your account goes read-only for 90 days, time to export, then your patient data is deleted. We let you know 15 days ahead.`,
       },
       {
-        label: "Zelai and Mendi",
-        text: `The same product: only the number of followed patients changes, and pausing a follow-up frees its place. No commitment, cancel at any time. Or yearly, with one month free: ${eur(OFFERS.zelai.year)} for Zelai, ${eur(OFFERS.mendi.year)} for Mendi. Zelai is Basque for “meadow”, Mendi for “mountain”.`,
+        label: "One plan",
+        text: `Unlimited patients and every module, no tier to choose. No commitment, cancel at any time. Or yearly, with one month free: ${eur(OFFERS.pamoio.year)}.`,
       },
       {
         label: "Founders",
-        text: `For the first ${OFFERS.founders.seats} sign-ups, on both Zelai and Mendi. Rate kept for life from the first payment, monthly or yearly (${eur(OFFERS.founders.zelai.year)} for Zelai, ${eur(OFFERS.founders.mendi.year)} for Mendi), with a direct channel to the team. If you have not subscribed by the end of the ${OFFERS.founders.freeMonths} months, the rate stays reserved for ${OFFERS.founders.graceDays} days, then it is lost for good. It applies to a single practitioner: adding a seat moves the subscription to the public rate.`,
+        text: `For the first ${OFFERS.founders.seats} sign-ups. Rate kept for life from the first payment, monthly or yearly (${eur(OFFERS.founders.year)}), with a direct channel to the team. If you have not subscribed by the end of the ${OFFERS.founders.freeMonths} free months, the rate stays reserved for ${OFFERS.founders.graceDays} days, then it is lost for good. It applies to a single practitioner: adding a seat moves the subscription to the public rate.`,
       },
       {
         label: "Referral",
@@ -468,7 +454,7 @@ export const en: Dictionary = {
       },
     ],
     included: {
-      title: "Included in every plan",
+      title: "Everything included",
       items: [
         "Practitioner web space",
         "Free patient app",
@@ -481,7 +467,7 @@ export const en: Dictionary = {
     footerNote: [
       "VAT not applicable, article 293 B of the French General Tax Code. Do you represent an organisation? ",
       { href: "/en/contact", text: "Write to us" },
-      ": we call you back within 7 working days. Other questions about the plans are in the ",
+      ": we call you back within 7 working days. Other questions about the subscription are in the ",
       { href: "/en/faq#section-pricing", text: "FAQ" },
       ".",
     ] as Segment[],
@@ -919,7 +905,24 @@ export const en: Dictionary = {
         ] as Segment[][],
       },
       {
-        heading: "3. User obligations",
+        heading: "3. Subscription, prices and trial",
+        lines: [
+          [
+            "Pamoio offers practitioners a single plan: unlimited followed patients and every module, for €29 per month, or €319 per year paid at once. Prices are without VAT: VAT not applicable, article 293 B of the French General Tax Code.",
+          ],
+          [
+            "Founders offer: the first 100 practitioners to sign up pay €19 per month, or €209 per year, and get 3 free months, with no bank card. A seat is taken when the email address is first confirmed, while seats remain. At the end of these 3 months, without a subscription, the account becomes read-only. The Founders rate stays reserved for 30 more days; after that date without a subscription, it is lost for good, with no effect on the data. A lost seat is not reassigned. From the first payment, the rate is kept for life, including after cancellation. This rate applies to a single-seat subscription: adding a seat moves the subscription to the public rate, for good.",
+          ],
+          [
+            "Once the 100 seats are taken, the trial lasts 1 month: the bank card is saved at sign-up, and nothing is charged before the end of the trial.",
+          ],
+          [
+            "Referral: a practitioner on a trial or subscription has a referral code to share. When a practitioner signs up with this code, the referrer and the referred practitioner each receive a credit worth one month of their own subscription, at their own rate (€19 for a Founder, €29 otherwise), upon the referred practitioner's first payment. This credit comes off subsequent payments. It does not expire, stays on the account after cancellation and applies when the practitioner returns; it is never paid out in cash. The code can be entered until the first payment. A referred practitioner earns credit only once, and two practitioners cannot refer each other. The referrer sees the number of people referred and of credits, never their identity.",
+          ],
+        ] as Segment[][],
+      },
+      {
+        heading: "4. User obligations",
         lines: [
           [
             "The practitioner agrees to use Pamoio solely as part of genuine therapeutic follow-up and with their patient's consent. Pamoio does not replace the patient's record, which the practitioner keeps in line with their professional obligations. The patient agrees to provide truthful information.",
@@ -935,7 +938,7 @@ export const en: Dictionary = {
         ] as Segment[][],
       },
       {
-        heading: "4. Intellectual property",
+        heading: "5. Intellectual property",
         lines: [
           [
             "The service, its brand, and its content remain the exclusive property of Pamoio. Data entered by users (sleep diary, scale answers, etc.) remains their property.",
@@ -943,7 +946,7 @@ export const en: Dictionary = {
         ] as Segment[][],
       },
       {
-        heading: "5. Liability",
+        heading: "6. Liability",
         lines: [
           [
             "Pamoio displays the data entered as it is and does not substitute for any medical advice. The practitioner alone judges how to read it and what care decisions to make.",
@@ -960,7 +963,7 @@ export const en: Dictionary = {
         ] as Segment[][],
       },
       {
-        heading: "6. AI assistant",
+        heading: "7. AI assistant",
         lines: [
           [
             "For practitioners, in the web app, the service includes an AI assistant that helps with using Pamoio: it explains the app and how a score is calculated, guides step by step, offers to open a screen and prepares certain actions.",
@@ -985,7 +988,7 @@ export const en: Dictionary = {
         ] as Segment[][],
       },
       {
-        heading: "7. Term and termination",
+        heading: "8. Term and termination",
         lines: [
           [
             "These Terms apply for as long as the account exists.",
@@ -1001,13 +1004,7 @@ export const en: Dictionary = {
             ".",
           ],
           [
-            "Founders offer: the first 100 practitioners to sign up, on Zelai or Mendi, get 2 free months. A seat is taken when the email address is first confirmed, while seats remain. At the end of these 2 months, without a subscription, the account becomes read-only. The Founders rate stays reserved for 30 more days; after that date without a subscription, it is lost for good, with no effect on the data. A lost seat is not reassigned. From the first payment, the rate is kept for life, including after cancellation. This rate applies to a single-seat subscription: adding a seat moves the subscription to the public rate, for good.",
-          ],
-          [
-            "Referral: a practitioner on a trial or subscription has a referral code to share. When a practitioner signs up with this code, the referrer and the referred practitioner each receive a credit worth one month of their own plan, upon the referred practitioner's first payment. This credit comes off subsequent payments. It does not expire, stays on the account after cancellation and applies when the practitioner returns; it is never paid out in cash. The code can be entered until the first payment. A referred practitioner earns credit only once, and two practitioners cannot refer each other. The referrer sees the number of people referred and of credits, never their identity.",
-          ],
-          [
-            "At the end of the trial, after cancellation or a final payment failure, the practitioner's account becomes read-only: the data is kept intact, they can read and export it, and they can reactivate their subscription. This freeze lasts 90 days for an account that never paid, and 3 years for a former subscriber. The practitioner is notified before it ends.",
+            "A cancelled subscription is not refunded: it runs until the end of the paid period, monthly or yearly. The only exception: a practitioner who joins a practice is refunded pro rata for their individual subscription.",
           ],
           [
             "When the freeze ends, the practitioner's follow-ups are erased; their account remains, and a new subscription restores access. A patient followed by another practitioner loses their relationship with this one and the modules only this one followed, with their entries; a patient with no practitioner left is erased. A patient whose practitioners are all frozen is told in the app in the 30 days before, and can export their data.",
@@ -1018,7 +1015,7 @@ export const en: Dictionary = {
         ] as Segment[][],
       },
       {
-        heading: "8. Personal data",
+        heading: "9. Personal data",
         lines: [
           [
             "The processing of personal data is described in our ",
@@ -1029,7 +1026,7 @@ export const en: Dictionary = {
         ] as Segment[][],
       },
       {
-        heading: "9. Governing law",
+        heading: "10. Governing law",
         lines: [
           [
             "These Terms are governed by French law. In case of dispute, the parties first seek an amicable solution, by writing to ",
