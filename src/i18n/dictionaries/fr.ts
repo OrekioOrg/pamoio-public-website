@@ -30,9 +30,9 @@ export const fr = {
   assistantPage: assistantFr,
   faqPage: faqFr,
   meta: {
-    title: "Pamoio, l'accompagnement thérapeutique entre les rendez-vous",
+    title: "Pamoio, le suivi thérapeutique entre les consultations",
     description:
-      "Votre armoire thérapeutique numérique, entre les consultations : agenda du sommeil, PHQ-9, plan de sécurité, et une bibliothèque d'outils à choisir pour chaque patient. Un carnet de bord numérique : Pamoio affiche, le praticien interprète.",
+      "Outil de suivi thérapeutique pour psychologues et psychiatres : ouvrez à chaque patient l'agenda du sommeil, le PHQ-9, le plan de sécurité ou les colonnes de Beck. Il s'en sert chez lui, vous retrouvez ses saisies en consultation.",
   },
 
   nav: {
@@ -58,7 +58,7 @@ export const fr = {
   },
 
   home: {
-    title: "Votre accompagnement en santé mentale entre les consultations.",
+    title: "Le suivi thérapeutique continue entre les consultations.",
     lead: "Ouvrez à votre patient les outils adaptés à sa situation. Il s'en sert chez lui, et vous en reparlez ensemble en consultation.",
     ctaSubscribe: "Essayer gratuitement",
     ctaDemo: "Demander une démo",
@@ -78,7 +78,7 @@ export const fr = {
       eyebrow: "Comment ça marche",
       title: "Trois temps, d'une consultation à l'autre.",
       description:
-        "Pour les psychologues, psychiatres, infirmiers en pratique avancée, infirmiers et médecins généralistes. Pamoio n'est pas une application d'autosoins : c'est un outil partagé, avec un seul abonnement, le vôtre.",
+        "Pour les psychologues, psychiatres, infirmiers en pratique avancée, infirmiers et médecins généralistes. Pamoio n'est pas une application d'autosoins : c'est un outil de suivi thérapeutique partagé, avec un seul abonnement, le vôtre.",
       videoTitle: "Pamoio en une minute",
       videoDescription:
         "Les outils que vous choisissez, ce que votre patient en fait entre deux consultations, et ce que vous retrouvez pour en reparler ensemble.",
@@ -167,9 +167,9 @@ export const fr = {
   },
 
   features: {
-    pageTitle: "Fonctionnalités",
+    pageTitle: "Fonctionnalités : les outils de suivi thérapeutique",
     metaDescription:
-      "Une bibliothèque d'outils à choisir selon le diagnostic : agenda du sommeil, PHQ-9, plan de sécurité, activation comportementale, colonnes de Beck, et plus.",
+      "Les outils de suivi thérapeutique à confier à votre patient selon le diagnostic : agenda du sommeil, PHQ-9, plan de sécurité, activation comportementale, colonnes de Beck, et plus.",
     eyebrow: "Fonctionnalités",
     heading: "Ce que vous pouvez confier à votre patient.",
     description:
