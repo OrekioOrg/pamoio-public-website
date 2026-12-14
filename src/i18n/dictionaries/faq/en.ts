@@ -1,7 +1,7 @@
 import { OFFERS, eurEn as eur } from "../../../offers";
 import type { FaqCopy } from "./types";
 
-const { zelai, mendi, founders } = OFFERS;
+const { pamoio, founders } = OFFERS;
 
 export const faqEn: FaqCopy = {
   pageTitle: "Frequently asked questions",
@@ -338,8 +338,8 @@ export const faqEn: FaqCopy = {
           id: "price",
           question: "How much does Pamoio cost?",
           answer: [
-            [`Zelai: ${eur(zelai.month)} per month, up to ${zelai.maxPatients} followed patients. Mendi: ${eur(mendi.month)} per month, unlimited patients. Both plans give access to every module.`],
-            [`Paid yearly, one month is free: ${eur(zelai.year)} for Zelai, ${eur(mendi.year)} for Mendi. VAT not applicable, article 293 B of the French General Tax Code.`],
+            [`One plan: ${eur(pamoio.month)} per month, unlimited patients and every module.`],
+            [`Paid yearly, one month is free: ${eur(pamoio.year)}. VAT not applicable, article 293 B of the French General Tax Code.`],
           ],
         },
         {
@@ -354,7 +354,7 @@ export const faqEn: FaqCopy = {
           id: "founders",
           question: "What is the Founders rate?",
           answer: [
-            [`A rate reserved for the first ${founders.seats} sign-ups: ${eur(founders.zelai.month)} per month on Zelai and ${eur(founders.mendi.month)} on Mendi, or ${eur(founders.zelai.year)} and ${eur(founders.mendi.year)} yearly. It is yours for life from the first payment, with a direct channel to the team.`],
+            [`A rate reserved for the first ${founders.seats} sign-ups: ${eur(founders.month)} per month, or ${eur(founders.year)} yearly. It is yours for life from the first payment, with a direct channel to the team.`],
             [`Without a subscription at the end of the ${founders.freeMonths} months, it stays reserved for ${founders.graceDays} days, then it is lost. It applies to a single practitioner.`],
           ],
         },
@@ -367,10 +367,9 @@ export const faqEn: FaqCopy = {
         },
         {
           id: "patient-limit",
-          question: "How are patients counted on Zelai?",
+          question: "Is the number of patients limited?",
           answer: [
-            [`Zelai allows ${zelai.maxPatients} followed patients at the same time. A paused or ended follow-up frees its place.`],
-            ["After a pause or a resumption, the next change of state of the same follow-up waits one month."],
+            ["No. The subscription covers as many followed patients as you like, with no tiers."],
           ],
         },
         {

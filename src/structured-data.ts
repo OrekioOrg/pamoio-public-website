@@ -87,7 +87,7 @@ export function softwareApplicationSchema(lang: Locale, dict: Dictionary) {
 
 function offers(dict: Dictionary, pricingUrl: string) {
   return dict.pricing.plans.map((plan) => {
-    // "29,99 €" → 29.99 per month, no VAT (franchise en base); "Gratuit"/"Free" → 0.
+    // "29 €" → 29 per month, no VAT (franchise en base); "Gratuit"/"Free" → 0.
     const amount =
       /\d+(?:[.,]\d+)?/.exec(plan.price)?.[0].replace(",", ".") ?? "0";
     return {

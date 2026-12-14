@@ -9,24 +9,12 @@ const bagelFatOne = Bagel_Fat_One({
   weight: "400",
 });
 
+// Une seule offre depuis OrekioOrg/Orekio#2960 : la carte garde la teinte sombre de l'ancienne
+// offre sans plafond, et le lien d'inscription présélectionne sa clé dans l'app.
 const themes = {
-  zelai: {
-    card: "border-ink bg-surface shadow-[0_16px_32px_-20px_rgba(18,63,58,0.25)]",
-    title: "plan-title--zelai",
-    price: "text-ink",
-    secondary: "text-on-surface-variant",
-    divider: "bg-outline",
-    features: "text-on-surface",
-    strong: "text-ink",
-    check: { circle: "#eaf6f5", path: "#1a6b63" },
-    note: "bg-primary-container text-ink",
-    noteLabel: "",
-    offer: "small_practice",
-    cta: "bg-primary text-on-primary shadow-[0_3px_0_var(--color-ink)]",
-  },
-  mendi: {
+  pamoio: {
     card: "border-accent bg-ink shadow-[0_16px_32px_-20px_rgba(18,63,58,0.45)]",
-    title: "plan-title--mendi",
+    title: "plan-title--pamoio",
     price: "text-on-ink",
     secondary: "text-[#b7ddd9]",
     divider: "bg-on-ink/18",
@@ -130,7 +118,7 @@ export function PlanCard({
           <BlurredPrices text={plan.note.text} />
         </p>
 
-        {/* mt-auto : les boutons s'alignent en bas des deux cartes. */}
+        {/* mt-auto : le bouton se pose en bas de la carte. */}
         <div className="mt-auto pt-5">
           <a
             href={`${SIGNUP_URL}?offre=${theme.offer}`}

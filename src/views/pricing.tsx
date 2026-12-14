@@ -44,11 +44,10 @@ export default async function TarifsPage({
       </h1>
     </div>
 
-    {/* Le titre de chaque carte deborde au-dessus de sa bordure : pt-20 et gap-20
-        lui laissent la place. Une colonne jusqu'au grand ecran, ou les prix
-        tiennent enfin sur une ligne. */}
+    {/* Le titre de la carte deborde au-dessus de sa bordure : pt-20 lui laisse
+        la place. Une seule offre depuis OrekioOrg/Orekio#2960. */}
     <section className="bg-primary-container">
-      <div className="mx-auto grid max-w-[460px] gap-20 px-6 pt-20 pb-14 lg:max-w-[880px] lg:grid-cols-2 lg:gap-8">
+      <div className="mx-auto grid max-w-[460px] gap-20 px-6 pt-20 pb-14">
         {dict.plans.map((plan) => (
           <PlanCard
             key={plan.name}
@@ -59,7 +58,7 @@ export default async function TarifsPage({
       </div>
     </section>
 
-    {/* Un seul produit : tout ce qui est commun aux offres vit ici, une fois.
+    {/* Un seul produit : tout ce qui est inclus vit ici, une fois.
         Une ligne separee par des points medians sur grand ecran, une liste sur
         mobile. */}
     <section>

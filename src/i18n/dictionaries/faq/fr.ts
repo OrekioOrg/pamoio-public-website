@@ -1,7 +1,7 @@
 import { OFFERS, eurFr as eur } from "../../../offers";
 import type { FaqCopy } from "./types";
 
-const { zelai, mendi, founders } = OFFERS;
+const { pamoio, founders } = OFFERS;
 
 export const faqFr: FaqCopy = {
   pageTitle: "Questions fréquentes",
@@ -338,8 +338,8 @@ export const faqFr: FaqCopy = {
           id: "price",
           question: "Combien coûte Pamoio ?",
           answer: [
-            [`Zelai : ${eur(zelai.month)} par mois, jusqu'à ${zelai.maxPatients} patients suivis. Mendi : ${eur(mendi.month)} par mois, patients illimités. Les deux offres donnent accès à tous les modules.`],
-            [`À l'année, un mois est offert : ${eur(zelai.year)} pour Zelai, ${eur(mendi.year)} pour Mendi. TVA non applicable, art. 293 B du CGI.`],
+            [`Une seule offre : ${eur(pamoio.month)} par mois, patients illimités et tous les modules.`],
+            [`À l'année, un mois est offert : ${eur(pamoio.year)}. TVA non applicable, art. 293 B du CGI.`],
           ],
         },
         {
@@ -354,7 +354,7 @@ export const faqFr: FaqCopy = {
           id: "founders",
           question: "Qu'est-ce que le tarif Fondateurs ?",
           answer: [
-            [`Un tarif réservé aux ${founders.seats} premiers inscrits : ${eur(founders.zelai.month)} par mois sur Zelai et ${eur(founders.mendi.month)} sur Mendi, ou ${eur(founders.zelai.year)} et ${eur(founders.mendi.year)} à l'année. Il est acquis à vie dès le premier paiement, avec un canal direct avec l'équipe.`],
+            [`Un tarif réservé aux ${founders.seats} premiers inscrits : ${eur(founders.month)} par mois, ou ${eur(founders.year)} à l'année. Il est acquis à vie dès le premier paiement, avec un canal direct avec l'équipe.`],
             [`Sans abonnement à la fin des ${founders.freeMonths} mois, il reste réservé ${founders.graceDays} jours, puis il est perdu. Il vaut pour un seul praticien.`],
           ],
         },
@@ -367,10 +367,9 @@ export const faqFr: FaqCopy = {
         },
         {
           id: "patient-limit",
-          question: "Comment les patients sont-ils comptés sur Zelai ?",
+          question: "Le nombre de patients est-il limité ?",
           answer: [
-            [`Zelai permet ${zelai.maxPatients} patients suivis en même temps. Un suivi mis en pause ou terminé libère sa place.`],
-            ["Après une pause ou une reprise, le changement d'état suivant d'un même suivi attend un mois."],
+            ["Non. L'abonnement couvre autant de patients suivis que vous le souhaitez, sans palier."],
           ],
         },
         {
