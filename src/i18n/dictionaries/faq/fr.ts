@@ -42,7 +42,7 @@ export const faqFr: FaqCopy = {
           id: "who-is-it-for",
           question: "À qui s'adresse Pamoio ?",
           answer: [
-            ["Aux psychologues, psychiatres, infirmiers en pratique avancée, infirmiers et médecins généralistes qui suivent des patients en santé mentale."],
+            ["Aux psychiatres, infirmiers en pratique avancée, psychologues, infirmiers et médecins généralistes qui suivent des patients en santé mentale."],
           ],
         },
         {
@@ -89,7 +89,7 @@ export const faqFr: FaqCopy = {
           id: "tools",
           question: "Quels outils puis-je confier à mon patient ?",
           answer: [
-            ["Vous disposez d'une bibliothèque d'outils qui couvre un large éventail de situations. Selon le diagnostic et le moment du suivi, vous choisissez par exemple l'agenda du sommeil pour une insomnie, les colonnes de Beck ou l'activation comportementale pour une dépression, l'exposition graduée pour un trouble anxieux, « Quand l'envie monte » (journal de craving) pour une addiction, ou le plan de sécurité pour les moments de crise."],
+            ["Vous disposez d'une bibliothèque d'outils qui couvre un large éventail de situations. Selon la clinique et le moment du suivi, vous choisissez par exemple l'agenda du sommeil pour une insomnie, les colonnes de Beck ou l'activation comportementale pour une dépression, l'exposition graduée pour un trouble anxieux, « Quand l'envie monte » (journal de craving) pour une addiction, ou le plan de sécurité pour les moments de crise."],
             [
               { href: "/fr/fonctionnalites", text: "Voir la liste des outils" },
               ".",

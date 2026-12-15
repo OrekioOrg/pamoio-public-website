@@ -42,7 +42,7 @@ export const faqEn: FaqCopy = {
           id: "who-is-it-for",
           question: "Who is Pamoio for?",
           answer: [
-            ["Psychologists, psychiatrists, advanced practice nurses, nurses and general practitioners who follow patients for their mental health."],
+            ["Psychiatrists, advanced practice nurses, psychologists, nurses and general practitioners who follow patients for their mental health."],
           ],
         },
         {
@@ -89,7 +89,7 @@ export const faqEn: FaqCopy = {
           id: "tools",
           question: "Which tools can I give my patient?",
           answer: [
-            ["You have a library of tools covering a wide range of situations. According to the diagnosis and the stage of care, you choose for instance the sleep diary for insomnia, Beck's thought records or behavioural activation for depression, graded exposure for an anxiety disorder, “When the urge rises” (craving journal) for an addiction, or the safety plan for moments of crisis."],
+            ["You have a library of tools covering a wide range of situations. Depending on the clinical picture and the stage of care, you choose for instance the sleep diary for insomnia, Beck's thought records or behavioural activation for depression, graded exposure for an anxiety disorder, “When the urge rises” (craving journal) for an addiction, or the safety plan for moments of crisis."],
             [
               { href: "/en/features", text: "See the list of tools" },
               ".",

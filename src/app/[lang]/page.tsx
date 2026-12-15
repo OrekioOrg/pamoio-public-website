@@ -209,11 +209,11 @@ export default async function Home({
       {/* La phrase qui fonde le statut du produit, puis ce qui vaut pour les
           données. Même fond que la section des familles : un filet les sépare. */}
       <section className="mx-auto max-w-6xl border-t border-outline px-6 py-20 md:py-24">
-        <div className="mx-auto max-w-4xl text-center">
+        <div className="mx-auto max-w-2xl text-center">
           <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-secondary">
             {dict.manifesto.eyebrow}
           </p>
-          <p className="mt-6 text-[26px] font-light leading-[1.35] text-on-surface-strong md:text-[34px]">
+          <p className="mt-4 text-[16px] font-light leading-relaxed text-on-surface">
             {dict.manifesto.text}
           </p>
         </div>
