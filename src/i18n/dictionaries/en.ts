@@ -17,7 +17,7 @@ export const en: Dictionary = {
   meta: {
     title: "Pamoio, therapeutic support between appointments",
     description:
-      "Your digital therapeutic toolkit, between appointments: sleep diary, PHQ-9, safety plan, and a library of tools to choose for each patient. A digital logbook: Pamoio displays, the practitioner interprets.",
+      "Therapeutic follow-up tool for psychiatrists, advanced practice nurses, psychologists, nurses and general practitioners: give each patient access to the sleep diary, the PHQ-9, the safety plan or Beck's thought records. They use them at home, you find what they noted in consultation.",
   },
 
   nav: {
@@ -44,7 +44,7 @@ export const en: Dictionary = {
 
   home: {
     title: "Your mental health support between appointments.",
-    lead: "Open the tools that fit your patient's situation. They use them at home, and you go over them together in consultation.",
+    lead: "Give your patient access to the tools that fit their situation. They use them at home, and you go over them together in consultation.",
     ctaSubscribe: "Try it free",
     ctaDemo: "Book a demo",
     ctaFeatures: "See the tools",
@@ -63,22 +63,22 @@ export const en: Dictionary = {
       eyebrow: "How it works",
       title: "Three steps, from one consultation to the next.",
       description:
-        "For psychologists, psychiatrists, advanced practice nurses, nurses and general practitioners. Pamoio is not a self-help app: it is a shared tool, with a single subscription, yours.",
+        "For psychiatrists, advanced practice nurses, psychologists, nurses and general practitioners. Pamoio extends the care you provide: it is a tool shared between you and your patient.",
       videoTitle: "Pamoio in one minute",
       videoDescription:
         "The tools you choose, what your patient does with them between appointments, and what you find to go over together.",
       steps: [
         {
-          title: "You open the tools",
-          text: "One by one, according to your patient's situation and the stage of their care. You see their screen before opening it.",
+          title: "You choose the tools",
+          text: "From your web space, you give your patient access to the tools that fit their situation, then add more as care goes on. You see each tool as it will appear on their phone.",
         },
         {
           title: "They use them at home",
-          text: "Day after day, even offline. They also note down their questions for the next appointment.",
+          text: "On their phone, between appointments, even offline. They can also note there the questions they want to ask you at the next consultation.",
         },
         {
           title: "You go over them together",
-          text: "Their entries wait for you, dated and exactly as they made them. Pamoio shows, you interpret.",
+          text: "In consultation, you find everything they noted, day by day, exactly as they wrote it. Pamoio shows, you interpret.",
         },
       ],
     },
@@ -94,7 +94,7 @@ export const en: Dictionary = {
       {
         title: "Observe",
         description:
-          "Sleep diary, daily log, medication intake, side effects, “When the urge rises”, and soon rhythms. What happened, day after day, as they noted it.",
+          "Sleep diary, daily log, medication intake, side effects, “When the urge rises” (craving journal, urge surfing), and soon rhythms. What happened, day after day, as they noted it.",
       },
       {
         title: "Understand",
@@ -154,11 +154,11 @@ export const en: Dictionary = {
   features: {
     pageTitle: "Features",
     metaDescription:
-      "A library of tools to choose from according to the diagnosis: sleep diary, PHQ-9, safety plan, behavioural activation, Beck's thought records, and more.",
+      "A library of tools to choose from according to the clinical picture: sleep diary, PHQ-9, safety plan, behavioural activation, Beck's thought records, and more.",
     eyebrow: "Features",
     heading: "What you can hand over to your patient.",
     description:
-      "You have a library of tools. According to the diagnosis and the stage of care, you open for each patient the ones that suit them, from your web space; they find them on their phone. Every module displays raw data: Pamoio shows it, you interpret it.",
+      "You have a library of tools. Depending on the clinical picture and the stage of care, you open for each patient the ones that suit them, from your web space; they find them on their phone. Every module displays raw data: Pamoio shows it, you interpret it.",
     categories: [
       {
         title: "Practise",
@@ -178,7 +178,7 @@ export const en: Dictionary = {
           { name: "Daily log" },
           { name: "Medication intake" },
           { name: "Side effects" },
-          { name: "When the urge rises" },
+          { name: "When the urge rises (craving journal, urge surfing)" },
           { name: "Rhythms and regularity", soon: true },
         ],
       },

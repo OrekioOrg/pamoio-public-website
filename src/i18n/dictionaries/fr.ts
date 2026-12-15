@@ -32,7 +32,7 @@ export const fr = {
   meta: {
     title: "Pamoio, le suivi thérapeutique entre les consultations",
     description:
-      "Outil de suivi thérapeutique pour psychologues et psychiatres : ouvrez à chaque patient l'agenda du sommeil, le PHQ-9, le plan de sécurité ou les colonnes de Beck. Il s'en sert chez lui, vous retrouvez ses saisies en consultation.",
+      "Outil de suivi thérapeutique pour psychiatres, infirmiers en pratique avancée, psychologues, infirmiers et médecins généralistes : donnez à chaque patient l'accès à l'agenda du sommeil, au PHQ-9, au plan de sécurité ou aux colonnes de Beck. Il s'en sert chez lui, vous retrouvez ce qu'il a noté en consultation.",
   },
 
   nav: {
@@ -59,7 +59,7 @@ export const fr = {
 
   home: {
     title: "Le suivi thérapeutique continue entre les consultations.",
-    lead: "Ouvrez à votre patient les outils adaptés à sa situation. Il s'en sert chez lui, et vous en reparlez ensemble en consultation.",
+    lead: "Donnez à votre patient l'accès aux outils adaptés à sa situation. Il s'en sert chez lui, et vous en reparlez ensemble en consultation.",
     ctaSubscribe: "Essayer gratuitement",
     ctaDemo: "Demander une démo",
     ctaFeatures: "Voir les outils",
@@ -78,22 +78,22 @@ export const fr = {
       eyebrow: "Comment ça marche",
       title: "Trois temps, d'une consultation à l'autre.",
       description:
-        "Pour les psychologues, psychiatres, infirmiers en pratique avancée, infirmiers et médecins généralistes. Pamoio n'est pas une application d'autosoins : c'est un outil de suivi thérapeutique partagé, avec un seul abonnement, le vôtre.",
+        "Pour les psychiatres, infirmiers en pratique avancée, psychologues, infirmiers et médecins généralistes. Pamoio prolonge le suivi que vous menez : c'est un outil partagé entre vous et votre patient.",
       videoTitle: "Pamoio en une minute",
       videoDescription:
         "Les outils que vous choisissez, ce que votre patient en fait entre deux consultations, et ce que vous retrouvez pour en reparler ensemble.",
       steps: [
         {
-          title: "Vous ouvrez les outils",
-          text: "Un à un, selon la situation de votre patient et le moment du suivi. Vous voyez l'écran qu'il aura avant de l'ouvrir.",
+          title: "Vous choisissez les outils",
+          text: "Depuis votre espace web, vous donnez à votre patient l'accès aux outils adaptés à sa situation, puis vous en ajoutez au fil du suivi. Vous voyez chaque outil tel qu'il s'affichera sur son téléphone.",
         },
         {
           title: "Il s'en sert chez lui",
-          text: "Au fil des jours, même sans connexion. Il y note aussi ses questions pour le prochain rendez-vous.",
+          text: "Sur son téléphone, entre deux rendez-vous, même sans internet. Il peut aussi y noter les questions qu'il veut vous poser à la prochaine consultation.",
         },
         {
           title: "Vous en reparlez ensemble",
-          text: "Ses saisies vous attendent, datées et telles qu'il les a faites. Pamoio affiche, vous interprétez.",
+          text: "En consultation, vous retrouvez tout ce qu'il a noté, jour par jour, tel qu'il l'a écrit. Pamoio affiche, vous interprétez.",
         },
       ],
     },
@@ -109,7 +109,7 @@ export const fr = {
       {
         title: "Observer",
         description:
-          "Agenda du sommeil, suivi quotidien, prise du traitement, effets indésirables, « Quand l'envie monte », et bientôt les rythmes. Ce qui s'est passé, jour après jour, tel qu'il l'a noté.",
+          "Agenda du sommeil, suivi quotidien, prise du traitement, effets indésirables, « Quand l'envie monte » (journal de craving, surf de l'envie), et bientôt les rythmes. Ce qui s'est passé, jour après jour, tel qu'il l'a noté.",
       },
       {
         title: "Comprendre",
@@ -169,11 +169,11 @@ export const fr = {
   features: {
     pageTitle: "Fonctionnalités : les outils de suivi thérapeutique",
     metaDescription:
-      "Les outils de suivi thérapeutique à confier à votre patient selon le diagnostic : agenda du sommeil, PHQ-9, plan de sécurité, activation comportementale, colonnes de Beck, et plus.",
+      "Les outils de suivi thérapeutique à confier à votre patient selon la clinique : agenda du sommeil, PHQ-9, plan de sécurité, activation comportementale, colonnes de Beck, et plus.",
     eyebrow: "Fonctionnalités",
     heading: "Ce que vous pouvez confier à votre patient.",
     description:
-      "Vous disposez d'une bibliothèque d'outils. Selon le diagnostic et le moment du suivi, vous ouvrez à chaque patient ceux qui lui correspondent, depuis votre espace web ; il les retrouve sur son téléphone. Chaque module affiche des données brutes : Pamoio les restitue, vous les interprétez.",
+      "Vous disposez d'une bibliothèque d'outils. Selon la clinique et le moment du suivi, vous ouvrez à chaque patient ceux qui lui correspondent, depuis votre espace web ; il les retrouve sur son téléphone. Chaque module affiche des données brutes : Pamoio les restitue, vous les interprétez.",
     categories: [
       {
         title: "S'exercer",
@@ -193,7 +193,7 @@ export const fr = {
           { name: "Suivi quotidien" },
           { name: "Prise du traitement" },
           { name: "Effets indésirables" },
-          { name: "Quand l'envie monte" },
+          { name: "Quand l'envie monte (journal de craving, surf de l'envie)" },
           { name: "Rythmes et régularité", soon: true },
         ] as FeatureModule[],
       },
