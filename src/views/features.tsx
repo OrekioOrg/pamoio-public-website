@@ -81,7 +81,7 @@ export default async function FonctionnalitesPage({
         </div>
       </section>
 
-      {/* Les cinq familles en index, une ligne par famille : la liste complète.
+      {/* Les quatre familles en index, une ligne par famille : la liste complète.
           Plus de cinquième carte seule sur sa rangée. */}
       <section className="bg-surface-container-low">
         <div className="mx-auto max-w-6xl px-6 py-20 md:py-24">

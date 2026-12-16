@@ -94,17 +94,12 @@ export const en: Dictionary = {
       {
         title: "Observe",
         description:
-          "Sleep diary, daily log, medication intake, side effects, “When the urge rises” (craving journal, urge surfing), and soon rhythms. What happened, day after day, as they noted it.",
+          "Sleep diary, daily log, medication intake, side effects, “When the urge rises” (craving journal, urge surfing), the PHQ-9 (a score, never an interpretation), and soon rhythms. What happened, day after day, as they noted it.",
       },
       {
         title: "Understand",
         description:
-          "Soon, naming what I feel. What you explain in consultation, to reread at home.",
-      },
-      {
-        title: "Answer",
-        description:
-          "Validated scales: the PHQ-9 today, word for word its validated version. A score, never an interpretation.",
+          "Soon, psychoeducation and naming what I feel. What you explain in consultation, to reread at home.",
       },
       {
         title: "Hold on",
@@ -179,6 +174,7 @@ export const en: Dictionary = {
           { name: "Medication intake" },
           { name: "Side effects" },
           { name: "When the urge rises (craving journal, urge surfing)" },
+          { name: "PHQ-9 (a score, never an interpretation)" },
           { name: "Rhythms and regularity", soon: true },
         ],
       },
@@ -186,14 +182,8 @@ export const en: Dictionary = {
         title: "Understand",
         tagline: "What you explain in consultation, to reread at home.",
         modules: [
+          { name: "Psychoeducation", soon: true },
           { name: "Naming what I feel", soon: true },
-        ],
-      },
-      {
-        title: "Answer",
-        tagline: "A score, never an interpretation.",
-        modules: [
-          { name: "PHQ-9" },
         ],
       },
       {
@@ -266,7 +256,7 @@ export const en: Dictionary = {
         {
           src: "galerie-phq9-accueil.png",
           name: "PHQ-9",
-          family: "Answer",
+          family: "Observe",
           alt: "PHQ-9: filling in the questionnaire, and the questionnaires already completed, with no score shown.",
         },
         {
