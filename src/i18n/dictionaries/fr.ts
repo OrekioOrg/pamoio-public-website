@@ -109,17 +109,12 @@ export const fr = {
       {
         title: "Observer",
         description:
-          "Agenda du sommeil, suivi quotidien, prise du traitement, effets indésirables, « Quand l'envie monte » (journal de craving, surf de l'envie), et bientôt les rythmes. Ce qui s'est passé, jour après jour, tel qu'il l'a noté.",
+          "Agenda du sommeil, suivi quotidien, prise du traitement, effets indésirables, « Quand l'envie monte » (journal de craving, surf de l'envie), le PHQ-9 (un score, jamais une interprétation), et bientôt les rythmes. Ce qui s'est passé, jour après jour, tel qu'il l'a noté.",
       },
       {
         title: "Comprendre",
         description:
-          "Bientôt, nommer ce que je ressens. Ce que vous lui expliquez en consultation, à relire chez lui.",
-      },
-      {
-        title: "Répondre",
-        description:
-          "Échelles validées : le PHQ-9 aujourd'hui, fidèle mot pour mot à sa version française. Un score, jamais une interprétation.",
+          "Bientôt, la psychoéducation et nommer ce que je ressens. Ce que vous lui expliquez en consultation, à relire chez lui.",
       },
       {
         title: "Tenir",
@@ -194,6 +189,7 @@ export const fr = {
           { name: "Prise du traitement" },
           { name: "Effets indésirables" },
           { name: "Quand l'envie monte (journal de craving, surf de l'envie)" },
+          { name: "PHQ-9 (un score, jamais une interprétation)" },
           { name: "Rythmes et régularité", soon: true },
         ] as FeatureModule[],
       },
@@ -201,14 +197,8 @@ export const fr = {
         title: "Comprendre",
         tagline: "Ce que vous lui expliquez en consultation, à relire chez lui.",
         modules: [
+          { name: "Psychoéducation", soon: true },
           { name: "Nommer ce que je ressens", soon: true },
-        ] as FeatureModule[],
-      },
-      {
-        title: "Répondre",
-        tagline: "Un score, jamais une interprétation.",
-        modules: [
-          { name: "PHQ-9" },
         ] as FeatureModule[],
       },
       {
@@ -281,7 +271,7 @@ export const fr = {
         {
           src: "galerie-phq9-accueil.png",
           name: "PHQ-9",
-          family: "Répondre",
+          family: "Observer",
           alt: "PHQ-9 : remplir le questionnaire, et les questionnaires déjà remplis, sans score affiché.",
         },
         {

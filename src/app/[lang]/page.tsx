@@ -162,7 +162,7 @@ export default async function Home({
         </div>
       </section>
 
-      {/* Les cinq familles en index éditorial, une ligne par famille : plus de
+      {/* Les quatre familles en index éditorial, une ligne par famille : plus de
           grille de cartes, donc plus de cinquième carte seule sur sa rangée. */}
       <section>
         <div className="mx-auto max-w-6xl px-6 py-20 md:py-24">
