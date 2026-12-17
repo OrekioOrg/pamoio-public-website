@@ -677,8 +677,7 @@ export const en: Dictionary = {
       {
         heading: "Website publisher",
         lines: [
-          ["OREKIO, a French simplified joint-stock company (SAS) with share capital of €500"],
-          ["Trading name: Pamoio"],
+          ["Pamoio is the trading name of OREKIO, a French simplified joint-stock company (SAS) with share capital of €500"],
           ["Registered office: 101 rue Gabriel Péri, bâtiment C, 94270 Le Kremlin-Bicêtre, France"],
           ["Registered with the Créteil Trade and Companies Register (RCS) under number 130 344 369"],
           ["Publication director: Guillaume Zarb, President"],

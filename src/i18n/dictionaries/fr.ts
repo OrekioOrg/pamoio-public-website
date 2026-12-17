@@ -693,8 +693,7 @@ export const fr = {
       {
         heading: "Éditeur du site",
         lines: [
-          ["OREKIO, société par actions simplifiée (SAS) au capital de 500 €"],
-          ["Nom commercial : Pamoio"],
+          ["Pamoio est le nom commercial d'OREKIO, société par actions simplifiée (SAS) au capital de 500 €"],
           ["Siège social : 101 rue Gabriel Péri, bâtiment C, 94270 Le Kremlin-Bicêtre, France"],
           ["Immatriculée au RCS de Créteil sous le numéro 130 344 369"],
           ["Directeur de la publication : Guillaume Zarb, Président"],
