@@ -102,7 +102,7 @@ export const fr = {
       title: "C'est maintenant ou jamais.",
       text: `Les ${OFFERS.founders.seats} premiers praticiens inscrits gardent leur tarif à vie. Après la ${OFFERS.founders.seats}e place, l'offre disparaît, et une place perdue n'est jamais réattribuée.`,
       points: [
-        { strong: `${OFFERS.founders.freeMonths} mois offerts`, text: ", sans carte bancaire" },
+        { strong: `${OFFERS.founders.freeMonths} mois offerts`, text: "" },
         { strong: `${eur(OFFERS.founders.month)} / mois à vie`, text: ", acquis dès le premier paiement, même après une résiliation" },
         { strong: "Un canal direct avec l'équipe", text: "" },
       ],
