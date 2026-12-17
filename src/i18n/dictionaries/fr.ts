@@ -102,9 +102,9 @@ export const fr = {
       title: "C'est maintenant ou jamais.",
       text: `Les ${OFFERS.founders.seats} premiers praticiens inscrits gardent leur tarif à vie. Après la ${OFFERS.founders.seats}e place, l'offre disparaît, et une place perdue n'est jamais réattribuée.`,
       points: [
-        { strong: `${OFFERS.founders.freeMonths} mois offerts`, text: "" },
-        { strong: `${eur(OFFERS.founders.month)} / mois à vie`, text: ", acquis dès le premier paiement" },
-        { strong: "Un canal direct avec l'équipe", text: "" },
+        `${OFFERS.founders.freeMonths} mois offerts`,
+        `${eur(OFFERS.founders.month)} / mois à vie`,
+        "Un canal direct avec l'équipe",
       ],
       cardTitle: "Tarif Fondateurs",
       badge: `${FOUNDERS_DISCOUNT} % de moins, à vie`,
@@ -114,7 +114,6 @@ export const fr = {
       period: "/ mois",
       annual: `ou ${eur(OFFERS.founders.year)} à l'année · patients illimités, tous les modules`,
       cta: "Réserver ma place Fondateur",
-      footnote: "Votre place est prise dès la confirmation de votre e-mail. Sans engagement.",
     },
     section2Title: "Le travail continue à la maison.",
     section2Description:

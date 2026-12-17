@@ -87,9 +87,9 @@ export const en: Dictionary = {
       title: "It's now or never.",
       text: `The first ${OFFERS.founders.seats} practitioners to sign up keep their rate for life. After seat ${OFFERS.founders.seats}, the offer is gone, and a lost seat is never given out again.`,
       points: [
-        { strong: `${OFFERS.founders.freeMonths} months free`, text: "" },
-        { strong: `${eur(OFFERS.founders.month)} / month for life`, text: ", locked in from the first payment" },
-        { strong: "A direct line to the team", text: "" },
+        `${OFFERS.founders.freeMonths} months free`,
+        `${eur(OFFERS.founders.month)} / month for life`,
+        "A direct line to the team",
       ],
       cardTitle: "Founders' rate",
       badge: `${FOUNDERS_DISCOUNT}% off, for life`,
@@ -99,7 +99,6 @@ export const en: Dictionary = {
       period: "/ month",
       annual: `or ${eur(OFFERS.founders.year)} a year · unlimited patients, all modules`,
       cta: "Claim my Founders' seat",
-      footnote: "Your seat is yours as soon as you confirm your email. No commitment.",
     },
     section2Title: "The work continues at home.",
     section2Description:

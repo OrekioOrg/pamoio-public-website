@@ -22,7 +22,7 @@ export function FoundersOffer({ copy }: { copy: Dictionary["home"]["founders"] }
           </p>
           <ul className="mt-7 space-y-3 text-[16px] text-on-surface-strong">
             {copy.points.map((point) => (
-              <li key={point.strong} className="flex items-start gap-3">
+              <li key={point} className="flex items-start gap-3">
                 <svg
                   aria-hidden="true"
                   viewBox="0 0 24 24"
@@ -37,12 +37,9 @@ export function FoundersOffer({ copy }: { copy: Dictionary["home"]["founders"] }
                 >
                   <path d="M20 6 9 17l-5-5" />
                 </svg>
-                <span>
-                  <strong className="font-semibold">
-                    <BlurredPrices text={point.strong} />
-                  </strong>
-                  {point.text}
-                </span>
+                <strong className="font-semibold">
+                  <BlurredPrices text={point} />
+                </strong>
               </li>
             ))}
           </ul>
@@ -77,9 +74,6 @@ export function FoundersOffer({ copy }: { copy: Dictionary["home"]["founders"] }
           >
             {copy.cta}
           </a>
-          <p className="mt-3 text-center text-[13px] text-on-surface-variant">
-            {copy.footnote}
-          </p>
         </div>
       </div>
     </section>
