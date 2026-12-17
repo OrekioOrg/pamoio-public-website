@@ -103,7 +103,7 @@ export const fr = {
       text: `Les ${OFFERS.founders.seats} premiers praticiens inscrits gardent leur tarif à vie. Après la ${OFFERS.founders.seats}e place, l'offre disparaît, et une place perdue n'est jamais réattribuée.`,
       points: [
         { strong: `${OFFERS.founders.freeMonths} mois offerts`, text: "" },
-        { strong: `${eur(OFFERS.founders.month)} / mois à vie`, text: ", acquis dès le premier paiement, même après une résiliation" },
+        { strong: `${eur(OFFERS.founders.month)} / mois à vie`, text: ", acquis dès le premier paiement" },
         { strong: "Un canal direct avec l'équipe", text: "" },
       ],
       cardTitle: "Tarif Fondateurs",

@@ -88,7 +88,7 @@ export const en: Dictionary = {
       text: `The first ${OFFERS.founders.seats} practitioners to sign up keep their rate for life. After seat ${OFFERS.founders.seats}, the offer is gone, and a lost seat is never given out again.`,
       points: [
         { strong: `${OFFERS.founders.freeMonths} months free`, text: "" },
-        { strong: `${eur(OFFERS.founders.month)} / month for life`, text: ", locked in from the first payment, even after cancelling" },
+        { strong: `${eur(OFFERS.founders.month)} / month for life`, text: ", locked in from the first payment" },
         { strong: "A direct line to the team", text: "" },
       ],
       cardTitle: "Founders' rate",
