@@ -22,6 +22,9 @@ export const OFFERS = {
   freeMonths: 1,
 } as const;
 
+/** La remise Fondateurs sur le tarif public, en pour cent arrondi : 34 pour 19 € au lieu de 29 €. */
+export const FOUNDERS_DISCOUNT = Math.round((1 - OFFERS.founders.month / OFFERS.pamoio.month) * 100);
+
 /** « 29 € », ou « 26,58 € » quand il y a des centimes. */
 export function eurFr(cents: number): string {
   return cents % 100 === 0 ? `${cents / 100} €` : `${(cents / 100).toFixed(2).replace(".", ",")} €`;

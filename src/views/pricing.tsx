@@ -37,12 +37,9 @@ export default async function TarifsPage({
 
   return (
     <>
-    {/* Seul titre de la page : le h1 garde le style d'eyebrow. */}
-    <div className="mx-auto max-w-6xl px-6 py-8">
-      <h1 className="font-mono text-[11px] font-normal uppercase tracking-[0.1em] text-secondary">
-        {dict.eyebrow}
-      </h1>
-    </div>
+    {/* Seul titre de la page, lu par les lecteurs d'écran et les moteurs de
+        recherche, sans bandeau visible : la page s'ouvre sur l'offre. */}
+    <h1 className="sr-only">{dict.eyebrow}</h1>
 
     {/* Le titre de la carte deborde au-dessus de sa bordure : pt-20 lui laisse
         la place. Une seule offre depuis OrekioOrg/Orekio#2960. */}
