@@ -1,6 +1,6 @@
 import type { Segment } from "../segment";
 import { ANALYTICS } from "../../integrations";
-import { OFFERS, eurEn as eur } from "../../offers";
+import { FOUNDERS_DISCOUNT, OFFERS, eurEn as eur } from "../../offers";
 import { assistantEn } from "./assistant/en";
 import { faqEn } from "./faq/en";
 import type { Dictionary } from "./fr";
@@ -81,6 +81,25 @@ export const en: Dictionary = {
           text: "In consultation, you find everything they noted, day by day, exactly as they wrote it. Pamoio shows, you interpret.",
         },
       ],
+    },
+    founders: {
+      eyebrow: `Founders' offer · ${OFFERS.founders.seats} seats, not one more`,
+      title: "It's now or never.",
+      text: `The first ${OFFERS.founders.seats} practitioners to sign up keep their rate for life. After seat ${OFFERS.founders.seats}, the offer is gone, and a lost seat is never given out again.`,
+      points: [
+        { strong: `${OFFERS.founders.freeMonths} months free`, text: ", no credit card" },
+        { strong: `${eur(OFFERS.founders.month)} / month for life`, text: ", locked in from the first payment, even after cancelling" },
+        { strong: "A direct line to the team", text: "" },
+      ],
+      cardTitle: "Founders' rate",
+      badge: `${FOUNDERS_DISCOUNT}% off, for life`,
+      publicPriceLabel: "instead of",
+      publicPrice: eur(OFFERS.pamoio.month),
+      price: eur(OFFERS.founders.month),
+      period: "/ month",
+      annual: `or ${eur(OFFERS.founders.year)} a year · unlimited patients, all modules`,
+      cta: "Claim my Founders' seat",
+      footnote: "Your seat is yours as soon as you confirm your email. No commitment.",
     },
     section2Title: "The work continues at home.",
     section2Description:

@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/json-ld";
 import { DemoVideo } from "@/components/demo-video";
 import { DemoForm } from "@/components/demo-form";
+import { FoundersOffer } from "@/components/founders-offer";
 import { HomeFaq } from "@/components/home-faq";
 import { BrowserFrame, PhoneFrame } from "@/components/product-frames";
 import { softwareApplicationSchema, videoSchema } from "@/structured-data";
@@ -206,9 +207,12 @@ export default async function Home({
         </div>
       </section>
 
+      {/* Juste après les outils, l'offre Fondateurs. */}
+      <FoundersOffer copy={dict.founders} />
+
       {/* La phrase qui fonde le statut du produit, puis ce qui vaut pour les
-          données. Même fond que la section des familles : un filet les sépare. */}
-      <section className="mx-auto max-w-6xl border-t border-outline px-6 py-20 md:py-24">
+          données. La section Fondateurs, en aplat, la sépare des familles. */}
+      <section className="mx-auto max-w-6xl px-6 py-20 md:py-24">
         <div className="mx-auto max-w-2xl text-center">
           <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-secondary">
             {dict.manifesto.eyebrow}

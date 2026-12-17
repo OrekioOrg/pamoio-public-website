@@ -1,6 +1,6 @@
 import type { Segment } from "../segment";
 import { ANALYTICS } from "../../integrations";
-import { OFFERS, eurFr as eur } from "../../offers";
+import { FOUNDERS_DISCOUNT, OFFERS, eurFr as eur } from "../../offers";
 import { assistantFr } from "./assistant/fr";
 import { faqFr } from "./faq/fr";
 
@@ -96,6 +96,25 @@ export const fr = {
           text: "En consultation, vous retrouvez tout ce qu'il a noté, jour par jour, tel qu'il l'a écrit. Pamoio affiche, vous interprétez.",
         },
       ],
+    },
+    founders: {
+      eyebrow: `Offre Fondateurs · ${OFFERS.founders.seats} places, pas une de plus`,
+      title: "C'est maintenant ou jamais.",
+      text: `Les ${OFFERS.founders.seats} premiers praticiens inscrits gardent leur tarif à vie. Après la ${OFFERS.founders.seats}e place, l'offre disparaît, et une place perdue n'est jamais réattribuée.`,
+      points: [
+        { strong: `${OFFERS.founders.freeMonths} mois offerts`, text: ", sans carte bancaire" },
+        { strong: `${eur(OFFERS.founders.month)} / mois à vie`, text: ", acquis dès le premier paiement, même après une résiliation" },
+        { strong: "Un canal direct avec l'équipe", text: "" },
+      ],
+      cardTitle: "Tarif Fondateurs",
+      badge: `${FOUNDERS_DISCOUNT} % de moins, à vie`,
+      publicPriceLabel: "au lieu de",
+      publicPrice: eur(OFFERS.pamoio.month),
+      price: eur(OFFERS.founders.month),
+      period: "/ mois",
+      annual: `ou ${eur(OFFERS.founders.year)} à l'année · patients illimités, tous les modules`,
+      cta: "Réserver ma place Fondateur",
+      footnote: "Votre place est prise dès la confirmation de votre e-mail. Sans engagement.",
     },
     section2Title: "Le travail continue à la maison.",
     section2Description:
