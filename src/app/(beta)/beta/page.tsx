@@ -24,7 +24,7 @@ const ANDROID_TESTING = "https://play.google.com/apps/testing/com.orekio.app";
 const ANDROID_STORE =
   "https://play.google.com/store/apps/details?id=com.orekio.app";
 // Publiée sur l'App Store : TestFlight n'est plus utilisé. Sans `/fr/`, Apple répond 404.
-const IOS_STORE = "https://apps.apple.com/fr/app/id6810257578";
+const IOS_STORE = "https://apps.apple.com/fr/app/id6845374230";
 
 const phones = [
   {
