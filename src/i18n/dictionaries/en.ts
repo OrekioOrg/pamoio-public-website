@@ -15,9 +15,9 @@ export const en: Dictionary = {
   assistantPage: assistantEn,
   faqPage: faqEn,
   meta: {
-    title: "Pamoio, therapeutic support between appointments",
+    title: "Pamoio: mental health support continues between appointments",
     description:
-      "Therapeutic follow-up tool for psychiatrists, advanced practice nurses, psychologists, nurses and general practitioners: give each patient access to the sleep diary, the PHQ-9, the safety plan or Beck's thought records. They use them at home, you find what they noted in consultation.",
+      "Pamoio brings together on your patient's phone the tools you offer them in consultation. They use them at home, with reminders, and you go over them together at the next appointment.",
   },
 
   nav: {
@@ -43,7 +43,7 @@ export const en: Dictionary = {
   },
 
   home: {
-    title: "Your mental health support between appointments.",
+    title: "Mental health support continues between appointments.",
     lead: "Give your patient access to the tools that fit their situation. They use them at home, and you go over them together in consultation.",
     ctaSubscribe: "Try it free",
     ctaDemo: "Book a demo",
