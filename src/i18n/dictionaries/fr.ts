@@ -30,9 +30,9 @@ export const fr = {
   assistantPage: assistantFr,
   faqPage: faqFr,
   meta: {
-    title: "Pamoio, le suivi thérapeutique entre les consultations",
+    title: "Pamoio : l'accompagnement en santé mentale continue entre les consultations",
     description:
-      "Outil de suivi thérapeutique pour psychiatres, infirmiers en pratique avancée, psychologues, infirmiers et médecins généralistes : donnez à chaque patient l'accès à l'agenda du sommeil, au PHQ-9, au plan de sécurité ou aux colonnes de Beck. Il s'en sert chez lui, vous retrouvez ce qu'il a noté en consultation.",
+      "Pamoio réunit sur le téléphone de votre patient les outils que vous lui proposez en consultation. Il s'en sert chez lui, avec des rappels, et vous en reparlez ensemble au rendez-vous suivant.",
   },
 
   nav: {
@@ -58,7 +58,7 @@ export const fr = {
   },
 
   home: {
-    title: "Le suivi thérapeutique continue entre les consultations.",
+    title: "L'accompagnement en santé mentale continue entre les consultations.",
     lead: "Donnez à votre patient l'accès aux outils adaptés à sa situation. Il s'en sert chez lui, et vous en reparlez ensemble en consultation.",
     ctaSubscribe: "Essayer gratuitement",
     ctaDemo: "Demander une démo",
@@ -180,9 +180,9 @@ export const fr = {
   },
 
   features: {
-    pageTitle: "Fonctionnalités : les outils de suivi thérapeutique",
+    pageTitle: "Fonctionnalités : les outils d'accompagnement en santé mentale",
     metaDescription:
-      "Les outils de suivi thérapeutique à confier à votre patient selon la clinique : agenda du sommeil, PHQ-9, plan de sécurité, activation comportementale, colonnes de Beck, et plus.",
+      "Les outils d'accompagnement en santé mentale à confier à votre patient selon la clinique : agenda du sommeil, PHQ-9, plan de sécurité, activation comportementale, colonnes de Beck, et plus.",
     eyebrow: "Fonctionnalités",
     heading: "Ce que vous pouvez confier à votre patient.",
     description:
