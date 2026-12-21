@@ -107,7 +107,7 @@ export const fr = {
         "Un canal direct avec l'équipe",
       ],
       cardTitle: "Tarif Fondateurs",
-      badge: `${FOUNDERS_DISCOUNT} % de moins, à vie`,
+      badge: `−${FOUNDERS_DISCOUNT}\u00a0% à vie`,
       publicPriceLabel: "au lieu de",
       publicPrice: eur(OFFERS.pamoio.month),
       price: eur(OFFERS.founders.month),
