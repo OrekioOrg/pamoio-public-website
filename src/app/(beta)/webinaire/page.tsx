@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { basePath } from "@/base-path";
+import { CalendarIcon } from "@/components/calendar-icon";
 import { JsonLd } from "@/components/json-ld";
+import { LinkedInIcon } from "@/components/linkedin-icon";
 import { BrowserFrame, PhoneFrame } from "@/components/product-frames";
 import { OG_IMAGE } from "@/seo";
-import { SITE_URL } from "@/site";
+import { LINKEDIN_URL, SITE_URL } from "@/site";
 import { WEBINAR } from "./webinar";
 import { WebinarForm } from "./webinar-form";
 
@@ -116,9 +118,20 @@ export default function WebinarPage() {
           <div className="mt-10 flex flex-wrap gap-3">
             <a
               href="#inscription"
-              className="inline-flex h-12 items-center rounded-full bg-on-ink px-7 text-[16px] font-medium text-ink transition-transform hover:-translate-y-0.5"
+              className="inline-flex h-12 items-center gap-2.5 rounded-full bg-on-ink px-6 text-[16px] font-medium text-ink transition-transform hover:-translate-y-0.5"
             >
+              <CalendarIcon className="size-[18px]" />
               Je m’inscris
+            </a>
+            <a
+              href={LINKEDIN_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex h-12 items-center gap-2.5 rounded-full border border-on-ink/35 px-6 text-[16px] font-medium text-on-ink transition-[transform,border-color] hover:-translate-y-0.5 hover:border-on-ink/70"
+            >
+              <LinkedInIcon className="size-[18px] fill-current" />
+              Suivez-nous
+              <span className="sr-only"> sur LinkedIn (nouvel onglet)</span>
             </a>
           </div>
         </div>
