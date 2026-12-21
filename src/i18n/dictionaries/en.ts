@@ -585,11 +585,11 @@ export const en: Dictionary = {
       title: "Hosting",
       today: {
         label: "Today",
-        text: "The database is in Paris, the application server in Frankfurt. This hosting is not certified as a Health Data Host (HDS).",
+        text: "The application and the database holding health data are hosted by Scalingo in Paris, on hosting certified as a Health Data Host (HDS).",
       },
       next: {
         label: "In preparation",
-        text: "The database is moving to PostgreSQL on HDS-certified hosting.",
+        text: "Profile pictures are switched off for now; their hosting will be chosen later.",
       },
       providers: [
         "Some providers also operate outside the European Union, notably for notifications, payment and the AI assistant. The list and safeguards are in the ",
@@ -689,7 +689,7 @@ export const en: Dictionary = {
         lines: [
           ["Website: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA."],
           [
-            "Application and health data: Supabase (database, Amazon Web Services, Paris) and Render (server, Frankfurt). This hosting is not certified as Health Data Hosting (HDS) within the meaning of Article L.1111-8 of the French Public Health Code; the move of the database to Scalingo (PostgreSQL, HDS-certified hosting, data centre in Paris) is being prepared (see the ",
+            "Application and health data: Scalingo SAS (server and PostgreSQL database, hosting certified as Health Data Hosting (HDS) within the meaning of Article L.1111-8 of the French Public Health Code, data centre in Paris). Public pages of the site: Render (Frankfurt), with no health data (see the ",
             { href: "/en/about", text: "About" },
             " page).",
           ],
@@ -785,10 +785,10 @@ export const en: Dictionary = {
         heading: "Hosting",
         lines: [
           [
-            "The database is hosted by Supabase in a data centre in Paris (Amazon Web Services, eu-west-3 region), and the application server by Render, in Frankfurt.",
+            "The application server and the database, which holds health data, are hosted by Scalingo in a data centre in Paris.",
           ],
           [
-            "This hosting is not certified as a Health Data Host (HDS) within the meaning of article L.1111-8 of the French Public Health Code. The database will move to Scalingo, on PostgreSQL with HDS-certified hosting; this page will give the date of the move.",
+            "This hosting is certified as a Health Data Host (HDS) within the meaning of article L.1111-8 of the French Public Health Code. The public pages of the site are served by Render (Frankfurt) and hold no health data. Supabase is now used only for testing, with fictional data.",
           ],
         ] as Segment[][],
       },
@@ -799,10 +799,10 @@ export const en: Dictionary = {
             "Pamoio relies on the following providers, each for a specific task:",
           ],
           [
-            "Supabase: database, authentication and profile pictures (Paris).",
+            "Scalingo: application server and database, HDS-certified hosting (Paris).",
           ],
           [
-            "Render: application server (Frankfurt).",
+            "Render: public pages of the site (Frankfurt), no health data.",
           ],
           [
             "Resend: sending emails (invitations, password reset, account status, support and demo requests, and reported questions), from the European Union.",
