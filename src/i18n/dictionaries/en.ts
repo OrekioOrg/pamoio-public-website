@@ -1030,7 +1030,9 @@ export const en: Dictionary = {
             ".",
           ],
           [
-            "Hosting of health data: the application server and the database are hosted by Scalingo in Paris, on hosting certified as a Health Data Host (HDS) within the meaning of article L.1111-8 of the French Public Health Code.",
+            "Health data is hosted in France by a certified Health Data Host (HDS, Hébergeur de Données de Santé) within the meaning of article L.1111-8 of the French Public Health Code (see the ",
+            { href: "/en/legal-notice", text: "legal notice" },
+            ").",
           ],
           ["Pamoio sells no data and shows no advertising."],
         ] as Segment[][],
