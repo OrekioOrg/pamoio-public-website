@@ -689,7 +689,7 @@ export const en: Dictionary = {
         lines: [
           ["Website: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA."],
           [
-            "Application and health data: Supabase (database, Amazon Web Services, Paris) and Render (server, Frankfurt). This hosting is not certified as Health Data Hosting (HDS) within the meaning of Article L.1111-8 of the French Public Health Code; the move of the database to HDS-certified hosting (PostgreSQL) is being prepared (see the ",
+            "Application and health data: Supabase (database, Amazon Web Services, Paris) and Render (server, Frankfurt). This hosting is not certified as Health Data Hosting (HDS) within the meaning of Article L.1111-8 of the French Public Health Code; the move of the database to Scalingo (PostgreSQL, HDS-certified hosting, data centre in Paris) is being prepared (see the ",
             { href: "/en/about", text: "About" },
             " page).",
           ],
@@ -788,7 +788,7 @@ export const en: Dictionary = {
             "The database is hosted by Supabase in a data centre in Paris (Amazon Web Services, eu-west-3 region), and the application server by Render, in Frankfurt.",
           ],
           [
-            "This hosting is not certified as a Health Data Host (HDS) within the meaning of article L.1111-8 of the French Public Health Code. The database will move to PostgreSQL on HDS-certified hosting; this page will give the date of the move.",
+            "This hosting is not certified as a Health Data Host (HDS) within the meaning of article L.1111-8 of the French Public Health Code. The database will move to Scalingo, on PostgreSQL with HDS-certified hosting; this page will give the date of the move.",
           ],
         ] as Segment[][],
       },
