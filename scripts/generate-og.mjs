@@ -3,13 +3,13 @@
 // Committed as a static asset because GitHub Pages would serve a
 // code-generated opengraph-image route without a .png extension / MIME type.
 //
-// Charte : aplat vert profond (pas de dégradé), le symbole Pamoio et le nom,
-// centrés et en grand, sans autre texte. WhatsApp ne garde de l'image qu'un carré découpé
+// Charte : aplat vert profond (pas de dégradé), le symbole Pamoio seul,
+// centré et en grand, sans texte. WhatsApp ne garde de l'image qu'un carré découpé
 // au milieu : tout ce qui sort du carré central (630 × 630) est perdu, et un
 // texte y devient illisible. Le titre et la description de la page
-// s'affichent déjà en texte à côté de l'image.
-// Le logo remplit ce carré : WhatsApp le réduit à une centaine de pixels et le
-// compresse, un logo petit dans le carré y devient flou.
+// s'affichent déjà en texte à côté de l'image, nom de Pamoio compris.
+// Le symbole remplit ce carré : WhatsApp le réduit à une centaine de pixels et le
+// compresse, un logo petit ou un nom en lettres y devient flou.
 import { ImageResponse } from "next/og.js";
 import { readFile, writeFile } from "node:fs/promises";
 
@@ -32,8 +32,7 @@ const res = new ImageResponse(
       fontFamily: "sans-serif",
     },
     [
-      { type: "img", props: { src: symbolSrc, width: 420, height: 420 } },
-      box({ fontSize: 128, letterSpacing: -3, marginTop: -40 }, "Pamoio"),
+      { type: "img", props: { src: symbolSrc, width: 540, height: 540 } },
     ],
   ),
   { width: 1200, height: 630 },
