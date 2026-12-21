@@ -20,9 +20,9 @@ export const metadata: Metadata = {
 const OREKIO_APP = "https://orekio.app";
 // Le questionnaire intégré (app/(beta)/beta/avis), qui remplace Tally.
 const FEEDBACK = "/beta/avis";
-const ANDROID_TESTING = "https://play.google.com/apps/testing/com.orekio.app";
+// Publiée sur le Play Store le 2026-12-20 sous com.pamoio.app : plus de test fermé.
 const ANDROID_STORE =
-  "https://play.google.com/store/apps/details?id=com.orekio.app";
+  "https://play.google.com/store/apps/details?id=com.pamoio.app";
 // Publiée sur l'App Store : TestFlight n'est plus utilisé. Sans `/fr/`, Apple répond 404.
 const IOS_STORE = "https://apps.apple.com/fr/app/id6845374230";
 
@@ -62,7 +62,7 @@ async function qrSvg(url: string) {
 
 export default async function BetaPage() {
   const [androidQr, iphoneQr] = await Promise.all([
-    qrSvg(ANDROID_TESTING),
+    qrSvg(ANDROID_STORE),
     qrSvg(IOS_STORE),
   ]);
 
@@ -200,12 +200,7 @@ export default async function BetaPage() {
 
             <div className="mt-8 grid gap-4 md:grid-cols-2">
               <Platform name="Android" icon={<AndroidIcon />} qr={androidQr}>
-                <SubStep n={1} title="Devenir testeur">
-                  <InlineLink href={ANDROID_TESTING}>
-                    Rejoindre le test sur Google Play
-                  </InlineLink>
-                </SubStep>
-                <SubStep n={2} title="Installer">
+                <SubStep n={1} title="Installer">
                   <InlineLink href={ANDROID_STORE}>
                     Installer Pamoio depuis le Play Store
                   </InlineLink>
