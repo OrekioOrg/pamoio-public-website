@@ -10,10 +10,10 @@ import {
   type LocalizedSuffix,
 } from "@/site";
 
-// Static share image committed at public/og-carre.png (see
-// scripts/generate-og.mjs) : un petit carré, que WhatsApp réduit sans escalier.
+// Image d'aperçu des pages : le logo de la page LinkedIn de Pamoio, un carré
+// de 200 pixels que WhatsApp réduit sans escalier (voir scripts/generate-og.mjs).
 export const OG_IMAGE = {
-  url: "/og-carre.png",
+  url: "/brand/pamoio-apercu-partage.jpg",
   width: 200,
   height: 200,
   alt: "Logo Pamoio",
