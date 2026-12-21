@@ -250,9 +250,9 @@ export const faqFr: FaqCopy = {
           id: "hosting",
           question: "Où sont hébergées les données ?",
           answer: [
-            ["Aujourd'hui, la base de données est à Paris et le serveur de l'application à Francfort. La base passe, en France, sur PostgreSQL avec un hébergement certifié données de santé : le passage est en préparation."],
+            ["Les données de santé sont hébergées chez Scalingo, à Paris, sur PostgreSQL, avec un hébergement certifié données de santé (HDS). Les pages publiques du site sont servies ailleurs et ne contiennent aucune donnée de santé."],
             [
-              "Les prestataires actuels sont listés dans la ",
+              "Les prestataires sont listés dans la ",
               { href: "/fr/confidentialite", text: "politique de confidentialité" },
               ".",
             ],
@@ -262,11 +262,11 @@ export const faqFr: FaqCopy = {
           id: "hds",
           question: "L'hébergement est-il certifié HDS ?",
           answer: [
-            ["Il le sera : la base de données passe sur PostgreSQL, avec une certification Hébergeur de Données de Santé (HDS) au sens de l'article L.1111-8 du Code de la santé publique. L'hébergement actuel n'est pas encore certifié."],
+            ["Oui. L'application et la base de données sont hébergées chez Scalingo, certifié Hébergeur de Données de Santé (HDS) au sens de l'article L.1111-8 du Code de la santé publique."],
             [
               "La ",
               { href: "/fr/confidentialite", text: "politique de confidentialité" },
-              " dira la date du passage.",
+              " détaille l'hébergement et les prestataires.",
             ],
           ],
         },

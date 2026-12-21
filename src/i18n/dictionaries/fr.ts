@@ -1048,6 +1048,9 @@ export const fr = {
             { href: "/fr/confidentialite", text: "politique de confidentialité" },
             ".",
           ],
+          [
+            "Hébergement des données de santé : le serveur de l'application et la base de données sont hébergés chez Scalingo, à Paris, sur un hébergement certifié Hébergeur de Données de Santé (HDS) au sens de l'article L.1111-8 du Code de la santé publique.",
+          ],
           ["Pamoio ne vend aucune donnée et n'affiche aucune publicité."],
         ] as Segment[][],
       },
