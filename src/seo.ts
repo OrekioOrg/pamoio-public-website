@@ -10,11 +10,12 @@ import {
   type LocalizedSuffix,
 } from "@/site";
 
-// Static OG image committed at public/og.png (see scripts/generate-og.mjs).
+// Static share image committed at public/og-carre.png (see
+// scripts/generate-og.mjs) : un petit carré, que WhatsApp réduit sans escalier.
 export const OG_IMAGE = {
-  url: "/og.png",
-  width: 1200,
-  height: 630,
+  url: "/og-carre.png",
+  width: 200,
+  height: 200,
   alt: "Logo Pamoio",
 };
 
@@ -117,7 +118,7 @@ export function pageMetadata({
         : {}),
     },
     twitter: {
-      card: "summary_large_image",
+      card: image ? "summary_large_image" : "summary",
       title: ogTitle,
       description,
       images: [ogImage.url],

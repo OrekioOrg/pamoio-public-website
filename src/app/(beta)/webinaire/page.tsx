@@ -4,6 +4,7 @@ import Link from "next/link";
 import { basePath } from "@/base-path";
 import { JsonLd } from "@/components/json-ld";
 import { BrowserFrame, PhoneFrame } from "@/components/product-frames";
+import { OG_IMAGE } from "@/seo";
 import { SITE_URL } from "@/site";
 import { WEBINAR } from "./webinar";
 import { WebinarForm } from "./webinar-form";
@@ -22,9 +23,9 @@ export const metadata: Metadata = {
     locale: "fr_FR",
     title: `Webinaire Pamoio, ${WEBINAR.shortDate} à 19h`,
     description: `${WEBINAR.title}. ${WEBINAR.subtitle} Gratuit, en ligne, 45 minutes.`,
-    images: [{ url: "/og.png", width: 1200, height: 630 }],
+    images: [OG_IMAGE],
   },
-  twitter: { card: "summary_large_image" },
+  twitter: { card: "summary" },
 };
 
 const PROGRAM = [
