@@ -4,10 +4,12 @@
 // code-generated opengraph-image route without a .png extension / MIME type.
 //
 // Charte : aplat vert profond (pas de dégradé), le symbole Pamoio et le nom,
-// centrés, sans autre texte. WhatsApp ne garde de l'image qu'un carré découpé
+// centrés et en grand, sans autre texte. WhatsApp ne garde de l'image qu'un carré découpé
 // au milieu : tout ce qui sort du carré central (630 × 630) est perdu, et un
 // texte y devient illisible. Le titre et la description de la page
 // s'affichent déjà en texte à côté de l'image.
+// Le logo remplit ce carré : WhatsApp le réduit à une centaine de pixels et le
+// compresse, un logo petit dans le carré y devient flou.
 import { ImageResponse } from "next/og.js";
 import { readFile, writeFile } from "node:fs/promises";
 
@@ -30,8 +32,8 @@ const res = new ImageResponse(
       fontFamily: "sans-serif",
     },
     [
-      { type: "img", props: { src: symbolSrc, width: 260, height: 260 } },
-      box({ fontSize: 96, fontWeight: 500, letterSpacing: -2, marginTop: 4 }, "Pamoio"),
+      { type: "img", props: { src: symbolSrc, width: 420, height: 420 } },
+      box({ fontSize: 128, letterSpacing: -3, marginTop: -40 }, "Pamoio"),
     ],
   ),
   { width: 1200, height: 630 },
