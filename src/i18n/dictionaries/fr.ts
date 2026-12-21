@@ -600,11 +600,11 @@ export const fr = {
       title: "Hébergement",
       today: {
         label: "Aujourd'hui",
-        text: "La base de données est à Paris, le serveur de l'application à Francfort. Cet hébergement n'est pas certifié Hébergeur de Données de Santé (HDS).",
+        text: "L'application et la base de données qui contient les données de santé sont hébergées chez Scalingo, à Paris, sur un hébergement certifié Hébergeur de Données de Santé (HDS).",
       },
       next: {
         label: "En préparation",
-        text: "La base de données passe chez OVHcloud, sur PostgreSQL avec un hébergement certifié HDS.",
+        text: "Les photos de profil sont désactivées pour l'instant ; leur hébergement sera choisi plus tard.",
       },
       providers: [
         "Des prestataires interviennent aussi hors de l'Union européenne, notamment pour les notifications, le paiement et l'assistant IA. Leur liste et les garanties figurent dans la ",
@@ -705,7 +705,7 @@ export const fr = {
         lines: [
           ["Site internet : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis."],
           [
-            "Application et données de santé : Supabase (base de données, Amazon Web Services, Paris) et Render (serveur, Francfort). Cet hébergement n'est pas certifié Hébergeur de Données de Santé (HDS) au sens de l'article L.1111-8 du Code de la santé publique ; le passage de la base de données chez OVHcloud (PostgreSQL, certifié HDS) est en préparation (voir la page ",
+            "Application et données de santé : Scalingo SAS (serveur et base de données PostgreSQL, hébergement certifié Hébergeur de Données de Santé (HDS) au sens de l'article L.1111-8 du Code de la santé publique, centre de données à Paris). Pages publiques du site : Render (Francfort), sans donnée de santé (voir la page ",
             { href: "/fr/a-propos", text: "À propos" },
             ").",
           ],
@@ -801,10 +801,10 @@ export const fr = {
         heading: "Hébergement",
         lines: [
           [
-            "La base de données est hébergée chez Supabase, dans un centre de données situé à Paris (Amazon Web Services, région eu-west-3), et le serveur de l'application chez Render, à Francfort.",
+            "Le serveur de l'application et la base de données, qui contient les données de santé, sont hébergés chez Scalingo, dans un centre de données situé à Paris.",
           ],
           [
-            "Cet hébergement n'est pas certifié Hébergeur de Données de Santé (HDS) au sens de l'article L.1111-8 du Code de la santé publique. La base de données passera chez OVHcloud, sur PostgreSQL certifié HDS ; cette page dira la date du passage.",
+            "Cet hébergement est certifié Hébergeur de Données de Santé (HDS) au sens de l'article L.1111-8 du Code de la santé publique. Les pages publiques du site sont servies par Render (Francfort) et ne contiennent aucune donnée de santé. Supabase ne sert plus qu'aux essais, avec des données fictives.",
           ],
         ] as Segment[][],
       },
@@ -815,10 +815,10 @@ export const fr = {
             "Pamoio fait appel aux prestataires suivants, chacun pour une tâche précise :",
           ],
           [
-            "Supabase : base de données, authentification et photos de profil (Paris).",
+            "Scalingo : serveur de l'application et base de données, hébergement certifié HDS (Paris).",
           ],
           [
-            "Render : serveur de l'application (Francfort).",
+            "Render : pages publiques du site (Francfort), sans donnée de santé.",
           ],
           [
             "Resend : envoi des e-mails (invitations, réinitialisation du mot de passe, état du compte, demandes de support, de démonstration et questions signalées), depuis l'Union européenne.",
