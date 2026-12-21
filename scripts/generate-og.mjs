@@ -1,5 +1,7 @@
-// Renders the static share images: public/og.png (1200×630) and
-// public/og-carre.png (200×200).
+// Renders the static wide share image public/og.png (1200×630), used by the
+// structured data. The page preview image (og:image) is not rendered here:
+// it is public/brand/pamoio-apercu-partage.jpg, the logo of the Pamoio
+// LinkedIn page (200×200, fond vert en dégradé), committed as is.
 // Run manually when branding changes:  node scripts/generate-og.mjs
 // Committed as a static asset because GitHub Pages would serve a
 // code-generated opengraph-image route without a .png extension / MIME type.
@@ -12,10 +14,8 @@
 // Le symbole remplit ce carré : WhatsApp le réduit à une centaine de pixels et le
 // compresse, un logo petit ou un nom en lettres y devient flou.
 //
-// og-carre.png est l'image d'aperçu des pages (og:image) : WhatsApp réduit mal
-// une grande image, les bords du symbole y sortent en escalier. Un carré de
-// 200 pixels, comme l'aperçu de la page LinkedIn de Pamoio, reste net.
-// og.png, large, sert aux données structurées (Google veut une grande image).
+// L'aperçu des pages est un carré de 200 pixels : WhatsApp réduit mal une
+// grande image, les bords du symbole y sortent en escalier.
 import { ImageResponse } from "next/og.js";
 import { readFile, writeFile } from "node:fs/promises";
 
@@ -37,14 +37,7 @@ const frame = (size) =>
     [{ type: "img", props: { src: symbolSrc, width: size, height: size } }],
   );
 
-const images = [
-  { file: "og.png", width: 1200, height: 630, symbol: 540 },
-  { file: "og-carre.png", width: 200, height: 200, symbol: 160 },
-];
-
-for (const { file, width, height, symbol: size } of images) {
-  const res = new ImageResponse(frame(size), { width, height });
-  const buf = Buffer.from(await res.arrayBuffer());
-  await writeFile(new URL(`../public/${file}`, import.meta.url), buf);
-  console.log(`wrote public/${file}`, buf.length, "bytes");
-}
+const res = new ImageResponse(frame(540), { width: 1200, height: 630 });
+const buf = Buffer.from(await res.arrayBuffer());
+await writeFile(new URL("../public/og.png", import.meta.url), buf);
+console.log("wrote public/og.png", buf.length, "bytes");
