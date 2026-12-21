@@ -33,7 +33,7 @@ export const ANALYTICS: {
  * qui écrire quand le formulaire échoue.
  */
 export const DEMO_FORM = {
-  endpoint: "https://orekio-api.onrender.com/v1/support/demo",
+  endpoint: "https://api.pamoio.app/v1/support/demo",
   email: "contact@pamoio.com",
 } as const;
 
