@@ -15,7 +15,7 @@ export const OG_IMAGE = {
   url: "/og.png",
   width: 1200,
   height: 630,
-  alt: "Pamoio : votre accompagnement en santé mentale entre les consultations",
+  alt: "Logo Pamoio",
 };
 
 interface ArticleMeta {

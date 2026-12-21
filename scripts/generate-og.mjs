@@ -1,11 +1,13 @@
 // Renders the static Open Graph image to public/og.png (1200×630).
-// Run manually when branding/tagline changes:  node scripts/generate-og.mjs
+// Run manually when branding changes:  node scripts/generate-og.mjs
 // Committed as a static asset because GitHub Pages would serve a
 // code-generated opengraph-image route without a .png extension / MIME type.
 //
-// Charte : aplat vert profond (pas de dégradé), le symbole Pamoio, le titre de
-// l'accueil mot pour mot. Vocabulaire : consultation, rendez-vous, jamais
-// « séance ». Aucun tiret long.
+// Charte : aplat vert profond (pas de dégradé), le symbole Pamoio et le nom,
+// centrés, sans autre texte. WhatsApp ne garde de l'image qu'un carré découpé
+// au milieu : tout ce qui sort du carré central (630 × 630) est perdu, et un
+// texte y devient illisible. Le titre et la description de la page
+// s'affichent déjà en texte à côté de l'image.
 import { ImageResponse } from "next/og.js";
 import { readFile, writeFile } from "node:fs/promises";
 
@@ -21,24 +23,15 @@ const res = new ImageResponse(
       height: "100%",
       display: "flex",
       flexDirection: "column",
-      justifyContent: "space-between",
+      alignItems: "center",
+      justifyContent: "center",
       background: "#123f3a",
       color: "#fdfefe",
-      padding: "80px",
       fontFamily: "sans-serif",
     },
     [
-      box({ display: "flex", alignItems: "center", gap: 24 }, [
-        { type: "img", props: { src: symbolSrc, width: 76, height: 76 } },
-        box({ fontSize: 46, fontWeight: 500, letterSpacing: -1 }, "Pamoio"),
-      ]),
-      box({ display: "flex", flexDirection: "column", gap: 28 }, [
-        box({ fontSize: 62, fontWeight: 600, lineHeight: 1.12, maxWidth: 980 },
-          "Votre accompagnement en santé mentale entre les consultations."),
-        box({ fontSize: 28, color: "#cfeae7", maxWidth: 940 },
-          "Un carnet de bord numérique : Pamoio affiche, le praticien interprète."),
-      ]),
-      box({ display: "flex", alignItems: "center", gap: 14, fontSize: 26, color: "#6bc9bf" }, "pamoio.com"),
+      { type: "img", props: { src: symbolSrc, width: 260, height: 260 } },
+      box({ fontSize: 96, fontWeight: 500, letterSpacing: -2, marginTop: 4 }, "Pamoio"),
     ],
   ),
   { width: 1200, height: 630 },
