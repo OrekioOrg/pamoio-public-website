@@ -1029,6 +1029,11 @@ export const en: Dictionary = {
             { href: "/en/privacy", text: "privacy policy" },
             ".",
           ],
+          [
+            "Health data is hosted in France by a certified Health Data Host (HDS, Hébergeur de Données de Santé) within the meaning of article L.1111-8 of the French Public Health Code (see the ",
+            { href: "/en/legal-notice", text: "legal notice" },
+            ").",
+          ],
           ["Pamoio sells no data and shows no advertising."],
         ] as Segment[][],
       },
