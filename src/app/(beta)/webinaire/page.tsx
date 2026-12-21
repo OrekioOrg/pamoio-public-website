@@ -14,7 +14,7 @@ import { WebinarForm } from "./webinar-form";
 // Elle partage la mise en page sans en-tête de /beta. En français seulement.
 export const metadata: Metadata = {
   title: `Webinaire Pamoio du ${WEBINAR.shortDate}`,
-  description: `Webinaire gratuit pour les soignants, ${WEBINAR.label}. 45 minutes pour outiller le suivi de vos patients entre les consultations, avec une démonstration de Pamoio.`,
+  description: `Webinaire gratuit pour les professionnels de la santé mentale, ${WEBINAR.label}. 45 minutes : ${WEBINAR.subtitle.charAt(0).toLowerCase() + WEBINAR.subtitle.slice(1, -1)}, avec une démonstration en direct et vos questions.`,
   alternates: { canonical: "/webinaire" },
   openGraph: {
     type: "website",
@@ -102,7 +102,7 @@ export default function WebinarPage() {
             {WEBINAR.title}
           </h1>
           <p className="mt-6 max-w-2xl text-[18px] leading-relaxed font-light text-on-ink/75 sm:text-[20px]">
-            45 minutes pour les soignants :{" "}
+            45 minutes pour les professionnels de la santé mentale :{" "}
             {WEBINAR.subtitle.charAt(0).toLowerCase() + WEBINAR.subtitle.slice(1, -1)},
             avec une démonstration en direct et vos questions.
           </p>
