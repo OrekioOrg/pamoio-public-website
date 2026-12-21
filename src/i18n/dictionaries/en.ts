@@ -139,6 +139,10 @@ export const en: Dictionary = {
           title: "No advertising, no data sold",
           text: "Pamoio sells no data and shows no advertising.",
         },
+        {
+          title: "Hosted in France, HDS certified",
+          text: "Health data is hosted in Paris, by a host certified as a Health Data Host.",
+        },
       ],
       link: "Data and security in detail",
     },

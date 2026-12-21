@@ -154,6 +154,10 @@ export const fr = {
           title: "Ni publicité, ni revente",
           text: "Pamoio ne vend aucune donnée et n'affiche aucune publicité.",
         },
+        {
+          title: "Hébergé en France, certifié HDS",
+          text: "Les données de santé sont hébergées à Paris, chez un hébergeur certifié Hébergeur de Données de Santé.",
+        },
       ],
       link: "Données et sécurité en détail",
     },
