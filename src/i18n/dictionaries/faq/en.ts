@@ -250,9 +250,9 @@ export const faqEn: FaqCopy = {
           id: "hosting",
           question: "Where is the data hosted?",
           answer: [
-            ["Today, the database is in Paris and the application server in Frankfurt. The database is moving, in France, to PostgreSQL with certified health data hosting: the move is being prepared."],
+            ["Health data is hosted by Scalingo in Paris, on PostgreSQL, with certified health data hosting (HDS). The public pages of the site are served elsewhere and hold no health data."],
             [
-              "Current providers are listed in the ",
+              "Providers are listed in the ",
               { href: "/en/privacy", text: "privacy policy" },
               ".",
             ],
@@ -262,11 +262,11 @@ export const faqEn: FaqCopy = {
           id: "hds",
           question: "Is the hosting HDS certified?",
           answer: [
-            ["It will be: the database is moving to PostgreSQL, certified as a Health Data Host (HDS) within the meaning of article L.1111-8 of the French Public Health Code. The current hosting is not certified yet."],
+            ["Yes. The application and the database are hosted by Scalingo, certified as a Health Data Host (HDS) within the meaning of article L.1111-8 of the French Public Health Code."],
             [
               "The ",
               { href: "/en/privacy", text: "privacy policy" },
-              " will give the date of the move.",
+              " details the hosting and providers.",
             ],
           ],
         },
