@@ -604,7 +604,7 @@ export const fr = {
       },
       next: {
         label: "En préparation",
-        text: "La base de données passe chez OVHcloud, sur PostgreSQL avec un hébergement certifié HDS.",
+        text: "La base de données passe sur PostgreSQL avec un hébergement certifié HDS.",
       },
       providers: [
         "Des prestataires interviennent aussi hors de l'Union européenne, notamment pour les notifications, le paiement et l'assistant IA. Leur liste et les garanties figurent dans la ",
@@ -705,7 +705,7 @@ export const fr = {
         lines: [
           ["Site internet : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis."],
           [
-            "Application et données de santé : Supabase (base de données, Amazon Web Services, Paris) et Render (serveur, Francfort). Cet hébergement n'est pas certifié Hébergeur de Données de Santé (HDS) au sens de l'article L.1111-8 du Code de la santé publique ; le passage de la base de données chez OVHcloud (PostgreSQL, certifié HDS) est en préparation (voir la page ",
+            "Application et données de santé : Supabase (base de données, Amazon Web Services, Paris) et Render (serveur, Francfort). Cet hébergement n'est pas certifié Hébergeur de Données de Santé (HDS) au sens de l'article L.1111-8 du Code de la santé publique ; le passage de la base de données sur un hébergement certifié HDS (PostgreSQL) est en préparation (voir la page ",
             { href: "/fr/a-propos", text: "À propos" },
             ").",
           ],
@@ -804,7 +804,7 @@ export const fr = {
             "La base de données est hébergée chez Supabase, dans un centre de données situé à Paris (Amazon Web Services, région eu-west-3), et le serveur de l'application chez Render, à Francfort.",
           ],
           [
-            "Cet hébergement n'est pas certifié Hébergeur de Données de Santé (HDS) au sens de l'article L.1111-8 du Code de la santé publique. La base de données passera chez OVHcloud, sur PostgreSQL certifié HDS ; cette page dira la date du passage.",
+            "Cet hébergement n'est pas certifié Hébergeur de Données de Santé (HDS) au sens de l'article L.1111-8 du Code de la santé publique. La base de données passera sur PostgreSQL, hébergé chez un hébergeur certifié HDS ; cette page dira la date du passage.",
           ],
         ] as Segment[][],
       },
