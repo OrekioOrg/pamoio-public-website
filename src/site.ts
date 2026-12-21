@@ -33,7 +33,10 @@ export const APP_URL = "https://pamoio.app";
 // space, and the funnel's header links to the login page.
 export const SIGNUP_URL = `${APP_URL}/inscription/offre`;
 
-export const SOCIAL_PROFILES: readonly string[] = [APP_URL];
+// Page entreprise LinkedIn de Pamoio.
+export const LINKEDIN_URL = "https://www.linkedin.com/company/pamoio";
+
+export const SOCIAL_PROFILES: readonly string[] = [APP_URL, LINKEDIN_URL];
 
 // Search-engine ownership-verification tokens. Paste the value from the
 // "HTML tag" verification method (just the content="..." part, not the
