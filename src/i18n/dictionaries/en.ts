@@ -83,10 +83,14 @@ export const en: Dictionary = {
       ],
     },
     founders: {
-      eyebrow: `Founders' offer · ${OFFERS.founders.seats} seats`,
+      seatsPill: {
+        lead: "Launch offer",
+        detail: `reserved for the first ${OFFERS.founders.seats} practitioners`,
+      },
       title: "Let's build Pamoio together.",
       text: `The first ${OFFERS.founders.seats} practitioners to sign up keep the Founders rate for life. In return, your feedback shapes what comes next.`,
       points: [
+        `Reserved for the first ${OFFERS.founders.seats} to sign up`,
         `${OFFERS.founders.freeMonths} months free`,
         `${eur(OFFERS.founders.month)} / month for life`,
         "A direct line to the team",

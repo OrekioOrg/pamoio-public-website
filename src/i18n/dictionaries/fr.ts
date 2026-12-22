@@ -98,10 +98,14 @@ export const fr = {
       ],
     },
     founders: {
-      eyebrow: `Offre Fondateurs · ${OFFERS.founders.seats} places`,
+      seatsPill: {
+        lead: "Offre de lancement",
+        detail: `réservée aux ${OFFERS.founders.seats} premiers praticiens`,
+      },
       title: "Construisons Pamoio ensemble.",
       text: `Les ${OFFERS.founders.seats} premiers praticiens inscrits gardent le tarif Fondateurs à vie. En retour, vos remarques orientent les prochaines évolutions.`,
       points: [
+        `Réservé aux ${OFFERS.founders.seats} premiers inscrits`,
         `${OFFERS.founders.freeMonths} mois offerts`,
         `${eur(OFFERS.founders.month)} / mois à vie`,
         "Un canal direct avec l'équipe",
