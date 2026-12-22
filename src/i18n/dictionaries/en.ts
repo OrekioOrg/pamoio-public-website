@@ -88,7 +88,7 @@ export const en: Dictionary = {
         detail: `reserved for the first ${OFFERS.founders.seats} practitioners`,
       },
       title: "Let's build Pamoio together.",
-      text: `The first ${OFFERS.founders.seats} practitioners to sign up keep the Founders rate for life. In return, your feedback shapes what comes next.`,
+      text: `The first ${OFFERS.founders.seats} practitioners to sign up keep the Founders rate for life.`,
       points: [
         `Reserved for the first ${OFFERS.founders.seats} to sign up`,
         `${OFFERS.founders.freeMonths} months free`,
