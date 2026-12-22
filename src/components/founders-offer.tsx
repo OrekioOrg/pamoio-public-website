@@ -2,17 +2,22 @@ import { BlurredPrices } from "@/components/blurred-prices";
 import type { Dictionary } from "@/i18n/dictionaries/fr";
 import { SIGNUP_URL } from "@/site";
 
-// La mise en avant de l'offre Fondateurs sur l'accueil : l'urgence tient au
-// seul fait réel (un nombre de places fixe, une place perdue jamais rendue),
-// sans compte à rebours. Fond menthe : le vert profond est déjà pris par le
+// La mise en avant de l'offre Fondateurs sur l'accueil : la limite de places,
+// seul fait réel, se voit d'abord (pastille), dite calmement, sans compte à
+// rebours ni compteur. Fond menthe : le vert profond est déjà pris par le
 // haut de page (la charte n'en admet qu'un par page).
 export function FoundersOffer({ copy }: { copy: Dictionary["home"]["founders"] }) {
   return (
     <section id="fondateurs" className="bg-primary-container">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:grid-cols-2 md:py-24">
         <div>
-          <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-primary">
-            {copy.eyebrow}
+          {/* Deux parties : sur téléphone, la coupure se fait au point médian
+              (une ligne chacune) plutôt qu'au hasard du dernier mot. */}
+          <p className="inline-block rounded-2xl bg-primary px-4 py-1.5 text-[14px] font-medium text-on-primary sm:rounded-full">
+            {copy.seatsPill.lead}
+            <span className="hidden sm:inline"> · </span>
+            <br className="sm:hidden" />
+            {copy.seatsPill.detail}
           </p>
           <h2 className="mt-4 text-[34px] font-semibold leading-[1.08] tracking-[-0.02em] text-ink md:text-[44px]">
             {copy.title}
