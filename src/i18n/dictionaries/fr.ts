@@ -103,7 +103,7 @@ export const fr = {
         detail: `réservée aux ${OFFERS.founders.seats} premiers praticiens`,
       },
       title: "Construisons Pamoio ensemble.",
-      text: `Les ${OFFERS.founders.seats} premiers praticiens inscrits gardent le tarif Fondateurs à vie. En retour, vos remarques orientent les prochaines évolutions.`,
+      text: `Les ${OFFERS.founders.seats} premiers praticiens inscrits gardent le tarif Fondateurs à vie.`,
       points: [
         `Réservé aux ${OFFERS.founders.seats} premiers inscrits`,
         `${OFFERS.founders.freeMonths} mois offerts`,
