@@ -98,9 +98,9 @@ export const fr = {
       ],
     },
     founders: {
-      eyebrow: `Offre Fondateurs · ${OFFERS.founders.seats} places, pas une de plus`,
-      title: "C'est maintenant ou jamais.",
-      text: `Les ${OFFERS.founders.seats} premiers praticiens inscrits gardent leur tarif à vie. Après la ${OFFERS.founders.seats}e place, l'offre disparaît, et une place perdue n'est jamais réattribuée.`,
+      eyebrow: `Offre Fondateurs · ${OFFERS.founders.seats} places`,
+      title: "Construisons Pamoio ensemble.",
+      text: `Les ${OFFERS.founders.seats} premiers praticiens inscrits gardent le tarif Fondateurs à vie. En retour, vos remarques orientent les prochaines évolutions.`,
       points: [
         `${OFFERS.founders.freeMonths} mois offerts`,
         `${eur(OFFERS.founders.month)} / mois à vie`,
