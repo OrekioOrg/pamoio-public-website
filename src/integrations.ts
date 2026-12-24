@@ -21,7 +21,7 @@ export const ANALYTICS: {
   },
   script: {
     src: "https://cloud.umami.is/script.js",
-    "data-website-id": "336b77db-4764-404a-a54e-2ba4f75d5ab9",
+    "data-website-id": "af75f2b6-debf-4cec-9399-05a1c96eff10",
     // Le site publié seul : ni les postes de développement, ni les copies.
     "data-domains": "pamoio.com,www.pamoio.com",
   },
