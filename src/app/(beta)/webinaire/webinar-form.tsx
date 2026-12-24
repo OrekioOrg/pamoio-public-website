@@ -3,7 +3,7 @@
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { basePath } from "@/base-path";
 import { DEMO_FORM } from "@/integrations";
-import { GOOGLE_CALENDAR_URL, WEBINAR } from "./webinar";
+import { GOOGLE_CALENDAR_URL, WEBINAR } from "@/webinar";
 
 type Status = "idle" | "sending" | "sent" | "error" | "tooMany";
 

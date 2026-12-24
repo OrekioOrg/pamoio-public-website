@@ -1,6 +1,7 @@
 import type { Segment } from "../segment";
 import { ANALYTICS } from "../../integrations";
 import { FOUNDERS_DISCOUNT, OFFERS, eurEn as eur } from "../../offers";
+import { WEBINAR } from "../../webinar";
 import { assistantEn } from "./assistant/en";
 import { faqEn } from "./faq/en";
 import type { Dictionary } from "./fr";
@@ -30,6 +31,12 @@ export const en: Dictionary = {
     subscribe: "Sign up",
     openMenu: "Open menu",
     closeMenu: "Close menu",
+  },
+
+  webinarBanner: {
+    text: `Free live webinar (in French), ${WEBINAR.labelEn}: discover Pamoio in 45 minutes.`,
+    short: `Free webinar in French, ${WEBINAR.shortDateEn}`,
+    cta: "Sign up",
   },
 
   footer: {

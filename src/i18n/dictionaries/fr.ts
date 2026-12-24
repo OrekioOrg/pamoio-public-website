@@ -1,6 +1,7 @@
 import type { Segment } from "../segment";
 import { ANALYTICS } from "../../integrations";
 import { FOUNDERS_DISCOUNT, OFFERS, eurFr as eur } from "../../offers";
+import { WEBINAR } from "../../webinar";
 import { assistantFr } from "./assistant/fr";
 import { faqFr } from "./faq/fr";
 
@@ -45,6 +46,12 @@ export const fr = {
     subscribe: "Créer un compte",
     openMenu: "Ouvrir le menu",
     closeMenu: "Fermer le menu",
+  },
+
+  webinarBanner: {
+    text: `Webinaire gratuit en direct, ${WEBINAR.label} : découvrez Pamoio en 45 minutes.`,
+    short: `Webinaire gratuit, ${WEBINAR.shortDate} à 19h`,
+    cta: "Je m'inscris",
   },
 
   footer: {

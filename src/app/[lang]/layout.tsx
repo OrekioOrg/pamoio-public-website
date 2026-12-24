@@ -19,6 +19,7 @@ import {
 import { LanguageSwitcher } from "@/components/language-switcher";
 import { MobileMenu } from "@/components/mobile-menu";
 import { SiteNav } from "@/components/site-nav";
+import { WebinarBanner } from "@/components/webinar-banner";
 import { JsonLd } from "@/components/json-ld";
 import { organizationSchema, websiteSchema } from "@/structured-data";
 import { pageMetadata } from "@/seo";
@@ -150,6 +151,11 @@ export default async function RootLayout({
     >
       <body className="min-h-full flex flex-col">
         <JsonLd data={[organizationSchema(dict), websiteSchema(lang, dict)]} />
+        <WebinarBanner
+          text={dict.webinarBanner.text}
+          short={dict.webinarBanner.short}
+          cta={dict.webinarBanner.cta}
+        />
         <header className="relative bg-ink text-on-ink">
           <div className="mx-auto flex h-[58px] max-w-6xl items-center justify-between gap-6 px-6">
             <Link href={`/${lang}`} className="flex items-center gap-3">

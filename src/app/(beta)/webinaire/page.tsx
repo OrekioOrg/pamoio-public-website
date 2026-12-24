@@ -8,7 +8,7 @@ import { LinkedInIcon } from "@/components/linkedin-icon";
 import { BrowserFrame, PhoneFrame } from "@/components/product-frames";
 import { OG_IMAGE } from "@/seo";
 import { LINKEDIN_URL, SITE_URL } from "@/site";
-import { WEBINAR } from "./webinar";
+import { WEBINAR } from "@/webinar";
 import { WebinarForm } from "./webinar-form";
 
 // Page d'annonce et d'inscription du webinaire, à l'adresse courte
