@@ -37,7 +37,7 @@ export function WebinarBanner({
     <a
       href={`${basePath}/webinaire`}
       data-umami-event="webinaire-bandeau"
-      className="block bg-accent text-on-primary transition-opacity hover:opacity-90"
+      className="block bg-primary text-on-primary transition-opacity hover:opacity-90"
     >
       <span className="mx-auto flex max-w-6xl items-center justify-center gap-x-3 px-6 py-2.5 text-center text-[14px] leading-snug">
         <CalendarIcon className="hidden h-4 w-4 shrink-0 sm:block" />
