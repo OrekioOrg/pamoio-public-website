@@ -11,14 +11,19 @@ export interface FeatureModule {
   soon?: boolean;
 }
 
-/** Une carte de la page Tarifs. `note` : l'encart propre à l'offre. */
+/**
+ * La carte de la page Tarifs, dessinée comme celle de l'étape « Offre » de l'inscription
+ * (OrekioOrg/pamoio-public-website#157). Pendant l'offre Fondateurs, `price` est le tarif
+ * Fondateurs, `publicPrice` le tarif public barré devant, et `note` l'encart Fondateurs ;
+ * places prises (`OFFERS.founders.open` à `false`), les deux derniers sont absents.
+ */
 export interface PricingPlan {
   name: string;
-  theme: "pamoio";
   price: string;
+  publicPrice?: string;
   period: string;
   features: string[];
-  note: { label: string; text: string };
+  note?: { label: string; text: string };
 }
 
 const email: Segment = {
@@ -458,21 +463,37 @@ export const fr = {
       `Une seule offre, patients illimités, et une offre Fondateurs pour les ${OFFERS.founders.seats} premiers inscrits, ${OFFERS.founders.freeMonths} mois offerts.`,
     eyebrow: "Tarifs",
     plans: [
-      {
-        name: "Pamoio",
-        theme: "pamoio",
-        price: eur(OFFERS.pamoio.month),
-        period: "/ mois",
-        features: [
-          "Patients suivis illimités",
-          "Tous les modules",
-        ],
-        note: {
-          label: "Fondateurs :",
-          text: `${eur(OFFERS.founders.month)} / mois à vie, ${OFFERS.founders.freeMonths} mois offerts, ${OFFERS.founders.seats} places`,
-        },
-      },
+      OFFERS.founders.open
+        ? {
+            name: "Abonnement Pamoio",
+            price: eur(OFFERS.founders.month),
+            publicPrice: eur(OFFERS.pamoio.month),
+            period: "/ mois",
+            features: ["Patients suivis illimités", "Tous les modules inclus"],
+            note: {
+              label: "Fondateurs :",
+              text: `tarif à vie, ${OFFERS.founders.freeMonths} mois offerts. Réservé aux ${OFFERS.founders.seats} premiers praticiens.`,
+            },
+          }
+        : {
+            name: "Abonnement Pamoio",
+            price: eur(OFFERS.pamoio.month),
+            period: "/ mois",
+            features: ["Patients suivis illimités", "Tous les modules inclus"],
+          },
     ] as PricingPlan[],
+    publicPriceLabel: "Prix public :",
+    facilities: {
+      title: "Vous êtes un établissement ou une équipe de soins ?",
+      text: [
+        "Hôpital, CMP, clinique, centre de santé : contactez-nous pour un devis adapté à votre structure : ",
+        {
+          href: "mailto:contact@pamoio.com?subject=Demande%20de%20devis%20%C3%A9tablissement",
+          text: "contact@pamoio.com",
+          external: true,
+        },
+      ] as Segment[],
+    },
     details: [
       {
         label: "Essai",
@@ -503,9 +524,7 @@ export const fr = {
     },
     subscribeButton: "Essayer gratuitement",
     footerNote: [
-      "TVA non applicable, art. 293 B du CGI. Vous représentez une structure ? ",
-      { href: "/fr/contact", text: "Écrivez-nous" },
-      " : nous vous rappelons sous 7 jours ouvrés. Les autres questions sur l'abonnement sont dans la ",
+      "TVA non applicable, art. 293 B du CGI. Les questions sur l'abonnement sont dans la ",
       { href: "/fr/faq#section-pricing", text: "FAQ" },
       ".",
     ] as Segment[],

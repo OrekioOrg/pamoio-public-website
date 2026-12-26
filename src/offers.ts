@@ -11,6 +11,11 @@
 export const OFFERS = {
   pamoio: { month: 2900, year: 31900 },
   founders: {
+    /**
+     * `false` le jour où les places sont prises : la carte de /tarifs revient au tarif public
+     * seul, sans prix barré ni encart Fondateurs (OrekioOrg/pamoio-public-website#157).
+     */
+    open: true,
     seats: 100,
     freeMonths: 3,
     /** Le tarif reste réservé ce nombre de jours après les mois gratuits (`FOUNDERS_TARIFF_GRACE_DAYS` dans l'app). */
