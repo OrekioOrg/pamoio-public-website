@@ -160,11 +160,15 @@ export const faqEn: FaqCopy = {
         },
         {
           id: "organisation",
-          question: "I represent an organisation: what should I do?",
+          question: "I represent a healthcare facility or a care team: what should I do?",
           answer: [
             [
-              { href: "/en/contact", text: "Write to us" },
-              ": we call you back within 7 working days.",
+              "Hospital, community mental health centre, clinic, health centre: contact us for a quote tailored to your organisation: ",
+              {
+                href: "mailto:contact@pamoio.com?subject=Quote%20request%20for%20a%20facility",
+                text: "contact@pamoio.com",
+                external: true,
+              },
             ],
           ],
         },

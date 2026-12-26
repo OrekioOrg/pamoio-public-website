@@ -108,18 +108,22 @@ Fichiers dans `public/brand/`.
 - **Header** : `#123F3A`, hauteur 58–72 px, logotype 26 px, liens
   `rgba(253,254,254,0.68)` → `#FDFEFE` à l'état actif.
 
-### Exception : cartes d'offres (page Tarifs)
+### Carte d'offre (page Tarifs)
 
-Seul endroit du site où la marque s'autorise un registre expressif. Ces règles
-ne valent que pour cette carte (`src/components/plan-card.tsx`), seule depuis
-l'offre unique (OrekioOrg/Orekio#2960).
+La carte (`src/components/plan-card.tsx`), seule depuis l'offre unique
+(OrekioOrg/Orekio#2960), reprend celle de l'étape « Offre » de l'inscription
+dans l'app, pour que le praticien retrouve le même prix, présenté de la même
+façon, d'un écran à l'autre (OrekioOrg/pamoio-public-website#157). Une
+retouche de l'une se reporte sur l'autre.
 
-- Titre `pamoio` en **Bagel Fat One**, 72 px (60 px sur mobile), en relief et à
-  cheval sur la bordure. `#6BC9BF` peut y porter le libellé de l'encart sur la
-  carte sombre.
-- Outfit **600** pour les prix, les libellés d'encart et les boutons.
-- Rayons : carte 24 px, encart 16 px, bouton en pilule avec ombre pleine.
-- Bande de fond `#EAF6F5` derrière la carte ; la carte est sur `#123F3A`.
+- Carte blanche, bordure `#123F3A`, rayon 24 px, sur la bande `#EAF6F5`.
+- Le nom de l'offre en titre, au corps du texte ; le prix en grand, le tarif
+  public barré devant tant que l'offre Fondateurs est ouverte
+  (`OFFERS.founders.open`).
+- Coches `#1A6B63`, encart Fondateurs sur `#EAF6F5`, rayon 12 px.
+- Bouton plein `#1A6B63`, rayon 12 px, comme celui de l'app.
+- Sous la carte, la ligne des établissements, dans un cadre léger, plus
+  discrète que l'offre.
 
 ---
 

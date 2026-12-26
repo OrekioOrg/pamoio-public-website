@@ -443,21 +443,37 @@ export const en: Dictionary = {
       `One plan, unlimited patients, plus a Founders offer for the first ${OFFERS.founders.seats} sign-ups, ${OFFERS.founders.freeMonths} months free.`,
     eyebrow: "Pricing",
     plans: [
-      {
-        name: "Pamoio",
-        theme: "pamoio",
-        price: eur(OFFERS.pamoio.month),
-        period: "/ month",
-        features: [
-          "Unlimited followed patients",
-          "Every module",
-        ],
-        note: {
-          label: "Founders:",
-          text: `${eur(OFFERS.founders.month)} / month for life, ${OFFERS.founders.freeMonths} months free, ${OFFERS.founders.seats} seats`,
-        },
-      },
+      OFFERS.founders.open
+        ? {
+            name: "Pamoio subscription",
+            price: eur(OFFERS.founders.month),
+            publicPrice: eur(OFFERS.pamoio.month),
+            period: "/ month",
+            features: ["Unlimited followed patients", "Every module included"],
+            note: {
+              label: "Founders:",
+              text: `price for life, ${OFFERS.founders.freeMonths} months free. Reserved for the first ${OFFERS.founders.seats} practitioners.`,
+            },
+          }
+        : {
+            name: "Pamoio subscription",
+            price: eur(OFFERS.pamoio.month),
+            period: "/ month",
+            features: ["Unlimited followed patients", "Every module included"],
+          },
     ],
+    publicPriceLabel: "Public price:",
+    facilities: {
+      title: "Are you a healthcare facility or a care team?",
+      text: [
+        "Hospital, community mental health centre, clinic, health centre: contact us for a quote tailored to your organisation: ",
+        {
+          href: "mailto:contact@pamoio.com?subject=Quote%20request%20for%20a%20facility",
+          text: "contact@pamoio.com",
+          external: true,
+        },
+      ] as Segment[],
+    },
     details: [
       {
         label: "Trial",
@@ -488,9 +504,7 @@ export const en: Dictionary = {
     },
     subscribeButton: "Try for free",
     footerNote: [
-      "VAT not applicable, article 293 B of the French General Tax Code. Do you represent an organisation? ",
-      { href: "/en/contact", text: "Write to us" },
-      ": we call you back within 7 working days. Other questions about the subscription are in the ",
+      "VAT not applicable, article 293 B of the French General Tax Code. Questions about the subscription are in the ",
       { href: "/en/faq#section-pricing", text: "FAQ" },
       ".",
     ] as Segment[],

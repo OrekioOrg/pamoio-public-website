@@ -160,11 +160,15 @@ export const faqFr: FaqCopy = {
         },
         {
           id: "organisation",
-          question: "Je représente une structure : comment faire ?",
+          question: "Je représente un établissement ou une équipe de soins : comment faire ?",
           answer: [
             [
-              { href: "/fr/contact", text: "Écrivez-nous" },
-              " : nous vous rappelons sous 7 jours ouvrés.",
+              "Hôpital, CMP, clinique, centre de santé : contactez-nous pour un devis adapté à votre structure : ",
+              {
+                href: "mailto:contact@pamoio.com?subject=Demande%20de%20devis%20%C3%A9tablissement",
+                text: "contact@pamoio.com",
+                external: true,
+              },
             ],
           ],
         },

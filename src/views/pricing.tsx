@@ -41,17 +41,28 @@ export default async function TarifsPage({
         recherche, sans bandeau visible : la page s'ouvre sur l'offre. */}
     <h1 className="sr-only">{dict.eyebrow}</h1>
 
-    {/* Le titre de la carte deborde au-dessus de sa bordure : pt-20 lui laisse
-        la place. Une seule offre depuis OrekioOrg/Orekio#2960. */}
+    {/* Une seule offre depuis OrekioOrg/Orekio#2960, puis la ligne des
+        établissements, plus discrète que l'offre (OrekioOrg/pamoio-public-website#157). */}
     <section className="bg-primary-container">
-      <div className="mx-auto grid max-w-[460px] gap-20 px-6 pt-20 pb-14">
+      <div className="mx-auto grid max-w-[460px] gap-6 px-6 pt-12 pb-14">
         {dict.plans.map((plan) => (
           <PlanCard
             key={plan.name}
             plan={plan}
             ctaLabel={dict.subscribeButton}
+            publicPriceLabel={dict.publicPriceLabel}
           />
         ))}
+        <div className="rounded-2xl border border-primary/20 bg-surface/60 px-5 py-4 text-center text-[14px] leading-relaxed text-on-surface">
+          <p className="font-semibold text-on-primary-container">
+            {dict.facilities.title}
+          </p>
+          <p className="mt-1 text-pretty">
+            {dict.facilities.text.map((segment, index) => (
+              <SegmentText key={index} segment={segment} />
+            ))}
+          </p>
+        </div>
       </div>
     </section>
 
