@@ -265,10 +265,10 @@ export const fr = {
           alt: "Agenda du sommeil : la nuit sous un ciel étoilé, sa durée sur un arc, ses horaires et les cinq dernières nuits.",
         },
         {
-          src: "suivi-saisie.png",
+          src: "galerie-suivi.png",
           name: "Suivi quotidien",
           family: "Observer",
-          alt: "Suivi quotidien : la saisie du jour, un curseur par indicateur.",
+          alt: "Suivi quotidien : l'accueil au coucher de soleil sur la mer, le soleil invite à noter sa journée, et les cinq derniers jours.",
         },
         {
           src: "galerie-beck-accueil.png",
