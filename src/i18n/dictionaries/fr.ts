@@ -298,7 +298,7 @@ export const fr = {
           src: "galerie-effets-indesirables.png",
           name: "Effets indésirables",
           family: "Observer",
-          alt: "Effets indésirables : un curseur par effet, de 0 (pas du tout) à 10 (énormément).",
+          alt: "Effets indésirables : la journée notée sous la lune, chaque effet et son chiffre de 0 à 10, et les cinq derniers jours.",
         },
         {
           src: "galerie-envie.png",

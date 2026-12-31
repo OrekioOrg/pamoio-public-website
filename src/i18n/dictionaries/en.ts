@@ -278,7 +278,7 @@ export const en: Dictionary = {
           src: "galerie-effets-indesirables.png",
           name: "Side effects",
           family: "Observe",
-          alt: "Side effects: one slider per effect, from 0 (not at all) to 10 (a lot).",
+          alt: "Side effects: the day noted under the moon, each effect with its number from 0 to 10, and the last five days.",
         },
         {
           src: "galerie-envie.png",
