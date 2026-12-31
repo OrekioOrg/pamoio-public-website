@@ -262,7 +262,7 @@ export const fr = {
           src: "galerie-sommeil.png",
           name: "Agenda du sommeil",
           family: "Observer",
-          alt: "Agenda du sommeil : les horaires de la nuit sur un cadran de 24 heures.",
+          alt: "Agenda du sommeil : la nuit sous un ciel étoilé, sa durée sur un arc, ses horaires et les cinq dernières nuits.",
         },
         {
           src: "suivi-saisie.png",
@@ -292,7 +292,7 @@ export const fr = {
           src: "galerie-traitement.png",
           name: "Prise du traitement",
           family: "Observer",
-          alt: "Prise du traitement : la journée par moment de prise, pris ou pas pris, et « Tout pris comme prévu ».",
+          alt: "Prise du traitement : la journée sous la course du soleil, un repère par moment de prise, et « Tout pris comme prévu ».",
         },
         {
           src: "galerie-effets-indesirables.png",

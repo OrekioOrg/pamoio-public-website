@@ -242,7 +242,7 @@ export const en: Dictionary = {
           src: "galerie-sommeil.png",
           name: "Sleep diary",
           family: "Observe",
-          alt: "Sleep diary: the night's times on a 24-hour dial.",
+          alt: "Sleep diary: the night under a starry sky, its length on an arc, its times and the last five nights.",
         },
         {
           src: "suivi-saisie.png",
@@ -272,7 +272,7 @@ export const en: Dictionary = {
           src: "galerie-traitement.png",
           name: "Medication intake",
           family: "Observe",
-          alt: "Medication intake: the day by time of intake, taken or not taken, and one tap when everything was taken as planned.",
+          alt: "Medication intake: the day under the path of the sun, one marker per time of intake, and one tap when everything was taken as planned.",
         },
         {
           src: "galerie-effets-indesirables.png",
