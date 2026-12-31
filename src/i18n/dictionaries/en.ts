@@ -302,7 +302,7 @@ export const en: Dictionary = {
           src: "galerie-respiration.png",
           name: "Breathing",
           family: "Hold on",
-          alt: "Breathing: the exercises chosen with the clinician, cardiac coherence, box breathing and 4-7-8.",
+          alt: "Breathing: a valley at dawn, the exercise chosen with the clinician and the week's exercises.",
         },
         {
           src: "galerie-ancrage.png",

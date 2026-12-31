@@ -322,7 +322,7 @@ export const fr = {
           src: "galerie-respiration.png",
           name: "Respiration",
           family: "Tenir",
-          alt: "Respiration : les exercices choisis avec le soignant, cohérence cardiaque, respiration carrée et 4-7-8.",
+          alt: "Respiration : une vallée à l'aube, l'exercice choisi avec le soignant et les exercices de la semaine.",
         },
         {
           src: "galerie-ancrage.png",
