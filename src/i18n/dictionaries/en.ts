@@ -245,10 +245,10 @@ export const en: Dictionary = {
           alt: "Sleep diary: the night under a starry sky, its length on an arc, its times and the last five nights.",
         },
         {
-          src: "suivi-saisie.png",
+          src: "galerie-suivi.png",
           name: "Daily log",
           family: "Observe",
-          alt: "Daily log: today's entry, one slider per indicator.",
+          alt: "Daily log: the home screen at sunset over the sea, the sun invites you to log your day, and the last five days.",
         },
         {
           src: "galerie-beck-accueil.png",
