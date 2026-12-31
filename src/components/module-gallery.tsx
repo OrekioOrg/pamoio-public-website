@@ -13,7 +13,7 @@ export interface GalleryItem {
 
 /*
  * Galerie des modules ouverts : une rangée d'écrans qui défile au doigt, et
- * avec deux flèches sur ordinateur. Jamais de défilement automatique : le
+ * avec deux flèches aux bords de la rangée sur ordinateur. Jamais de défilement automatique : le
  * visiteur avance quand il le décide. Un module ouvert s'ajoute au
  * dictionnaire, la galerie suit sans autre changement.
  */
@@ -79,30 +79,41 @@ export function ModuleGallery({
           </li>
         ))}
       </ul>
-      <div className="mt-6 hidden justify-end gap-3 md:flex">
-        <button
-          type="button"
-          onClick={() => step(-1)}
-          disabled={edges.start}
-          aria-label={previousLabel}
-          className="flex h-11 w-11 items-center justify-center rounded-full border border-outline bg-surface text-on-surface-strong transition-colors hover:bg-primary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary disabled:cursor-default disabled:opacity-35 disabled:hover:bg-surface"
-        >
-          <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-            <path d="M15 5l-7 7 7 7" />
-          </svg>
-        </button>
-        <button
-          type="button"
-          onClick={() => step(1)}
-          disabled={edges.end}
-          aria-label={nextLabel}
-          className="flex h-11 w-11 items-center justify-center rounded-full border border-outline bg-surface text-on-surface-strong transition-colors hover:bg-primary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary disabled:cursor-default disabled:opacity-35 disabled:hover:bg-surface"
-        >
-          <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-            <path d="M9 5l7 7-7 7" />
-          </svg>
-        </button>
-      </div>
+      <ArrowButton side="start" label={previousLabel} hidden={edges.start} onClick={() => step(-1)} />
+      <ArrowButton side="end" label={nextLabel} hidden={edges.end} onClick={() => step(1)} />
     </div>
+  );
+}
+
+/*
+ * Une flèche posée sur le bord de la rangée, à mi-hauteur des téléphones
+ * (cadre de 220 px : 438 px de haut, d'où 219 px). Elle déborde de moitié
+ * dans la marge de la page (22 px sur 24) et s'efface au bout de la rangée,
+ * où elle n'aurait plus rien à faire défiler.
+ */
+function ArrowButton({
+  side,
+  label,
+  hidden,
+  onClick,
+}: {
+  side: "start" | "end";
+  label: string;
+  hidden: boolean;
+  onClick: () => void;
+}) {
+  const position = side === "start" ? "left-0 -translate-x-1/2" : "right-0 translate-x-1/2";
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      disabled={hidden}
+      aria-label={label}
+      className={`absolute top-[219px] z-10 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-outline bg-surface text-on-surface-strong shadow-[0_6px_18px_-8px_rgba(18,63,58,0.45)] transition-[background-color,opacity] hover:bg-primary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary disabled:pointer-events-none disabled:opacity-0 md:flex ${position}`}
+    >
+      <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        <path d={side === "start" ? "M15 5l-7 7 7 7" : "M9 5l7 7-7 7"} />
+      </svg>
+    </button>
   );
 }
