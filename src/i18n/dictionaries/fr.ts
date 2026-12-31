@@ -254,7 +254,7 @@ export const fr = {
       eyebrow: "Aperçu",
       title: "Ce que votre patient voit sur son téléphone.",
       description:
-        "Un écran par outil.",
+        "Un aperçu de chaque outil.",
       previous: "Écran précédent",
       next: "Écran suivant",
       items: [
@@ -269,6 +269,12 @@ export const fr = {
           name: "Suivi quotidien",
           family: "Observer",
           alt: "Suivi quotidien : l'accueil au coucher de soleil sur la mer, le soleil invite à noter sa journée, et les cinq derniers jours.",
+        },
+        {
+          src: "galerie-suivi-saisie.png",
+          name: "Suivi quotidien",
+          family: "Observer",
+          alt: "Suivi quotidien : la saisie du jour, une question par ligne et sa réponse de 0 à 10 sur une jauge qui se remplit d'eau.",
         },
         {
           src: "galerie-beck-accueil.png",

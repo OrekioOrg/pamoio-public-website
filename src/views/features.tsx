@@ -41,7 +41,7 @@ export default async function FonctionnalitesPage({
 
   return (
     <>
-      {/* En-tête, puis la galerie des modules ouverts : un écran par outil. */}
+      {/* En-tête, puis la galerie des modules ouverts : un aperçu de chaque outil. */}
       <section className="mx-auto max-w-6xl px-6 pt-16 pb-20 md:pb-24">
         <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-secondary">
           {dict.eyebrow}

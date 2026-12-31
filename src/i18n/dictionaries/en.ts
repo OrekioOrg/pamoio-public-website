@@ -234,7 +234,7 @@ export const en: Dictionary = {
       eyebrow: "A preview",
       title: "What your patient sees on their phone.",
       description:
-        "One screen per tool.",
+        "A look at each tool.",
       previous: "Previous screen",
       next: "Next screen",
       items: [
@@ -249,6 +249,12 @@ export const en: Dictionary = {
           name: "Daily log",
           family: "Observe",
           alt: "Daily log: the home screen at sunset over the sea, the sun invites you to log your day, and the last five days.",
+        },
+        {
+          src: "galerie-suivi-saisie.png",
+          name: "Daily log",
+          family: "Observe",
+          alt: "Daily log: today's entry, one question per line and its answer from 0 to 10 on a gauge that fills with water.",
         },
         {
           src: "galerie-beck-accueil.png",
