@@ -65,7 +65,7 @@ export const fr = {
       "Pamoio est conçu comme un carnet de bord numérique, et non comme un dispositif médical. Les données sont affichées telles quelles : leur interprétation, comme toute décision clinique, relève du praticien.",
     legalNotice: "Mentions légales",
     privacy: "Confidentialité",
-    terms: "CGU",
+    terms: "CGU et CGV",
     accountDeletion: "Suppression de compte",
   },
 
@@ -932,17 +932,17 @@ export const fr = {
   },
 
   cgu: {
-    pageTitle: "Conditions générales d'utilisation",
+    pageTitle: "Conditions générales d'utilisation et de vente",
     metaDescription:
-      "Conditions générales d'utilisation du service Pamoio pour les praticiens et leurs patients.",
-    eyebrow: "CGU",
-    heading: "Conditions générales d'utilisation",
+      "Conditions générales d'utilisation et de vente du service Pamoio pour les praticiens et leurs patients.",
+    eyebrow: "CGU et CGV",
+    heading: "Conditions générales d'utilisation et de vente",
     sections: [
       {
         heading: "1. Objet",
         lines: [
           [
-            "Les présentes conditions générales d'utilisation (CGU) définissent les modalités d'accès et d'utilisation du service Pamoio, carnet de bord numérique destiné à faciliter le suivi thérapeutique entre un praticien et son patient. Pamoio n'est pas un dispositif médical au sens du règlement (UE) 2017/745 (voir la page ",
+            "Les présentes conditions générales d'utilisation et de vente (CGU) définissent les modalités d'accès, d'utilisation et de vente du service Pamoio, carnet de bord numérique destiné à faciliter le suivi thérapeutique entre un praticien et son patient. Pamoio n'est pas un dispositif médical au sens du règlement (UE) 2017/745 (voir la page ",
             { href: "/fr/a-propos", text: "À propos" },
             ").",
           ],

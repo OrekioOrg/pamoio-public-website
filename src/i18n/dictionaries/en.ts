@@ -911,17 +911,17 @@ export const en: Dictionary = {
   },
 
   cgu: {
-    pageTitle: "Terms of use",
+    pageTitle: "Terms of use and sale",
     metaDescription:
-      "Terms of use for the Pamoio service, for practitioners and their patients.",
+      "Terms of use and sale for the Pamoio service, for practitioners and their patients.",
     eyebrow: "Terms",
-    heading: "Terms of use",
+    heading: "Terms of use and sale",
     sections: [
       {
         heading: "1. Purpose",
         lines: [
           [
-            "These terms of use (“Terms”) define the conditions of access to and use of the Pamoio service, a digital logbook designed to facilitate therapeutic follow-up between a practitioner and their patient. Pamoio is not a medical device within the meaning of Regulation (EU) 2017/745 (see the ",
+            "These terms of use and sale (“Terms”) define the conditions of access to, use and sale of the Pamoio service, a digital logbook designed to facilitate therapeutic follow-up between a practitioner and their patient. Pamoio is not a medical device within the meaning of Regulation (EU) 2017/745 (see the ",
             { href: "/en/about", text: "About" },
             " page).",
           ],
